@@ -8,6 +8,7 @@
  * Usage: node scripts/import-toiletmap-uk.mjs
  */
 
+import { execFileSync } from 'node:child_process';
 import { writeFileSync, mkdirSync, readFileSync, existsSync } from 'node:fs';
 
 const DATASET_PAGE = 'https://www.toiletmap.org.uk/dataset';
@@ -106,10 +107,13 @@ for (const city of CITIES) {
     features,
   }));
 
+  const previous = country.cities.find(c => c.code === city.code);
   country.cities = country.cities.filter(c => c.code !== city.code);
-  country.cities.push({ code: city.code, name: city.name, center: city.center, zoom: 12, data: out, osm_relation: null, count: features.length });
+  country.cities.push({ ...previous, code: city.code, name: city.name, center: city.center, zoom: 12, data: out, osm_relation: null, count: features.length });
   console.log(`${city.name}: ${features.length} toilets → ${out}`);
 }
 
 writeFileSync('data/cities.json', JSON.stringify(index, null, 2) + '\n');
 console.log('cities.json updated');
+
+execFileSync('python3', ['scripts/build-catalog.py'], { stdio: 'inherit' });

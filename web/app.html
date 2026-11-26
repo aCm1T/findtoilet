@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover" />
+    <meta name="theme-color" content="#126654" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <title>寻厕 · 旅行厕所地图</title>
+    <link rel="manifest" href="manifest.webmanifest" />
+    <link rel="icon" href="assets/icons/icon-192.png" />
+    <link rel="apple-touch-icon" href="assets/icons/apple-touch-icon.png" />
+    <link rel="stylesheet" href="assets/vendor/leaflet/leaflet.css" />
+    <link rel="stylesheet" href="assets/vendor/cluster/MarkerCluster.css" />
+    <link rel="stylesheet" href="assets/vendor/cluster/MarkerCluster.Default.css" />
+    <link rel="stylesheet" href="assets/app.css" />
+    <link rel="stylesheet" href="assets/dialogs.css" />
+    <script defer src="assets/vendor/leaflet/leaflet.js"></script>
+    <script defer src="assets/vendor/cluster/leaflet.markercluster.js"></script>
+    <script defer src="assets/offline-map.js"></script>
+    <script defer src="assets/tripnotes.js"></script>
+    <script defer src="assets/tripapp.js"></script>
+    <script defer src="assets/app.js"></script>
+  </head>
+  <body>
+    <header class="app-bar">
+      <div class="brand">
+        <span class="brand-mark" aria-hidden="true"
+          ><svg viewBox="0 0 38 44">
+            <path
+              d="M19 2C9.8 2 3 8.8 3 17.5c0 9.8 10.7 19.6 16 24.5 5.5-5.1 16-14.8 16-24.5C35 8.8 28.2 2 19 2Z"
+              fill="currentColor"
+            />
+            <path
+              d="m9.1 13 2 8.2 2.1-5.9 2 5.9 2.1-8.2M27.7 14.9c-2.8-3.8-8.2-1.5-8.2 2.4 0 4.5 5.5 6.2 8.2 2.5"
+              fill="none"
+              stroke="white"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              stroke-width="2.3"
+            /></svg></span
+        ><strong>寻厕</strong><span class="brand-sub">旅行厕所地图</span>
+      </div>
+      <nav class="app-actions" aria-label="应用工具">
+        <button id="notes-manager"><i data-icon="book"></i><span>我的记录</span></button
+        ><button id="app-options"><i data-icon="settings"></i><span>设置与离线</span></button>
+      </nav>
+    </header>
+    <main class="workspace" id="workspace" data-view="map">
+      <aside class="finder" aria-label="筛选与点位列表">
+        <div class="finder-top">
+          <div class="city-row">
+            <div>
+              <div class="country" id="country-label">城市地图</div>
+              <h1 id="city-label">载入中</h1>
+            </div>
+            <button id="choose-city" class="soft-btn">
+              <i data-icon="globe"></i>切换城市<i data-icon="chevron-down"></i>
+            </button>
+          </div>
+          <label class="search"
+            ><i data-icon="search"></i
+            ><input
+              id="place-search"
+              type="search"
+              placeholder="搜地名、地址或历史门禁"
+              aria-label="搜索当前城市的厕所"
+              autocomplete="off"
+          /></label>
+          <div class="filters" id="filters" aria-label="筛选条件"></div>
+        </div>
+        <div class="list-head">
+          <div>
+            <strong id="result-count" aria-live="polite">读取点位…</strong><small id="sort-label"></small>
+          </div>
+          <button id="clear-filters" hidden>清除条件</button>
+        </div>
+        <div id="results" class="results" tabindex="-1" aria-label="厕所列表"></div>
+      </aside>
+      <section class="map-area" aria-label="厕所地图">
+        <div id="trip-map"></div>
+        <div class="map-buttons">
+          <button id="add-place" class="map-btn">
+            <i data-icon="pin-add"></i><span>在地图中心添加</span></button
+          ><button id="locate" class="map-btn"><i data-icon="locate"></i><span>附近厕所</span></button>
+        </div>
+        <div class="map-offline" id="tile-notice" hidden></div>
+        <div class="map-legend" aria-label="地图图例">
+          <span><b class="dot free"></b>免费</span><span><b class="dot paid"></b>收费</span
+          ><span><b class="dot unknown"></b>费用未知</span>
+        </div>
+      </section>
+      <div class="mobile-bar">
+        <button id="view-toggle"><i data-icon="list"></i><span>查看列表</span></button
+        ><button id="mobile-locate" aria-label="附近厕所"><i data-icon="locate"></i>附近</button>
+      </div>
+      <article id="place-details" class="detail" hidden aria-label="点位详情"></article>
+    </main>
+    <dialog id="city-dialog" class="city-dialog">
+      <div class="dialog-top">
+        <h2>选择城市</h2>
+        <button class="icon-btn" id="city-close" aria-label="关闭城市选择"><i data-icon="close"></i></button>
+      </div>
+      <label class="search"
+        ><i data-icon="search"></i
+        ><input
+          type="search"
+          id="city-search"
+          placeholder="搜索城市或国家"
+          aria-label="搜索城市或国家"
+          autocomplete="off"
+      /></label>
+      <div id="city-options" class="city-options"></div>
+    </dialog>
+    <div role="status" id="app-status" class="toast" hidden></div>
+    <noscript>请启用 JavaScript 以打开地图和点位列表。</noscript>
+  </body>
+</html>

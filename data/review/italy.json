@@ -1,0 +1,3450 @@
+{
+  "italy/florence": [
+    {
+      "id": "node/11094141733",
+      "name": "Firenze SMN · Binario 5",
+      "name_zh": "SMN 火车站第 5 站台厕所",
+      "address": "Piazza della Stazione, 50123 Firenze FI, Italia",
+      "fee": "yes",
+      "charge": "€1.00",
+      "access": "yes",
+      "status": "uncertain",
+      "access_note": "第 5 站台厕所旅游局标 €1；另有 SMN 站内游客报 €1.20，入口未能对应。周日营业说法有冲突。",
+      "reports": [
+        {
+          "date": "2026-10-13",
+          "kind": "conflict",
+          "code": "",
+          "note": "游客报 SMN 站内某厕所 €1.20，可用现金或刷卡。未注明是否为第 5 站台。",
+          "url": "https://www.xiaohongshu.com/explore/6acce3cc00000000020122f9"
+        }
+      ],
+      "sources": [
+        {
+          "label": "佛罗伦萨市官方旅游局：该厕所详情",
+          "url": "https://www.destinationflorence.com/it/punti-di-interesse/bagno-pubblico-interno-stazione-smn-binario-5"
+        },
+        {
+          "label": "佛罗伦萨市公共厕所 GIS（CC BY 4.0）",
+          "url": "https://datigis.comune.fi.it/resources/open-data/4552212f-f72b-4b2f-a99a-fdfca8ba4fb5/feelflorence_bagni_pubblici.geojson"
+        },
+        {
+          "label": "OpenStreetMap · 设施位置",
+          "url": "https://www.openstreetmap.org/node/11094141733"
+        }
+      ],
+      "password": null,
+      "code_confirmed_at": null,
+      "description": null,
+      "reviewed_at": "2026-11-26",
+      "opening_hours": "单页：周一至六 07:00–22:00，周日关闭；GIS：每天 07:00–22:00，需现场核实。"
+    },
+    {
+      "id": "review/fortezza-da-basso-viale-filippo-strozzi",
+      "name": "Fortezza da Basso · Viale Filippo Strozzi",
+      "name_zh": "Fortezza da Basso 公园厕所",
+      "address": "Viale Filippo Strozzi, 1, 50129 Firenze FI, Italia",
+      "fee": null,
+      "charge": null,
+      "access": "no",
+      "status": "closed",
+      "access_note": "季节性设施，仅在指定夏季活动开放期间可用。",
+      "reports": [],
+      "sources": [
+        {
+          "label": "佛罗伦萨市官方旅游局：该厕所详情",
+          "url": "https://www.destinationflorence.com/it/punti-di-interesse/bagno-pubblico-fortezza-da-basso-temporaneamente-chiuso"
+        },
+        {
+          "label": "佛罗伦萨市公共厕所 GIS（CC BY 4.0）",
+          "url": "https://datigis.comune.fi.it/resources/open-data/4552212f-f72b-4b2f-a99a-fdfca8ba4fb5/feelflorence_bagni_pubblici.geojson"
+        }
+      ],
+      "password": null,
+      "code_confirmed_at": null,
+      "description": null,
+      "reviewed_at": "2026-11-25",
+      "coordinates": [
+        11.2487085,
+        43.7817072
+      ],
+      "opening_hours": "官方：临时关闭；只在 Spazio Estivo / Estate Fiorentina 夏季活动期间开放。"
+    },
+    {
+      "id": "review/giardini-di-lungarno-pecori-giraldi",
+      "name": "Giardini di Lungarno Pecori Giraldi",
+      "name_zh": "Lungarno Pecori Giraldi 河畔公园厕所",
+      "address": "Lungarno Guglielmo Pecori Giraldi, 50126 Firenze FI, Italia",
+      "fee": "yes",
+      "charge": "€1.00",
+      "access": "yes",
+      "status": "open",
+      "access_note": "公众付费，有工作人员；自动收费机及 POS。",
+      "reports": [],
+      "sources": [
+        {
+          "label": "佛罗伦萨市官方旅游局：该厕所详情",
+          "url": "https://www.destinationflorence.com/it/punti-di-interesse/bagno-pubblico-giardini-di-lungarno-pecori-giraldi"
+        },
+        {
+          "label": "佛罗伦萨市公共厕所 GIS（CC BY 4.0）",
+          "url": "https://datigis.comune.fi.it/resources/open-data/4552212f-f72b-4b2f-a99a-fdfca8ba4fb5/feelflorence_bagni_pubblici.geojson"
+        }
+      ],
+      "password": null,
+      "code_confirmed_at": null,
+      "description": null,
+      "reviewed_at": "2026-11-25",
+      "coordinates": [
+        11.2711634,
+        43.7658455
+      ],
+      "opening_hours": "每天 09:30–19:30。"
+    },
+    {
+      "id": "review/mercato-centrale-via-dellariento",
+      "name": "Mercato Centrale · Via dell’Ariento",
+      "name_zh": "Mercato Centrale 中央市场 / Via dell’Ariento 厕所",
+      "address": "Piazza del Mercato Centrale, Via dell'Ariento, 50123 Firenze FI, Italia",
+      "fee": null,
+      "charge": null,
+      "access": null,
+      "status": "open",
+      "access_note": "市场内，官方列私人管理。",
+      "reports": [],
+      "sources": [
+        {
+          "label": "佛罗伦萨市官方旅游局：该厕所详情",
+          "url": "https://www.destinationflorence.com/it/punti-di-interesse/bagno-pubblico-interno-mercato-centrale-dellariento"
+        },
+        {
+          "label": "佛罗伦萨市公共厕所 GIS（CC BY 4.0）",
+          "url": "https://datigis.comune.fi.it/resources/open-data/4552212f-f72b-4b2f-a99a-fdfca8ba4fb5/feelflorence_bagni_pubblici.geojson"
+        }
+      ],
+      "password": null,
+      "code_confirmed_at": null,
+      "description": null,
+      "reviewed_at": "2026-11-25",
+      "coordinates": [
+        11.2530181,
+        43.776587
+      ],
+      "opening_hours": "周一至六 07:00–15:00；周日关闭。"
+    },
+    {
+      "id": "way/473821025",
+      "name": "Parco delle Cascine · Piazzale Kennedy",
+      "name_zh": "Cascine 公园 Kennedy 厕所",
+      "address": "Piazzale J. F. Kennedy, Firenze FI, Italia",
+      "fee": "yes",
+      "charge": "€1.00",
+      "access": "yes",
+      "status": "uncertain",
+      "access_note": "公众付费，有工作人员；自动收费机及 POS；官方标无障碍。",
+      "reports": [],
+      "sources": [
+        {
+          "label": "佛罗伦萨市官方旅游局：该厕所详情",
+          "url": "https://www.destinationflorence.com/it/punti-di-interesse/bagno-pubblico-parco-delle-cascine-viale-kennedy-piazzale-del-re"
+        },
+        {
+          "label": "佛罗伦萨市公共厕所 GIS（CC BY 4.0）",
+          "url": "https://datigis.comune.fi.it/resources/open-data/4552212f-f72b-4b2f-a99a-fdfca8ba4fb5/feelflorence_bagni_pubblici.geojson"
+        },
+        {
+          "label": "OpenStreetMap · 设施位置",
+          "url": "https://www.openstreetmap.org/way/473821025"
+        }
+      ],
+      "password": null,
+      "code_confirmed_at": null,
+      "description": null,
+      "reviewed_at": "2026-11-25",
+      "opening_hours": "周一 09:30–19:30；周二 07:00–19:30；周三至六 09:30–19:30；周日未明确。"
+    },
+    {
+      "id": "review/piazza-dazeglio",
+      "name": "Piazza d’Azeglio",
+      "name_zh": "Piazza d’Azeglio 公园厕所",
+      "address": "Piazza Massimo D'Azeglio, 50121 Firenze FI, Italia",
+      "fee": null,
+      "charge": null,
+      "access": "no",
+      "status": "closed",
+      "access_note": "官方注明装修临时关闭。",
+      "reports": [],
+      "sources": [
+        {
+          "label": "佛罗伦萨市官方旅游局：该厕所详情",
+          "url": "https://www.destinationflorence.com/it/punti-di-interesse/bagno-pubblico-piazza-dazeglio-temporaneamente-chiuso"
+        },
+        {
+          "label": "佛罗伦萨市公共厕所 GIS（CC BY 4.0）",
+          "url": "https://datigis.comune.fi.it/resources/open-data/4552212f-f72b-4b2f-a99a-fdfca8ba4fb5/feelflorence_bagni_pubblici.geojson"
+        }
+      ],
+      "password": null,
+      "code_confirmed_at": null,
+      "description": null,
+      "reviewed_at": "2026-11-25",
+      "coordinates": [
+        11.2677898,
+        43.774528
+      ],
+      "opening_hours": "临时关闭，未公布重开日期。"
+    },
+    {
+      "id": "node/3426464890",
+      "name": "Giardino del Gratta · Piazza dei Ciompi",
+      "name_zh": "Piazza dei Ciompi / Giardino del Gratta 厕所",
+      "address": "Piazza dei Ciompi, 50122 Firenze FI, Italia",
+      "fee": "yes",
+      "charge": "€1.00",
+      "access": "yes",
+      "status": "open",
+      "access_note": "公众付费，有工作人员；位于 Giardino del Gratta。",
+      "reports": [],
+      "sources": [
+        {
+          "label": "佛罗伦萨市官方旅游局：该厕所详情",
+          "url": "https://www.destinationflorence.com/it/punti-di-interesse/bagno-pubblico-piazza-dei-ciompi"
+        },
+        {
+          "label": "佛罗伦萨市公共厕所 GIS（CC BY 4.0）",
+          "url": "https://datigis.comune.fi.it/resources/open-data/4552212f-f72b-4b2f-a99a-fdfca8ba4fb5/feelflorence_bagni_pubblici.geojson"
+        },
+        {
+          "label": "OpenStreetMap · 设施位置",
+          "url": "https://www.openstreetmap.org/node/3426464890"
+        }
+      ],
+      "password": null,
+      "code_confirmed_at": null,
+      "description": null,
+      "reviewed_at": "2026-11-25",
+      "opening_hours": "每天 09:30–19:30。"
+    },
+    {
+      "id": "way/1192826626",
+      "name": "Piazza Indipendenza",
+      "name_zh": "Piazza Indipendenza 厕所",
+      "address": "Piazza della Indipendenza, 50129 Firenze FI, Italia",
+      "fee": null,
+      "charge": null,
+      "access": "no",
+      "status": "closed",
+      "access_note": "投币式自清洁厕所；官网标题标关闭。",
+      "reports": [],
+      "sources": [
+        {
+          "label": "佛罗伦萨市官方旅游局：该厕所详情",
+          "url": "https://www.destinationflorence.com/it/punti-di-interesse/bagno-pubblico-piazza-indipendenza-temporaneamente-chiuso"
+        },
+        {
+          "label": "佛罗伦萨市公共厕所 GIS（CC BY 4.0）",
+          "url": "https://datigis.comune.fi.it/resources/open-data/4552212f-f72b-4b2f-a99a-fdfca8ba4fb5/feelflorence_bagni_pubblici.geojson"
+        },
+        {
+          "label": "OpenStreetMap · 设施位置",
+          "url": "https://www.openstreetmap.org/way/1192826626"
+        }
+      ],
+      "password": null,
+      "code_confirmed_at": null,
+      "description": null,
+      "reviewed_at": "2026-11-26",
+      "opening_hours": "临时关闭。"
+    },
+    {
+      "id": "review/parco-delle-cascine-viale-della-catena",
+      "name": "Parco delle Cascine · Viale della Catena",
+      "name_zh": "Cascine 公园 Viale della Catena 厕所",
+      "address": "Viale della Catena, 50144 Firenze FI, Italia",
+      "fee": null,
+      "charge": null,
+      "access": "no",
+      "status": "closed",
+      "access_note": "官方标临时关闭；原列无障碍。",
+      "reports": [],
+      "sources": [
+        {
+          "label": "佛罗伦萨市官方旅游局：该厕所详情",
+          "url": "https://www.destinationflorence.com/it/punti-di-interesse/bagno-pubblico-piazzale-delle-cascine-viale-della-catena-temporaneamente-chiuso"
+        },
+        {
+          "label": "佛罗伦萨市公共厕所 GIS（CC BY 4.0）",
+          "url": "https://datigis.comune.fi.it/resources/open-data/4552212f-f72b-4b2f-a99a-fdfca8ba4fb5/feelflorence_bagni_pubblici.geojson"
+        }
+      ],
+      "password": null,
+      "code_confirmed_at": null,
+      "description": null,
+      "reviewed_at": "2026-11-25",
+      "coordinates": [
+        11.2299692,
+        43.7772267
+      ],
+      "opening_hours": "临时关闭。"
+    },
+    {
+      "id": "node/13232528420",
+      "name": "Le Murate · Piazza Madonna della Neve",
+      "name_zh": "Le Murate / Piazza Madonna della Neve 厕所",
+      "address": "Piazza della Madonna della Neve, 50122 Firenze FI, Italia",
+      "fee": "yes",
+      "charge": "€0.50",
+      "access": "yes",
+      "status": "open",
+      "access_note": "公众投币式自清洁厕所，请备硬币。",
+      "reports": [],
+      "sources": [
+        {
+          "label": "佛罗伦萨市官方旅游局：该厕所详情",
+          "url": "https://www.destinationflorence.com/it/punti-di-interesse/bagno-pubblico-le-murate-piazza-madonna-della-neve"
+        },
+        {
+          "label": "佛罗伦萨市公共厕所 GIS（CC BY 4.0）",
+          "url": "https://datigis.comune.fi.it/resources/open-data/4552212f-f72b-4b2f-a99a-fdfca8ba4fb5/feelflorence_bagni_pubblici.geojson"
+        },
+        {
+          "label": "OpenStreetMap · 设施位置",
+          "url": "https://www.openstreetmap.org/node/13232528420"
+        }
+      ],
+      "password": null,
+      "code_confirmed_at": null,
+      "description": null,
+      "reviewed_at": "2026-11-25",
+      "opening_hours": "官网列每天 24 小时。"
+    },
+    {
+      "id": "node/2724221264",
+      "name": "Centro Arte e Cultura · Piazza San Giovanni 7",
+      "name_zh": "大教堂 San Giovanni 7 公共厕所",
+      "address": "Piazza di San Giovanni, 7, 50123 Firenze FI, Italia",
+      "fee": "yes",
+      "charge": "€1.00",
+      "access": "yes",
+      "status": "open",
+      "access_note": "大教堂旁 Centro Arte e Cultura 服务中心内。可从 San Giovanni 7 号找入口。",
+      "reports": [],
+      "sources": [
+        {
+          "label": "佛罗伦萨市官方旅游局：该厕所详情",
+          "url": "https://www.destinationflorence.com/it/punti-di-interesse/bagno-pubblico-piazza-san-giovanni"
+        },
+        {
+          "label": "佛罗伦萨市公共厕所 GIS（CC BY 4.0）",
+          "url": "https://datigis.comune.fi.it/resources/open-data/4552212f-f72b-4b2f-a99a-fdfca8ba4fb5/feelflorence_bagni_pubblici.geojson"
+        },
+        {
+          "label": "大教堂运营方：San Giovanni 7 服务中心及节日时段",
+          "url": "https://duomo.firenze.it/en/news/11381/new-ticket-office-in-piazza-san-giovanni-no_-7"
+        },
+        {
+          "label": "OpenStreetMap · 设施位置",
+          "url": "https://www.openstreetmap.org/node/2724221264"
+        }
+      ],
+      "password": null,
+      "code_confirmed_at": null,
+      "description": null,
+      "reviewed_at": "2026-11-26",
+      "opening_hours": "周一至六 08:00–19:00；周日及宗教节日 10:15–17:45。",
+      "coordinates": [
+        11.2550877,
+        43.7737216
+      ]
+    },
+    {
+      "id": "node/3426437563",
+      "name": "Piazza Santa Maria Novella 18",
+      "name_zh": "Santa Maria Novella 广场 18 号厕所",
+      "address": "Piazza di Santa Maria Novella, 18, 50123 Firenze FI, Italia",
+      "fee": "yes",
+      "charge": "€1.00",
+      "access": "yes",
+      "status": "open",
+      "access_note": "公众付费；Fratellanza Militare 内，有工作人员、自动收费机及 POS。",
+      "reports": [],
+      "sources": [
+        {
+          "label": "佛罗伦萨市官方旅游局：该厕所详情",
+          "url": "https://www.destinationflorence.com/it/punti-di-interesse/bagno-pubblico-piazza-santa-maria-novella"
+        },
+        {
+          "label": "佛罗伦萨市公共厕所 GIS（CC BY 4.0）",
+          "url": "https://datigis.comune.fi.it/resources/open-data/4552212f-f72b-4b2f-a99a-fdfca8ba4fb5/feelflorence_bagni_pubblici.geojson"
+        },
+        {
+          "label": "OpenStreetMap · 设施位置",
+          "url": "https://www.openstreetmap.org/node/3426437563"
+        }
+      ],
+      "password": null,
+      "code_confirmed_at": null,
+      "description": null,
+      "reviewed_at": "2026-11-25",
+      "opening_hours": "每天 09:30–19:30；不沿用已过期的 2026-11-04 特别晚间开放。"
+    },
+    {
+      "id": "node/5881518117",
+      "name": "Piazza Santo Spirito",
+      "name_zh": "Santo Spirito 广场厕所",
+      "address": "Via Santo Spirito, 50125 Firenze FI, Italia",
+      "fee": "yes",
+      "charge": "€1.00",
+      "access": "yes",
+      "status": "uncertain",
+      "access_note": "意大利文页列正常营业；英文页正文仍写装修关闭。",
+      "reports": [],
+      "sources": [
+        {
+          "label": "佛罗伦萨市官方旅游局：该厕所详情",
+          "url": "https://www.destinationflorence.com/it/punti-di-interesse/bagno-pubblico-piazza-santo-spirito"
+        },
+        {
+          "label": "佛罗伦萨市公共厕所 GIS（CC BY 4.0）",
+          "url": "https://datigis.comune.fi.it/resources/open-data/4552212f-f72b-4b2f-a99a-fdfca8ba4fb5/feelflorence_bagni_pubblici.geojson"
+        },
+        {
+          "label": "同一厕所官方英文页：仍保留装修关闭文本",
+          "url": "https://www.destinationflorence.com/en/points-interest/public-toilet-piazza-santo-spirito"
+        },
+        {
+          "label": "OpenStreetMap · 设施位置",
+          "url": "https://www.openstreetmap.org/node/5881518117"
+        }
+      ],
+      "password": null,
+      "code_confirmed_at": null,
+      "description": null,
+      "reviewed_at": "2026-11-25",
+      "opening_hours": "意大利文：每天 09:30–19:30；英文：装修关闭。"
+    },
+    {
+      "id": "node/6436830649",
+      "name": "Porte Sante · San Miniato al Monte",
+      "name_zh": "Porte Sante / San Miniato al Monte 厕所",
+      "address": "Via delle Porte Sante, 34, 50125 Firenze FI, Italia",
+      "fee": "yes",
+      "charge": "€1.00",
+      "access": "yes",
+      "status": "open",
+      "access_note": "公众付费；工作人员、自动收费机及 POS；官方标无障碍。",
+      "reports": [],
+      "sources": [
+        {
+          "label": "佛罗伦萨市官方旅游局：该厕所详情",
+          "url": "https://www.destinationflorence.com/it/punti-di-interesse/bagno-pubblico-porte-sante-san-miniato-al-monte"
+        },
+        {
+          "label": "佛罗伦萨市公共厕所 GIS（CC BY 4.0）",
+          "url": "https://datigis.comune.fi.it/resources/open-data/4552212f-f72b-4b2f-a99a-fdfca8ba4fb5/feelflorence_bagni_pubblici.geojson"
+        },
+        {
+          "label": "OpenStreetMap · 设施位置",
+          "url": "https://www.openstreetmap.org/node/6436830649"
+        }
+      ],
+      "password": null,
+      "code_confirmed_at": null,
+      "description": null,
+      "reviewed_at": "2026-11-25",
+      "opening_hours": "常规每天 10:00–18:00。"
+    },
+    {
+      "id": "review/via-della-stufa",
+      "name": "Via della Stufa",
+      "name_zh": "Via della Stufa 厕所",
+      "address": "Via della Stufa, 50123 Firenze FI, Italia",
+      "fee": "yes",
+      "charge": "€1.00",
+      "access": "yes",
+      "status": "open",
+      "access_note": "公众付费，有工作人员及闸机；有儿童护理台。",
+      "reports": [],
+      "sources": [
+        {
+          "label": "佛罗伦萨市官方旅游局：该厕所详情",
+          "url": "https://www.destinationflorence.com/it/punti-di-interesse/bagno-pubblico-della-stufa"
+        },
+        {
+          "label": "佛罗伦萨市公共厕所 GIS（CC BY 4.0）",
+          "url": "https://datigis.comune.fi.it/resources/open-data/4552212f-f72b-4b2f-a99a-fdfca8ba4fb5/feelflorence_bagni_pubblici.geojson"
+        }
+      ],
+      "password": null,
+      "code_confirmed_at": null,
+      "description": null,
+      "reviewed_at": "2026-11-25",
+      "coordinates": [
+        11.2548589,
+        43.7759325
+      ],
+      "opening_hours": "每天 09:30–19:30。"
+    },
+    {
+      "id": "node/1107371906",
+      "name": "Via dello Sprone",
+      "name_zh": "Via dello Sprone 厕所",
+      "address": "Via dello Sprone, 50125 Firenze FI, Italia",
+      "fee": "yes",
+      "charge": "€1.00",
+      "access": "yes",
+      "status": "open",
+      "access_note": "公众付费，有工作人员、闸机；儿童及成人护理台。",
+      "reports": [],
+      "sources": [
+        {
+          "label": "佛罗伦萨市官方旅游局：该厕所详情",
+          "url": "https://www.destinationflorence.com/it/punti-di-interesse/bagno-pubblico-dello-sprone"
+        },
+        {
+          "label": "佛罗伦萨市公共厕所 GIS（CC BY 4.0）",
+          "url": "https://datigis.comune.fi.it/resources/open-data/4552212f-f72b-4b2f-a99a-fdfca8ba4fb5/feelflorence_bagni_pubblici.geojson"
+        },
+        {
+          "label": "OpenStreetMap · 设施位置",
+          "url": "https://www.openstreetmap.org/node/1107371906"
+        }
+      ],
+      "password": null,
+      "code_confirmed_at": null,
+      "description": null,
+      "reviewed_at": "2026-11-25",
+      "opening_hours": "每天 09:30–19:30。"
+    },
+    {
+      "id": "node/3426422284",
+      "name": "Via Filippina",
+      "name_zh": "Via Filippina 厕所",
+      "address": "Via Filippina, 50122 Firenze FI, Italia",
+      "fee": "yes",
+      "charge": "€1.00",
+      "access": "yes",
+      "status": "open",
+      "access_note": "公众付费，有工作人员；闸机及 POS；儿童及成人护理台。",
+      "reports": [],
+      "sources": [
+        {
+          "label": "佛罗伦萨市官方旅游局：该厕所详情",
+          "url": "https://www.destinationflorence.com/it/punti-di-interesse/bagno-pubblico-filippina"
+        },
+        {
+          "label": "佛罗伦萨市公共厕所 GIS（CC BY 4.0）",
+          "url": "https://datigis.comune.fi.it/resources/open-data/4552212f-f72b-4b2f-a99a-fdfca8ba4fb5/feelflorence_bagni_pubblici.geojson"
+        },
+        {
+          "label": "OpenStreetMap · 设施位置",
+          "url": "https://www.openstreetmap.org/node/3426422284"
+        }
+      ],
+      "password": null,
+      "code_confirmed_at": null,
+      "description": null,
+      "reviewed_at": "2026-11-25",
+      "opening_hours": "每天 09:30–19:30。"
+    },
+    {
+      "id": "node/468096585",
+      "name": "Viale Galileo Galilei",
+      "name_zh": "Viale Galileo Galilei 厕所",
+      "address": "Viale Galilei   Firenze",
+      "fee": "yes",
+      "charge": "€1.00",
+      "access": "yes",
+      "status": "open",
+      "access_note": "公众付费，有工作人员；只接受现金硬币。",
+      "reports": [],
+      "sources": [
+        {
+          "label": "佛罗伦萨市官方旅游局：该厕所详情",
+          "url": "https://www.destinationflorence.com/it/punti-di-interesse/bagno-pubblico-viale-galileo-galilei"
+        },
+        {
+          "label": "佛罗伦萨市公共厕所 GIS（CC BY 4.0）",
+          "url": "https://datigis.comune.fi.it/resources/open-data/4552212f-f72b-4b2f-a99a-fdfca8ba4fb5/feelflorence_bagni_pubblici.geojson"
+        },
+        {
+          "label": "OpenStreetMap · 设施位置",
+          "url": "https://www.openstreetmap.org/node/468096585"
+        }
+      ],
+      "password": null,
+      "code_confirmed_at": null,
+      "description": null,
+      "reviewed_at": "2026-11-25",
+      "opening_hours": "每天 09:30–19:30。"
+    },
+    {
+      "id": "node/4789950196",
+      "name": "Piazza Dalmazia",
+      "name_zh": "Piazza Dalmazia 厕所",
+      "address": "Piazza Dalmazia, Firenze FI, Italia",
+      "fee": null,
+      "charge": null,
+      "access": "no",
+      "status": "closed",
+      "access_note": "投币式自清洁厕所；官方标题标关闭。",
+      "reports": [],
+      "sources": [
+        {
+          "label": "佛罗伦萨市官方旅游局：该厕所详情",
+          "url": "https://www.destinationflorence.com/it/punti-di-interesse/bagno-pubblico-piazza-dalmazia-temporaneamente-chiuso"
+        },
+        {
+          "label": "佛罗伦萨市公共厕所 GIS（CC BY 4.0）",
+          "url": "https://datigis.comune.fi.it/resources/open-data/4552212f-f72b-4b2f-a99a-fdfca8ba4fb5/feelflorence_bagni_pubblici.geojson"
+        },
+        {
+          "label": "OpenStreetMap · 设施位置",
+          "url": "https://www.openstreetmap.org/node/4789950196"
+        }
+      ],
+      "password": null,
+      "code_confirmed_at": null,
+      "description": null,
+      "reviewed_at": "2026-11-25",
+      "opening_hours": "临时关闭；页面另保留 H24，勿依赖。"
+    },
+    {
+      "id": "node/7285437454",
+      "name": "Piazza delle Cure",
+      "name_zh": "Piazza delle Cure 厕所",
+      "address": "Piazza delle Cure, Firenze FI, Italia",
+      "fee": null,
+      "charge": null,
+      "access": "no",
+      "status": "closed",
+      "access_note": "铁路一侧的投币式自清洁厕所。",
+      "reports": [],
+      "sources": [
+        {
+          "label": "佛罗伦萨市官方旅游局：该厕所详情",
+          "url": "https://www.destinationflorence.com/it/punti-di-interesse/bagno-pubblico-piazza-delle-cure-temporaneamente-chiuso"
+        },
+        {
+          "label": "佛罗伦萨市公共厕所 GIS（CC BY 4.0）",
+          "url": "https://datigis.comune.fi.it/resources/open-data/4552212f-f72b-4b2f-a99a-fdfca8ba4fb5/feelflorence_bagni_pubblici.geojson"
+        },
+        {
+          "label": "OpenStreetMap · 设施位置",
+          "url": "https://www.openstreetmap.org/node/7285437454"
+        }
+      ],
+      "password": null,
+      "code_confirmed_at": null,
+      "description": null,
+      "reviewed_at": "2026-11-25",
+      "opening_hours": "临时关闭。"
+    },
+    {
+      "id": "review/piazza-savonarola",
+      "name": "Piazza Savonarola",
+      "name_zh": "Piazza Savonarola 厕所",
+      "address": "Piazza Fra' Girolamo Savonarola, 50132 Firenze FI, Italia",
+      "fee": null,
+      "charge": null,
+      "access": "no",
+      "status": "closed",
+      "access_note": "公园内，售货亭及披萨店一侧，投币式。",
+      "reports": [],
+      "sources": [
+        {
+          "label": "佛罗伦萨市官方旅游局：该厕所详情",
+          "url": "https://www.destinationflorence.com/it/punti-di-interesse/bagno-pubblico-piazza-savonarola-temporaneamente-chiuso"
+        },
+        {
+          "label": "佛罗伦萨市公共厕所 GIS（CC BY 4.0）",
+          "url": "https://datigis.comune.fi.it/resources/open-data/4552212f-f72b-4b2f-a99a-fdfca8ba4fb5/feelflorence_bagni_pubblici.geojson"
+        }
+      ],
+      "password": null,
+      "code_confirmed_at": null,
+      "description": null,
+      "reviewed_at": "2026-11-25",
+      "coordinates": [
+        11.2666813,
+        43.78167
+      ],
+      "opening_hours": "临时关闭。"
+    },
+    {
+      "id": "review/giardino-delle-rose",
+      "name": "Giardino delle Rose",
+      "name_zh": "玫瑰园 Giardino delle Rose 厕所",
+      "address": "Giardino delle Rose, Viale Giuseppe Poggi, 2, 50125 Firenze FI, Italia",
+      "fee": "no",
+      "charge": null,
+      "access": "yes",
+      "status": "uncertain",
+      "access_note": "园内设施，旅游局公布免费，开放时间仅有 2024 年夏季记录，请先向园方核对。",
+      "reports": [],
+      "sources": [
+        {
+          "label": "佛罗伦萨市官方旅游局：该厕所详情",
+          "url": "https://www.destinationflorence.com/it/punti-di-interesse/bagno-pubblico-giardino-delle-rose"
+        }
+      ],
+      "password": null,
+      "code_confirmed_at": null,
+      "description": null,
+      "reviewed_at": "2026-11-25",
+      "coordinates": [
+        11.2630744,
+        43.7632016
+      ],
+      "opening_hours": "当前/冬季时段未核实；仅有 2024 年夏季 09:00–20:00 旧表。"
+    },
+    {
+      "id": "review/giardino-dellorticoltura",
+      "name": "Giardino dell’Orticoltura",
+      "name_zh": "Orticoltura 花园/图书馆厕所",
+      "address": "Giardino dell'Orticoltura, Via Vittorio Emanuele II, 4, 50139 Firenze FI, Italia",
+      "fee": "no",
+      "charge": null,
+      "access": "yes",
+      "status": "uncertain",
+      "access_note": "园内设施，旅游局公布免费，开放时间仅有 2024 年夏季记录，请先向园方核对。",
+      "reports": [],
+      "sources": [
+        {
+          "label": "佛罗伦萨市官方旅游局：该厕所详情",
+          "url": "https://www.destinationflorence.com/it/punti-di-interesse/bagno-pubblico-orticoltura"
+        }
+      ],
+      "password": null,
+      "code_confirmed_at": null,
+      "description": null,
+      "reviewed_at": "2026-11-25",
+      "coordinates": [
+        11.261921,
+        43.7872948
+      ],
+      "opening_hours": "当前/冬季时段未核实；仅有 2024 年夏季每天 09:00–20:00 旧表。"
+    },
+    {
+      "id": "node/11090486294",
+      "name": "Mercato di Sant’Ambrogio",
+      "name_zh": "Sant’Ambrogio 市场 / Piazza Ghiberti 厕所",
+      "address": "Piazza Lorenzo Ghiberti, 50122 Firenze FI, Italia",
+      "fee": "yes",
+      "charge": "€1.00",
+      "access": "yes",
+      "status": "open",
+      "access_note": "公众付费；自动收费机或 POS。",
+      "reports": [],
+      "sources": [
+        {
+          "label": "佛罗伦萨市官方旅游局：该厕所详情",
+          "url": "https://www.destinationflorence.com/de/node/15707"
+        },
+        {
+          "label": "OpenStreetMap · 设施位置",
+          "url": "https://www.openstreetmap.org/node/11090486294"
+        }
+      ],
+      "password": null,
+      "code_confirmed_at": null,
+      "description": null,
+      "reviewed_at": "2026-11-25",
+      "opening_hours": "每天 07:00–17:00。"
+    },
+    {
+      "id": "review/piazza-dellisolotto",
+      "name": "Piazza dell’Isolotto",
+      "name_zh": "Piazza dell’Isolotto 厕所",
+      "address": "Piazza dell'Isolotto, 50142 Firenze FI, Italia",
+      "fee": "yes",
+      "charge": "€0.20",
+      "access": "yes",
+      "status": "open",
+      "access_note": "公众投币式自清洁厕所。",
+      "reports": [],
+      "sources": [
+        {
+          "label": "佛罗伦萨市官方旅游局：该厕所详情",
+          "url": "https://www.destinationflorence.com/en/points-interest/public-toilet-piazza-dellisolotto"
+        }
+      ],
+      "password": null,
+      "code_confirmed_at": null,
+      "description": null,
+      "reviewed_at": "2026-11-25",
+      "coordinates": [
+        11.2168728,
+        43.7779967
+      ],
+      "opening_hours": "官网列每天 24 小时。"
+    },
+    {
+      "id": "review/giardino-della-bizzarria",
+      "name": "Giardino della Bizzarria",
+      "name_zh": "Bizzarria 厕所",
+      "address": "Via del Giardino della Bizzarria, 50127",
+      "fee": null,
+      "charge": null,
+      "access": "no",
+      "status": "closed",
+      "access_note": "自清洁投币式，原有婴儿护理台。",
+      "reports": [],
+      "sources": [
+        {
+          "label": "佛罗伦萨市官方旅游局：该厕所详情",
+          "url": "https://www.destinationflorence.com/en/points-interest/public-toilet-bizzarria-temporarily-closed"
+        }
+      ],
+      "password": null,
+      "code_confirmed_at": null,
+      "description": null,
+      "reviewed_at": "2026-11-25",
+      "coordinates": [
+        11.2187237,
+        43.7958245
+      ],
+      "opening_hours": "临时关闭。"
+    },
+    {
+      "id": "review/giardini-di-via-maragliano",
+      "name": "Giardini di Via Maragliano",
+      "name_zh": "Via Maragliano 公园厕所",
+      "address": "Via Maragliano, Firenze FI, Italia",
+      "fee": "yes",
+      "charge": "€0.50",
+      "access": "yes",
+      "status": "open",
+      "access_note": "公园内投币式自清洁厕所，只收硬币；随公园开放。",
+      "reports": [],
+      "sources": [
+        {
+          "label": "佛罗伦萨市官方旅游局：该厕所详情",
+          "url": "https://www.destinationflorence.com/en/points-interest/public-toilet-maragliano"
+        },
+        {
+          "label": "官方意大利文：2026–2027 冬季时段",
+          "url": "https://www.destinationflorence.com/it/punti-di-interesse/bagno-pubblico-maragliano"
+        }
+      ],
+      "password": null,
+      "code_confirmed_at": null,
+      "description": null,
+      "reviewed_at": "2026-11-25",
+      "coordinates": [
+        11.2382187,
+        43.7845234
+      ],
+      "opening_hours": "2026-10-01 至 2027-03-31 每天 07:30–20:00；2027-04-01 至 09-30 为 07:30–21:00。"
+    },
+    {
+      "id": "review/parco-dellanconella",
+      "name": "Parco dell’Anconella",
+      "name_zh": "Anconella 公园厕所",
+      "address": "Parco dell'Anconella impianti sportivi Firenze sud, Via Villamagna, 50126 Firenze FI, Italia",
+      "fee": null,
+      "charge": null,
+      "access": "no",
+      "status": "closed",
+      "access_note": "季节性设施，约 6 至 9 月开放，11 月核验时为冬季关闭。",
+      "reports": [],
+      "sources": [
+        {
+          "label": "佛罗伦萨市官方旅游局：该厕所详情",
+          "url": "https://www.destinationflorence.com/en/points-interest/public-toilet-parco-dellanconella"
+        },
+        {
+          "label": "官方意大利文：约 6–9 月开放",
+          "url": "https://www.destinationflorence.com/it/punti-di-interesse/bagno-pubblico-parco-dellanconella"
+        }
+      ],
+      "password": null,
+      "code_confirmed_at": null,
+      "description": null,
+      "reviewed_at": "2026-11-25",
+      "coordinates": [
+        11.2982973,
+        43.7630641
+      ],
+      "opening_hours": "仅夏季开放，大约 06-01 至 09-30；具体小时未列。"
+    },
+    {
+      "id": "review/viale-aldo-moro",
+      "name": "Viale Aldo Moro",
+      "name_zh": "Viale Aldo Moro / Tuscany Hall 对面厕所",
+      "address": "Lungarno Aldo Moro, 50136 Firenze FI, Italia",
+      "fee": null,
+      "charge": null,
+      "access": "yes",
+      "status": "uncertain",
+      "access_note": "Tuscany Hall 对面食品亭附近。",
+      "reports": [],
+      "sources": [
+        {
+          "label": "佛罗伦萨市官方旅游局：该厕所详情",
+          "url": "https://www.destinationflorence.com/en/points-interest/public-toilet-viale-aldo-moro"
+        }
+      ],
+      "password": null,
+      "code_confirmed_at": null,
+      "description": null,
+      "reviewed_at": "2026-11-25",
+      "coordinates": [
+        11.2961886,
+        43.7670434
+      ],
+      "opening_hours": null
+    },
+    {
+      "id": "review/parco-villa-vogel",
+      "name": "Parco Villa Vogel",
+      "name_zh": "Villa Vogel 公园厕所",
+      "address": "Parco Villa Vogel, Via A. Canova, 72, 50142 Firenze FI, Italia",
+      "fee": null,
+      "charge": null,
+      "access": "yes",
+      "status": "uncertain",
+      "access_note": "园内酒吧旁。",
+      "reports": [],
+      "sources": [
+        {
+          "label": "佛罗伦萨市官方旅游局：该厕所详情",
+          "url": "https://www.destinationflorence.com/it/punti-di-interesse/bagno-pubblico-villa-vogel"
+        }
+      ],
+      "password": null,
+      "code_confirmed_at": null,
+      "description": null,
+      "reviewed_at": "2026-11-25",
+      "coordinates": [
+        11.2076856,
+        43.7756938
+      ],
+      "opening_hours": null
+    },
+    {
+      "id": "review/giardini-del-galluzzo-viale-de-tanini",
+      "name": "Giardini del Galluzzo · Viale de’ Tanini",
+      "name_zh": "Galluzzo / Viale de’ Tanini 厕所",
+      "address": "Viale Dè Tanini, 50125 Firenze FI, Italia",
+      "fee": null,
+      "charge": null,
+      "access": "yes",
+      "status": "uncertain",
+      "access_note": "Galluzzo 体育中心旁、公共花园附近。",
+      "reports": [],
+      "sources": [
+        {
+          "label": "佛罗伦萨市官方旅游局：该厕所详情",
+          "url": "https://www.destinationflorence.com/it/punti-di-interesse/bagno-pubblico-tanini-giardini-del-galluzzo"
+        }
+      ],
+      "password": null,
+      "code_confirmed_at": null,
+      "description": null,
+      "reviewed_at": "2026-11-25",
+      "coordinates": [
+        11.2303169,
+        43.7358043
+      ],
+      "opening_hours": null
+    },
+    {
+      "id": "review/cimitero-di-trespiano",
+      "name": "Cimitero di Trespiano",
+      "name_zh": "Trespiano 公墓停车区厕所",
+      "address": "Via Bolognese, 449, 50139 Firenze FI, Italia",
+      "fee": null,
+      "charge": null,
+      "access": "yes",
+      "status": "uncertain",
+      "access_note": "公墓外侧停车区。",
+      "reports": [],
+      "sources": [
+        {
+          "label": "佛罗伦萨市官方旅游局：该厕所详情",
+          "url": "https://www.destinationflorence.com/it/punti-di-interesse/bagno-pubblico-cimitero-di-trespiano"
+        }
+      ],
+      "password": null,
+      "code_confirmed_at": null,
+      "description": null,
+      "reviewed_at": "2026-11-25",
+      "coordinates": [
+        11.2865225,
+        43.8260135
+      ],
+      "opening_hours": null
+    },
+    {
+      "id": "review/giardini-di-bellariva",
+      "name": "Giardini di Bellariva",
+      "name_zh": "Bellariva 花园厕所",
+      "address": "Giardini di Bellariva, 50136 Firenze FI, Italia",
+      "fee": null,
+      "charge": null,
+      "access": "yes",
+      "status": "uncertain",
+      "access_note": "Giardini di Bellariva 内。",
+      "reports": [],
+      "sources": [
+        {
+          "label": "佛罗伦萨市官方旅游局：该厕所详情",
+          "url": "https://www.destinationflorence.com/it/punti-di-interesse/bagno-pubblico-giardini-di-bellariva"
+        }
+      ],
+      "password": null,
+      "code_confirmed_at": null,
+      "description": null,
+      "reviewed_at": "2026-11-25",
+      "coordinates": [
+        11.2901231,
+        43.766984
+      ],
+      "opening_hours": null
+    },
+    {
+      "id": "review/coin-loggia-del-grano",
+      "name": "Coin · Loggia del Grano",
+      "name_zh": "Coin / Loggia del Grano 厕所",
+      "address": "Piazza del Grano, 50122 Firenze FI, Italia",
+      "fee": null,
+      "charge": null,
+      "access": null,
+      "status": "open",
+      "access_note": "Coin 商场所在 Loggia del Grano；官方标无障碍电梯可达。",
+      "reports": [],
+      "sources": [
+        {
+          "label": "佛罗伦萨市官方旅游局：该厕所详情",
+          "url": "https://www.destinationflorence.com/it/punti-di-interesse/bagno-pubblico-co-coin-loggia-del-grano"
+        }
+      ],
+      "password": null,
+      "code_confirmed_at": null,
+      "description": null,
+      "reviewed_at": "2026-11-25",
+      "coordinates": [
+        11.2568334,
+        43.7683559
+      ],
+      "opening_hours": "官方列每天 10:00–20:00。"
+    },
+    {
+      "id": "review/area-pettini-burresi",
+      "name": "Area Pettini Burresi",
+      "name_zh": "Pettini Burresi 公园厕所",
+      "address": "Area Pettini Burresi, Via Faentina, 147n, 50133 Firenze FI, Italia",
+      "fee": null,
+      "charge": null,
+      "access": "yes",
+      "status": "uncertain",
+      "access_note": "Parco Pettini Burresi 内。",
+      "reports": [],
+      "sources": [
+        {
+          "label": "佛罗伦萨市官方旅游局：该厕所详情",
+          "url": "https://www.destinationflorence.com/it/punti-di-interesse/bagno-pubblico-area-pettini-burresi"
+        }
+      ],
+      "password": null,
+      "code_confirmed_at": null,
+      "description": null,
+      "reviewed_at": "2026-11-25",
+      "coordinates": [
+        11.2699945,
+        43.7918675
+      ],
+      "opening_hours": null
+    },
+    {
+      "id": "review/piazza-artusi-memoriale-di-auschwitz",
+      "name": "Piazza Artusi · Memoriale di Auschwitz",
+      "name_zh": "Piazza Artusi / Auschwitz Memorial 厕所",
+      "address": "Piazza Artusi, 50126 Firenze FI, Italia",
+      "fee": null,
+      "charge": null,
+      "access": "no",
+      "status": "closed",
+      "access_note": "纪念馆旁公共厕所。",
+      "reports": [],
+      "sources": [
+        {
+          "label": "佛罗伦萨市官方旅游局：该厕所详情",
+          "url": "https://www.destinationflorence.com/it/punti-di-interesse/bagno-pubblico-piazza-artusi-viale-giannottico-memoriale-di-auschwitz"
+        }
+      ],
+      "password": null,
+      "code_confirmed_at": null,
+      "description": null,
+      "reviewed_at": "2026-11-25",
+      "coordinates": [
+        11.2878434,
+        43.7573507
+      ],
+      "opening_hours": "临时关闭。"
+    },
+    {
+      "id": "review/villa-favard",
+      "name": "Villa Favard",
+      "name_zh": "Villa Favard 公园厕所",
+      "address": "Villa Favard di Rovezzano, Via di Rocca Tedalda, 451, 50136 Firenze FI, Italia",
+      "fee": null,
+      "charge": null,
+      "access": "no",
+      "status": "closed",
+      "access_note": "Villa Favard 公园内。",
+      "reports": [],
+      "sources": [
+        {
+          "label": "佛罗伦萨市官方旅游局：该厕所详情",
+          "url": "https://www.destinationflorence.com/it/punti-di-interesse/bagno-pubblico-villa-favard-temporaneamente-chiuso"
+        }
+      ],
+      "password": null,
+      "code_confirmed_at": null,
+      "description": null,
+      "reviewed_at": "2026-11-25",
+      "coordinates": [
+        11.3163599,
+        43.7682115
+      ],
+      "opening_hours": "临时关闭。"
+    },
+    {
+      "id": "review/giardino-antonino-caponnetto",
+      "name": "Giardino Antonino Caponnetto",
+      "name_zh": "Antonino Caponnetto 花园厕所",
+      "address": "Giardino Antonino Caponnetto, Lungarno del Tempio, 50, 50121 Firenze FI, Italia",
+      "fee": null,
+      "charge": null,
+      "access": "no",
+      "status": "closed",
+      "access_note": "Lungarno del Tempio 50 花园内。",
+      "reports": [],
+      "sources": [
+        {
+          "label": "佛罗伦萨市官方旅游局：该厕所详情",
+          "url": "https://www.destinationflorence.com/it/punti-di-interesse/bagno-pubblico-giardini-antonino-caponnetto-temporaneamente-chiuso"
+        }
+      ],
+      "password": null,
+      "code_confirmed_at": null,
+      "description": null,
+      "reviewed_at": "2026-11-25",
+      "coordinates": [
+        11.273382,
+        43.7657473
+      ],
+      "opening_hours": "临时关闭。"
+    },
+    {
+      "id": "review/viale-manfredo-fanti",
+      "name": "Viale Manfredo Fanti",
+      "name_zh": "Viale Manfredo Fanti 厕所",
+      "address": "Viale Manfredo Fanti, Firenze FI, Italia",
+      "fee": null,
+      "charge": null,
+      "access": "no",
+      "status": "closed",
+      "access_note": "入口在 Via Castelfidardo 一侧；原有护理台及无障碍设施。",
+      "reports": [],
+      "sources": [
+        {
+          "label": "佛罗伦萨市官方旅游局：该厕所详情",
+          "url": "https://www.destinationflorence.com/it/punti-di-interesse/bagno-pubblico-viale-manfredo-fanti-temporaneamente-chiuso"
+        }
+      ],
+      "password": null,
+      "code_confirmed_at": null,
+      "description": null,
+      "reviewed_at": "2026-11-25",
+      "coordinates": [
+        11.2876543,
+        43.7806021
+      ],
+      "opening_hours": "临时关闭。"
+    },
+    {
+      "id": "review/gallerie-degli-uffizi",
+      "name": "Gallerie degli Uffizi",
+      "name_zh": "乌菲兹美术馆内 WC",
+      "address": "Piazzale degli Uffizi, Firenze",
+      "fee": null,
+      "charge": null,
+      "access": "permit",
+      "status": "open",
+      "access_note": "馆内参观者使用；通常须持有效入场资格并通过安检。 各楼层设厕所；无障碍厕所在第一、第二层，另有出口附近新书店厕所，第二层无障碍厕所有需要请找工作人员。",
+      "reports": [],
+      "sources": [
+        {
+          "label": "乌菲兹官方服务与开放时间",
+          "url": "https://www.uffizi.it/en/the-uffizi"
+        },
+        {
+          "label": "乌菲兹官方无障碍厕所指引",
+          "url": "https://www.uffizi.it/en/notices/uffizi-galleries-accessibility-information"
+        },
+        {
+          "label": "OpenStreetMap：仅作建筑/园区定位",
+          "url": "https://www.openstreetmap.org/way/477279033"
+        }
+      ],
+      "password": null,
+      "code_confirmed_at": null,
+      "description": null,
+      "reviewed_at": "2026-11-25",
+      "coordinates": [
+        11.2554543,
+        43.7685053
+      ],
+      "opening_hours": "随馆开放，通常周二至日 08:15–18:30；周一、1 月 1 日、12 月 25 日闭馆。"
+    },
+    {
+      "id": "review/galleria-dellaccademia",
+      "name": "Galleria dell’Accademia",
+      "name_zh": "学院美术馆内 WC",
+      "address": "Via Ricasoli 58/60, Firenze",
+      "fee": null,
+      "charge": null,
+      "access": "permit",
+      "status": "open",
+      "access_note": "馆内参观者使用，须按博物馆参观线路行进。 官网明确厕所仅在参观线路末端可达。",
+      "reports": [],
+      "sources": [
+        {
+          "label": "学院美术馆：访问信息与厕所",
+          "url": "https://www.galleriaaccademiafirenze.it/visita/"
+        },
+        {
+          "label": "2026 官方访客手册",
+          "url": "https://www.galleriaaccademiafirenze.it/wp-content/uploads/2026/02/Galleria-Accademia-Fi-Kit-visita-IT.pdf"
+        },
+        {
+          "label": "OpenStreetMap：仅作建筑/园区定位",
+          "url": "https://www.openstreetmap.org/node/560308250"
+        }
+      ],
+      "password": null,
+      "code_confirmed_at": null,
+      "description": null,
+      "reviewed_at": "2026-11-25",
+      "coordinates": [
+        11.2587579,
+        43.7769174
+      ],
+      "opening_hours": "随馆开放，通常周二至日 08:15–18:50；周一、1 月 1 日、12 月 25 日闭馆。"
+    },
+    {
+      "id": "node/11143914430",
+      "name": "Palazzo Pitti · Cortile dell’Ammannati",
+      "name_zh": "皮蒂宫 Ammannati 中庭 WC",
+      "address": "Piazza de’ Pitti 1, Firenze",
+      "fee": null,
+      "charge": null,
+      "access": "permit",
+      "status": "open",
+      "access_note": "宫内中庭设施；进入中庭后的适用资格以工作人员为准。 无障碍厕所在中庭右侧、咖啡馆之后。",
+      "reports": [],
+      "sources": [
+        {
+          "label": "乌菲兹官方无障碍厕所指引",
+          "url": "https://www.uffizi.it/en/notices/uffizi-galleries-accessibility-information"
+        },
+        {
+          "label": "皮蒂宫时段",
+          "url": "https://www.uffizi.it/en/pitti-palace"
+        },
+        {
+          "label": "瓦萨里走廊结束后可使用中庭设施",
+          "url": "https://www.uffizi.it/en/notices/rules-for-accessing-the-vasari-corridor"
+        },
+        {
+          "label": "OpenStreetMap：仅作建筑/园区定位",
+          "url": "https://www.openstreetmap.org/node/4162393290"
+        },
+        {
+          "label": "OpenStreetMap · 设施位置",
+          "url": "https://www.openstreetmap.org/node/11143914430"
+        }
+      ],
+      "password": null,
+      "code_confirmed_at": null,
+      "description": null,
+      "reviewed_at": "2026-11-25",
+      "opening_hours": "宫内常规周二至日 08:15–18:30；周一、1 月 1 日、12 月 25 日闭馆。"
+    },
+    {
+      "id": "review/giardino-di-boboli",
+      "name": "Giardino di Boboli",
+      "name_zh": "波波里花园内 WC",
+      "address": "Giardino di Boboli, Firenze",
+      "fee": null,
+      "charge": null,
+      "access": "permit",
+      "status": "open",
+      "access_note": "已进入花园的访客使用；通常须有效花园入场资格。 官网确认 Prato dei Castagni 建筑内及 Annalena（Via Romana）入口处有普通与无障碍厕所；本标记仅代表园区，向工作人员问最近一处，勿沿直线导航。",
+      "reports": [],
+      "sources": [
+        {
+          "label": "乌菲兹官方：花园厕所位置",
+          "url": "https://www.uffizi.it/en/notices/uffizi-galleries-accessibility-information"
+        },
+        {
+          "label": "波波里花园时段",
+          "url": "https://www.uffizi.it/en/boboli-garden"
+        },
+        {
+          "label": "OpenStreetMap：仅作建筑/园区定位",
+          "url": "https://www.openstreetmap.org/way/24267141"
+        }
+      ],
+      "password": null,
+      "code_confirmed_at": null,
+      "description": null,
+      "reviewed_at": "2026-11-25",
+      "coordinates": [
+        11.2488187,
+        43.7631215
+      ],
+      "opening_hours": "1、2、11、12 月花园 08:15–16:30，末次入园提前 1 小时；每月首/末周一及 12 月 25 日关闭，恶劣天气可临时关闭。"
+    },
+    {
+      "id": "review/basilica-di-santa-croce",
+      "name": "Basilica di Santa Croce",
+      "name_zh": "圣十字建筑群内 WC",
+      "address": "Piazza Santa Croce / Largo Bargellini, Firenze",
+      "fee": null,
+      "charge": null,
+      "access": "permit",
+      "status": "open",
+      "access_note": "建筑群参观者使用；普通观光须有效门票。 位于第一回廊、出口附近；无障碍厕所请联系工作人员。",
+      "reports": [],
+      "sources": [
+        {
+          "label": "圣十字官方：厕所与参观规则",
+          "url": "https://www.santacroceopera.it/en/rules-and-faqs/"
+        },
+        {
+          "label": "OpenStreetMap：仅作建筑/园区定位",
+          "url": "https://www.openstreetmap.org/way/777563049"
+        }
+      ],
+      "password": null,
+      "code_confirmed_at": null,
+      "description": null,
+      "reviewed_at": "2026-11-25",
+      "coordinates": [
+        11.2628958,
+        43.7683674
+      ],
+      "opening_hours": "随建筑群当日参观时段；宗教礼仪及临时关闭优先，前往前查看官网。"
+    },
+    {
+      "id": "xhs/mcdonald-s-opposite-smn",
+      "name": "McDonald’s · Firenze Esterno Stazione",
+      "name_zh": "麦当劳 · SMN 站外店",
+      "address": "Piazza Stazione 25, Firenze",
+      "fee": null,
+      "charge": null,
+      "access": "customers",
+      "status": "uncertain",
+      "access_note": "站外店在 Piazza Stazione 25。曾有投币及看小票的反馈，当前价格请看柜台或闸机。",
+      "reports": [
+        {
+          "date": "2026-08-11",
+          "kind": "reported",
+          "code": "5123",
+          "note": "旧合集记录。",
+          "url": "https://www.xiaohongshu.com/explore/6a7ab6a50000000006004c7e"
+        },
+        {
+          "date": "2026-11-13",
+          "kind": "condition",
+          "code": "",
+          "note": "站外店相关评论称需投币，金额未明。",
+          "url": "https://www.xiaohongshu.com/explore/6af05d79000000001a0252cd"
+        }
+      ],
+      "sources": [
+        {
+          "label": "门店或地址来源",
+          "url": "https://www.mcdonalds.it/ristorante/toscana/firenze/firenze-esterno-stazione"
+        },
+        {
+          "label": "OSM 坐标",
+          "url": "https://www.openstreetmap.org/node/1280026678"
+        },
+        {
+          "label": "小红书笔记／评论 1",
+          "url": "https://www.xiaohongshu.com/explore/661a82b9000000000401b89e"
+        },
+        {
+          "label": "小红书笔记／评论 2",
+          "url": "https://www.xiaohongshu.com/explore/6a7ab6a50000000006004c7e"
+        },
+        {
+          "label": "小红书笔记／评论 3",
+          "url": "https://www.xiaohongshu.com/explore/6af05d79000000001a0252cd"
+        }
+      ],
+      "password": null,
+      "code_confirmed_at": null,
+      "description": null,
+      "reviewed_at": "2026-11-26",
+      "coordinates": [
+        11.2496698,
+        43.776331
+      ]
+    },
+    {
+      "id": "xhs/mcdonald-s-smn-station",
+      "name": "McDonald’s · Firenze Interno Stazione",
+      "name_zh": "麦当劳 · SMN 站内店",
+      "address": "Piazza Stazione 1, Firenze",
+      "fee": null,
+      "charge": null,
+      "access": "customers",
+      "status": "uncertain",
+      "access_note": "站内店在 Piazza Stazione 1，16 号站台一带。曾有扫码闸机反馈，到店请看小票或问店员。",
+      "reports": [
+        {
+          "date": "2024-10",
+          "kind": "reported",
+          "code": "1234A",
+          "note": "较早的站内店记录。",
+          "url": "https://www.xiaohongshu.com/explore/671897db000000001600d450"
+        },
+        {
+          "date": "",
+          "kind": "condition",
+          "code": "",
+          "note": "2025 年的评论称已换成扫码闸机，持小票找工作人员。",
+          "url": "https://www.xiaohongshu.com/explore/671897db000000001600d450"
+        }
+      ],
+      "sources": [
+        {
+          "label": "门店或地址来源",
+          "url": "https://www.mcdonalds.it/ristorante/toscana/firenze/firenze-interno-stazione"
+        },
+        {
+          "label": "小红书笔记／评论 1",
+          "url": "https://www.xiaohongshu.com/explore/671897db000000001600d450"
+        },
+        {
+          "label": "小红书笔记／评论 2",
+          "url": "https://www.xiaohongshu.com/explore/6a7ab6a50000000006004c7e"
+        }
+      ],
+      "password": null,
+      "code_confirmed_at": null,
+      "description": null,
+      "reviewed_at": "2026-11-26",
+      "coordinates": [
+        11.2485063,
+        43.7769412
+      ]
+    },
+    {
+      "id": "review/mcdonalds-firenze-cavour",
+      "name": "McDonald’s · Firenze Cavour",
+      "name_zh": "麦当劳 · Cavour／学院附近",
+      "address": "Via Cavour 61/R angolo Via Guelfa, Firenze",
+      "fee": null,
+      "charge": null,
+      "access": "customers",
+      "status": "uncertain",
+      "access_note": "学院美术馆附近的 Cavour 店为候选门店。游客多次报告换码，请看当天小票。",
+      "reports": [
+        {
+          "date": "2026-10-05",
+          "kind": "condition",
+          "code": "",
+          "note": "学院附近门店的历次报告给出不同数字。分店按地标匹配，请看当天凭证。",
+          "url": "https://www.xiaohongshu.com/explore/6a70c069000000002800bdc5"
+        }
+      ],
+      "sources": [
+        {
+          "label": "门店或地址来源",
+          "url": "https://www.mcdonalds.it/ristorante/toscana/firenze/firenze-cavour"
+        },
+        {
+          "label": "OSM 坐标",
+          "url": "https://www.openstreetmap.org/node/2361642532"
+        },
+        {
+          "label": "小红书笔记／评论 1",
+          "url": "https://www.xiaohongshu.com/explore/6a70c069000000002800bdc5"
+        },
+        {
+          "label": "小红书笔记／评论 2",
+          "url": "https://www.xiaohongshu.com/explore/6a7ab6a50000000006004c7e"
+        }
+      ],
+      "password": null,
+      "code_confirmed_at": null,
+      "description": null,
+      "reviewed_at": "2026-11-25",
+      "coordinates": [
+        11.2571551,
+        43.7767253
+      ]
+    },
+    {
+      "id": "xhs/la-rinascente-4f",
+      "name": "Rinascente · Firenze Piazza della Repubblica",
+      "name_zh": "Rinascente 佛罗伦萨 · 文艺复兴百货",
+      "address": "Piazza della Repubblica 4, Firenze",
+      "fee": null,
+      "charge": null,
+      "access": null,
+      "status": "uncertain",
+      "access_note": "四楼有游客使用反馈；负一层与四楼的门禁应分别看待。到店询问服务台。",
+      "reports": [
+        {
+          "date": "2026-10",
+          "kind": "condition",
+          "code": "",
+          "note": "游客报告使用四楼设施；负一层另有门禁说法。",
+          "url": "https://www.xiaohongshu.com/explore/6ab0888600000000110379c1"
+        }
+      ],
+      "sources": [
+        {
+          "label": "门店或地址来源",
+          "url": "https://www.rinascente.it/it/our-stores?openMdcBlockSidebar=Firenze_Piazza_della_Repubblica_Opening_Hours_IT"
+        },
+        {
+          "label": "OSM 坐标",
+          "url": "https://www.openstreetmap.org/node/12593108412"
+        },
+        {
+          "label": "小红书笔记／评论 1",
+          "url": "https://www.xiaohongshu.com/explore/6a7ab6a50000000006004c7e"
+        },
+        {
+          "label": "小红书笔记／评论 2",
+          "url": "https://www.xiaohongshu.com/explore/6ab0888600000000110379c1"
+        }
+      ],
+      "password": null,
+      "code_confirmed_at": null,
+      "description": null,
+      "reviewed_at": "2026-11-26",
+      "coordinates": [
+        11.254586,
+        43.7712996
+      ]
+    },
+    {
+      "id": "review/eataly-firenze",
+      "name": "Eataly · Firenze",
+      "name_zh": "Eataly · 大教堂附近",
+      "address": "Via de’ Martelli 22/R, Firenze",
+      "fee": null,
+      "charge": null,
+      "access": null,
+      "status": "uncertain",
+      "access_note": "店内玻璃楼梯上楼。楼层可能晚于店铺开放，请询问工作人员。",
+      "reports": [
+        {
+          "date": "2026-10-03",
+          "kind": "condition",
+          "code": "",
+          "note": "有人在 11 时到店，楼梯尚未开放。",
+          "url": "https://www.xiaohongshu.com/explore/6ab0888600000000110379c1"
+        }
+      ],
+      "sources": [
+        {
+          "label": "门店或地址来源",
+          "url": "https://www.eataly.it/negozi/firenze-store.html"
+        },
+        {
+          "label": "OSM 坐标",
+          "url": "https://www.openstreetmap.org/node/2724212840"
+        },
+        {
+          "label": "小红书笔记／评论 1",
+          "url": "https://www.xiaohongshu.com/explore/6ab0888600000000110379c1"
+        }
+      ],
+      "password": null,
+      "code_confirmed_at": null,
+      "description": null,
+      "reviewed_at": "2026-11-25",
+      "coordinates": [
+        11.2556822,
+        43.7740998
+      ]
+    },
+    {
+      "id": "xhs/starbucks-near-duomo",
+      "name": "Starbucks · Via de’ Cerretani",
+      "name_zh": "Starbucks · Cerretani",
+      "address": "Via de’ Cerretani 26/R, Firenze",
+      "fee": null,
+      "charge": null,
+      "access": null,
+      "status": "uncertain",
+      "access_note": "这家 Cerretani 分店按大教堂地标匹配。是否对非顾客开放，需问店员。",
+      "reports": [],
+      "sources": [
+        {
+          "label": "门店或地址来源",
+          "url": "https://www.starbucks.it/it/storelocator?storepath=italia%2Ftoscana%2Ffirenze%2Ffirenze-via-de--cerretani"
+        },
+        {
+          "label": "OSM 坐标",
+          "url": "https://www.openstreetmap.org/node/11375877175"
+        },
+        {
+          "label": "小红书笔记／评论 1",
+          "url": "https://www.xiaohongshu.com/explore/6a95356500000000210263a3"
+        },
+        {
+          "label": "小红书笔记／评论 2",
+          "url": "https://www.xiaohongshu.com/explore/6a45f77500000000150273a8"
+        }
+      ],
+      "password": null,
+      "code_confirmed_at": null,
+      "description": null,
+      "reviewed_at": "2026-11-25",
+      "coordinates": [
+        11.2529652,
+        43.7735119
+      ]
+    },
+    {
+      "id": "xhs/mercato-centrale-2f",
+      "name": "Mercato Centrale · Piano superiore",
+      "name_zh": "中央市场 Mercato Centrale · 楼上",
+      "address": "Via dell’Ariento, Firenze",
+      "fee": null,
+      "charge": null,
+      "access": null,
+      "status": "uncertain",
+      "access_note": "楼上餐饮区，有游客称要扫楼上消费小票。地面层市场厕所有另一套规则。",
+      "reports": [
+        {
+          "date": "2026-05-23",
+          "kind": "condition",
+          "code": "",
+          "note": "有游客称需扫描楼上餐饮区的消费小票。",
+          "url": "https://www.xiaohongshu.com/explore/694d1c5c000000001e014e40"
+        }
+      ],
+      "sources": [
+        {
+          "label": "门店或地址来源",
+          "url": "https://www.mercatocentrale.it/firenze/"
+        },
+        {
+          "label": "小红书笔记／评论 1",
+          "url": "https://www.xiaohongshu.com/explore/6a95356500000000210263a3"
+        },
+        {
+          "label": "小红书笔记／评论 2",
+          "url": "https://www.xiaohongshu.com/explore/6a45f77500000000150273a8"
+        }
+      ],
+      "password": null,
+      "code_confirmed_at": null,
+      "description": null,
+      "reviewed_at": "2026-11-26",
+      "coordinates": [
+        11.2533,
+        43.77665
+      ]
+    },
+    {
+      "id": "xhs/mcdonald-s-piazza-della-signoria",
+      "fee": null,
+      "charge": null,
+      "access": null,
+      "password": null,
+      "code_confirmed_at": null,
+      "description": null,
+      "status": "uncertain",
+      "reviewed_at": "2026-11-26",
+      "reports": [],
+      "sources": [
+        {
+          "label": "历史社区记录",
+          "url": "https://www.xiaohongshu.com/explore/6a95356500000000210263a3"
+        }
+      ],
+      "name_zh": "领主广场附近麦当劳（分店待定位）",
+      "access_note": "品牌门店目录没有确认同名分店，原记录未给门牌。",
+      "location_unverified": true
+    },
+    {
+      "id": "xhs/piazzale-michelangelo-stairs-base",
+      "fee": null,
+      "charge": null,
+      "access": null,
+      "password": null,
+      "code_confirmed_at": null,
+      "description": null,
+      "status": "uncertain",
+      "reviewed_at": "2026-11-26",
+      "reports": [],
+      "sources": [
+        {
+          "label": "历史社区记录",
+          "url": "https://github.com/aCm1T/findtoilet/blob/1052719bdd8a2655f3e1bf3313cc2efe86e663df/data/community/xhs-venues.json"
+        }
+      ],
+      "name_zh": "米开朗基罗广场台阶底（入口待定位）",
+      "access_note": "原社区记录未注明可识别的入口，费用及冬季开放情况待核。",
+      "location_unverified": true
+    },
+    {
+      "id": "node/10123185317",
+      "fee": null,
+      "charge": null,
+      "access": null,
+      "password": null,
+      "code_confirmed_at": null,
+      "description": null,
+      "status": "uncertain",
+      "reviewed_at": "2026-11-26",
+      "reports": [],
+      "sources": [
+        {
+          "label": "OpenStreetMap · 旧标记版本记录",
+          "url": "https://www.openstreetmap.org/node/10123185317/history"
+        },
+        {
+          "label": "旅游局 · San Giovanni 7 公共厕所",
+          "url": "https://www.destinationflorence.com/it/punti-di-interesse/bagno-pubblico-piazza-san-giovanni"
+        }
+      ],
+      "name_zh": "San Giovanni 7 · 已退役旧标记",
+      "location_unverified": true,
+      "access_note": "OSM 于 2026-09-25 删除这一旧点。请查 Centro Arte e Cultura 的现存点位。"
+    }
+  ],
+  "italy/rome": [
+    {
+      "id": "node/12532495563",
+      "name": "P.Stop · Largo di Villa Peretti",
+      "name_zh": "P.Stop · Largo di Villa Peretti",
+      "address": "Largo di Villa Peretti",
+      "fee": "yes",
+      "charge": "€1.50",
+      "access": "yes",
+      "status": "open",
+      "access_note": "Termini站外约数分钟步行，可在进入车站前使用。 有效 Roma Pass 可按合作条件免费使用。",
+      "reports": [],
+      "sources": [
+        {
+          "label": "P.Stop运营商点位、状态及定位",
+          "url": "https://pstop.it/portfolio/largo-di-villa-peretti/"
+        },
+        {
+          "label": "Roma Capitale：P.Stop及Roma Pass条件",
+          "url": "https://060608.comune.roma.it/utilita/bagni-pubblici/pstop-4512"
+        },
+        {
+          "label": "OpenStreetMap · 设施位置",
+          "url": "https://www.openstreetmap.org/node/12532495563"
+        }
+      ],
+      "password": null,
+      "code_confirmed_at": null,
+      "description": null,
+      "reviewed_at": "2026-11-26",
+      "opening_hours": "每天 10:00–18:00",
+      "wheelchair": "yes",
+      "operator": "P.Stop"
+    },
+    {
+      "id": "node/1340988471",
+      "name": "P.Stop · Piazza dell’Esquilino",
+      "name_zh": "P.Stop · Piazza dell’Esquilino",
+      "address": "Piazza dell’Esquilino，圣母大殿后殿外",
+      "fee": "yes",
+      "charge": "€1.50",
+      "access": "yes",
+      "status": "open",
+      "access_note": "位于圣母大殿后方广场。 有效 Roma Pass 可按合作条件免费使用。",
+      "reports": [],
+      "sources": [
+        {
+          "label": "P.Stop运营商点位、状态及定位",
+          "url": "https://pstop.it/portfolio/piazza-dell-esquilino/"
+        },
+        {
+          "label": "Roma Capitale：P.Stop及Roma Pass条件",
+          "url": "https://060608.comune.roma.it/utilita/bagni-pubblici/pstop-4512"
+        },
+        {
+          "label": "OpenStreetMap · 设施位置",
+          "url": "https://www.openstreetmap.org/node/1340988471"
+        }
+      ],
+      "password": null,
+      "code_confirmed_at": null,
+      "description": null,
+      "reviewed_at": "2026-11-25",
+      "opening_hours": "每天 08:00–20:00",
+      "wheelchair": "yes",
+      "operator": "P.Stop"
+    },
+    {
+      "id": "node/12474287458",
+      "name": "P.Stop · Porta San Giovanni",
+      "name_zh": "P.Stop · Porta San Giovanni",
+      "address": "Piazza di Porta San Giovanni",
+      "fee": "yes",
+      "charge": "€1.50",
+      "access": "yes",
+      "status": "open",
+      "access_note": "拉泰朗圣若望大殿附近；不要与Viale Carlo Felice点混为一个。 有效 Roma Pass 可按合作条件免费使用。",
+      "reports": [],
+      "sources": [
+        {
+          "label": "P.Stop运营商点位、状态及定位",
+          "url": "https://pstop.it/portfolio/piazza-di-porta-san-giovanni-in-laterano/"
+        },
+        {
+          "label": "Roma Capitale：P.Stop及Roma Pass条件",
+          "url": "https://060608.comune.roma.it/utilita/bagni-pubblici/pstop-4512"
+        },
+        {
+          "label": "OpenStreetMap · 设施位置",
+          "url": "https://www.openstreetmap.org/node/12474287458"
+        }
+      ],
+      "password": null,
+      "code_confirmed_at": null,
+      "description": null,
+      "reviewed_at": "2026-11-25",
+      "opening_hours": "每天 10:00–18:00",
+      "wheelchair": "yes",
+      "operator": "P.Stop"
+    },
+    {
+      "id": "node/458413889",
+      "name": "P.Stop · Porta Maggiore",
+      "name_zh": "P.Stop · Porta Maggiore",
+      "address": "Piazza di Porta Maggiore，广场西北侧",
+      "fee": null,
+      "charge": null,
+      "access": "no",
+      "status": "closed",
+      "access_note": "运营商点位页标维护关闭。",
+      "reports": [],
+      "sources": [
+        {
+          "label": "P.Stop运营商点位、状态及定位",
+          "url": "https://pstop.it/portfolio/piazza-di-porta-maggiore/"
+        },
+        {
+          "label": "Roma Capitale：P.Stop及Roma Pass条件",
+          "url": "https://060608.comune.roma.it/utilita/bagni-pubblici/pstop-4512"
+        },
+        {
+          "label": "OpenStreetMap · 设施位置",
+          "url": "https://www.openstreetmap.org/node/458413889"
+        }
+      ],
+      "password": null,
+      "code_confirmed_at": null,
+      "description": null,
+      "reviewed_at": "2026-11-26",
+      "opening_hours": "暂闭；未公布恢复日期",
+      "operator": "P.Stop"
+    },
+    {
+      "id": "way/1005841551",
+      "name": "P.Stop · Piazza Santa Maria Liberatrice",
+      "name_zh": "P.Stop · Santa Maria Liberatrice",
+      "address": "Piazza di Santa Maria Liberatrice，广场北角",
+      "fee": null,
+      "charge": null,
+      "access": "no",
+      "status": "closed",
+      "access_note": "运营商点位页标电气故障关闭。",
+      "reports": [],
+      "sources": [
+        {
+          "label": "P.Stop运营商点位、状态及定位",
+          "url": "https://pstop.it/portfolio/piazza-di-santa-maria-liberatrice/"
+        },
+        {
+          "label": "Roma Capitale：P.Stop及Roma Pass条件",
+          "url": "https://060608.comune.roma.it/utilita/bagni-pubblici/pstop-4512"
+        },
+        {
+          "label": "OpenStreetMap · 设施位置",
+          "url": "https://www.openstreetmap.org/way/1005841551"
+        }
+      ],
+      "password": null,
+      "code_confirmed_at": null,
+      "description": null,
+      "reviewed_at": "2026-11-26",
+      "opening_hours": "暂闭；未公布恢复日期",
+      "operator": "P.Stop"
+    },
+    {
+      "id": "node/1054821391",
+      "name": "P.Stop · Viale Carlo Felice",
+      "name_zh": "P.Stop · Viale Carlo Felice",
+      "address": "Viale Carlo Felice，花园及城墙旁",
+      "fee": "yes",
+      "charge": "€1.50",
+      "access": "yes",
+      "status": "open",
+      "access_note": "靠近San Giovanni交通节点，与Porta San Giovanni点独立。 有效 Roma Pass 可按合作条件免费使用。",
+      "reports": [],
+      "sources": [
+        {
+          "label": "P.Stop运营商点位、状态及定位",
+          "url": "https://pstop.it/portfolio/viale-carlo-felice/"
+        },
+        {
+          "label": "Roma Capitale：P.Stop及Roma Pass条件",
+          "url": "https://060608.comune.roma.it/utilita/bagni-pubblici/pstop-4512"
+        },
+        {
+          "label": "OpenStreetMap · 设施位置",
+          "url": "https://www.openstreetmap.org/node/1054821391"
+        }
+      ],
+      "password": null,
+      "code_confirmed_at": null,
+      "description": null,
+      "reviewed_at": "2026-11-25",
+      "opening_hours": "每天 10:00–18:00",
+      "wheelchair": "yes",
+      "operator": "P.Stop"
+    },
+    {
+      "id": "node/1341752072",
+      "name": "P.Stop · Via Giuseppe Zanardelli",
+      "name_zh": "P.Stop · Zanardelli / 纳沃纳",
+      "address": "Via Giuseppe Zanardelli，Piazza delle Cinque Lune附近",
+      "fee": "yes",
+      "charge": "€1.50",
+      "access": "yes",
+      "status": "open",
+      "access_note": "纳沃纳广场北端的实用公共厕所。 有效 Roma Pass 可按合作条件免费使用。",
+      "reports": [],
+      "sources": [
+        {
+          "label": "P.Stop运营商点位、状态及定位",
+          "url": "https://pstop.it/portfolio/via-giuseppe-zanardelli/"
+        },
+        {
+          "label": "Roma Capitale：P.Stop及Roma Pass条件",
+          "url": "https://060608.comune.roma.it/utilita/bagni-pubblici/pstop-4512"
+        },
+        {
+          "label": "OpenStreetMap · 设施位置",
+          "url": "https://www.openstreetmap.org/node/1341752072"
+        }
+      ],
+      "password": null,
+      "code_confirmed_at": null,
+      "description": null,
+      "reviewed_at": "2026-11-26",
+      "opening_hours": "每天 08:00–20:00",
+      "wheelchair": "yes",
+      "operator": "P.Stop"
+    },
+    {
+      "id": "review/p-stop-via-xx-settembre",
+      "name": "P.Stop · Via XX Settembre",
+      "name_zh": "P.Stop · XX Settembre",
+      "address": "Via XX Settembre 与 Via Castelfidardo交会处",
+      "fee": null,
+      "charge": null,
+      "access": "no",
+      "status": "closed",
+      "access_note": "运营商点位页标维护关闭。",
+      "reports": [],
+      "sources": [
+        {
+          "label": "P.Stop运营商点位、状态及定位",
+          "url": "https://pstop.it/portfolio/via-venti-settembre/"
+        },
+        {
+          "label": "Roma Capitale：P.Stop及Roma Pass条件",
+          "url": "https://060608.comune.roma.it/utilita/bagni-pubblici/pstop-4512"
+        }
+      ],
+      "password": null,
+      "code_confirmed_at": null,
+      "description": null,
+      "reviewed_at": "2026-11-26",
+      "coordinates": [
+        12.4992171,
+        41.9077327
+      ],
+      "opening_hours": "暂闭；未公布恢复日期",
+      "operator": "P.Stop"
+    },
+    {
+      "id": "node/6844822122",
+      "name": "P.Stop · Piazza della Città Leonina",
+      "name_zh": "P.Stop · Città Leonina",
+      "address": "Piazza della Città Leonina，圣彼得广场北侧附近",
+      "fee": null,
+      "charge": null,
+      "access": "no",
+      "status": "closed",
+      "access_note": "运营商页标施工关闭；地点在罗马Borgo，不是梵博馆内。",
+      "reports": [],
+      "sources": [
+        {
+          "label": "P.Stop运营商点位、状态及定位",
+          "url": "https://pstop.it/portfolio/piazza-della-citta-leonina/"
+        },
+        {
+          "label": "Roma Capitale：P.Stop及Roma Pass条件",
+          "url": "https://060608.comune.roma.it/utilita/bagni-pubblici/pstop-4512"
+        },
+        {
+          "label": "OpenStreetMap · 设施位置",
+          "url": "https://www.openstreetmap.org/node/6844822122"
+        }
+      ],
+      "password": null,
+      "code_confirmed_at": null,
+      "description": null,
+      "reviewed_at": "2026-11-26",
+      "opening_hours": "暂闭；未公布恢复日期",
+      "operator": "P.Stop"
+    },
+    {
+      "id": "node/1177130380",
+      "name": "P.Stop · Piazza di Spagna",
+      "name_zh": "P.Stop · Piazza di Spagna",
+      "address": "Piazza di Spagna",
+      "fee": "yes",
+      "charge": "€1.50",
+      "access": "yes",
+      "status": "open",
+      "access_note": "西班牙广场地下厕所；运营商特别提醒这里不是地铁入口。 有效 Roma Pass 可按合作条件免费使用。",
+      "reports": [],
+      "sources": [
+        {
+          "label": "P.Stop运营商点位、状态及定位",
+          "url": "https://pstop.it/portfolio/piazza-di-spagna/"
+        },
+        {
+          "label": "Roma Capitale：P.Stop及Roma Pass条件",
+          "url": "https://060608.comune.roma.it/utilita/bagni-pubblici/pstop-4512"
+        },
+        {
+          "label": "OpenStreetMap · 设施位置",
+          "url": "https://www.openstreetmap.org/node/1177130380"
+        }
+      ],
+      "password": null,
+      "code_confirmed_at": null,
+      "description": null,
+      "reviewed_at": "2026-11-25",
+      "opening_hours": "每天 08:00–20:00",
+      "wheelchair": "yes",
+      "operator": "P.Stop"
+    },
+    {
+      "id": "node/3709729992",
+      "name": "P.Stop · Piazza Sidney Sonnino",
+      "name_zh": "P.Stop · Sidney Sonnino",
+      "address": "Piazza Sidney Sonnino，Trastevere",
+      "fee": null,
+      "charge": null,
+      "access": "no",
+      "status": "closed",
+      "access_note": "运营商页标暂闭并计划施工，不作为Trastevere可用保底。",
+      "reports": [],
+      "sources": [
+        {
+          "label": "P.Stop运营商点位、状态及定位",
+          "url": "https://pstop.it/portfolio/piazza-sidney-sonnino/"
+        },
+        {
+          "label": "Roma Capitale：P.Stop及Roma Pass条件",
+          "url": "https://060608.comune.roma.it/utilita/bagni-pubblici/pstop-4512"
+        },
+        {
+          "label": "OpenStreetMap · 设施位置",
+          "url": "https://www.openstreetmap.org/node/3709729992"
+        }
+      ],
+      "password": null,
+      "code_confirmed_at": null,
+      "description": null,
+      "reviewed_at": "2026-11-26",
+      "opening_hours": "暂闭；未公布恢复日期",
+      "operator": "P.Stop"
+    },
+    {
+      "id": "node/11500543664",
+      "name": "Piazza del Colosseo · Uomini",
+      "name_zh": "斗兽场广场公厕 · 男厕",
+      "address": "Piazza del Colosseo",
+      "fee": "yes",
+      "charge": "€1.50",
+      "access": "yes",
+      "status": "open",
+      "access_note": "市政公共设施；不以景点门票为条件。",
+      "reports": [],
+      "sources": [
+        {
+          "label": "Roma Capitale 060608官方点位",
+          "url": "https://060608.comune.roma.it/utilita/bagni-pubblici/bagno-pubblico-fisso-piazza-del-colosseo-4500"
+        },
+        {
+          "label": "OpenStreetMap · 设施位置",
+          "url": "https://www.openstreetmap.org/node/11500543664"
+        }
+      ],
+      "password": null,
+      "code_confirmed_at": null,
+      "description": null,
+      "reviewed_at": "2026-11-25",
+      "opening_hours": "官网现列每天 08:30–18:30；节假日及现场停用另核"
+    },
+    {
+      "id": "node/6399389259",
+      "name": "Salita del Pincio",
+      "name_zh": "市政 WC · Pincio坡道",
+      "address": "Salita del Pincio，人民广场上方",
+      "fee": "yes",
+      "charge": "€1.50",
+      "access": "yes",
+      "status": "open",
+      "access_note": "市政公共设施；不以景点门票为条件。",
+      "reports": [],
+      "sources": [
+        {
+          "label": "Roma Capitale 060608官方点位",
+          "url": "https://060608.comune.roma.it/utilita/bagni-pubblici/bagno-pubblico-fisso-salita-del-pincio-villa-borghese-4502"
+        },
+        {
+          "label": "OpenStreetMap · 设施位置",
+          "url": "https://www.openstreetmap.org/node/6399389259"
+        }
+      ],
+      "password": null,
+      "code_confirmed_at": null,
+      "description": null,
+      "reviewed_at": "2026-11-26",
+      "opening_hours": "官网现列每天 08:30–18:30；节假日及现场停用另核"
+    },
+    {
+      "id": "review/castel-santangelo-parco-della-mole-adriana",
+      "name": "Castel Sant’Angelo · Parco della Mole Adriana",
+      "name_zh": "市政 WC · 圣天使堡公园",
+      "address": "Piazza Adriana；Parco della Mole Adriana城堡左侧",
+      "fee": "yes",
+      "charge": "€1.50",
+      "access": "yes",
+      "status": "open",
+      "access_note": "市政公共设施；不以景点门票为条件。",
+      "reports": [],
+      "sources": [
+        {
+          "label": "Roma Capitale 060608官方点位",
+          "url": "https://060608.comune.roma.it/utilita/bagni-pubblici/bagno-pubblico-fisso-castel-sangelo-piazza-adriana-4504"
+        }
+      ],
+      "password": null,
+      "code_confirmed_at": null,
+      "description": null,
+      "reviewed_at": "2026-11-25",
+      "coordinates": [
+        12.467314,
+        41.904672
+      ],
+      "opening_hours": "官网现列每天 08:30–18:30；节假日及现场停用另核"
+    },
+    {
+      "id": "node/1260960337",
+      "name": "Piazza del Risorgimento",
+      "name_zh": "市政 WC · Risorgimento广场",
+      "address": "Piazza del Risorgimento：Vespasiano侧、Crescenzio侧及地下设施",
+      "fee": "yes",
+      "charge": "€1.50",
+      "access": "yes",
+      "status": "open",
+      "access_note": "市政府列出广场三处设施，此标记用于查找该组厕所，现场按入口标牌前往。",
+      "reports": [],
+      "sources": [
+        {
+          "label": "Roma Capitale 060608官方点位",
+          "url": "https://060608.comune.roma.it/utilita/bagni-pubblici/bagni-pubblici-fissi-piazza-del-risorgimento-4507"
+        },
+        {
+          "label": "OpenStreetMap · 设施位置",
+          "url": "https://www.openstreetmap.org/node/1260960337"
+        }
+      ],
+      "password": null,
+      "code_confirmed_at": null,
+      "description": null,
+      "reviewed_at": "2026-11-25",
+      "opening_hours": "官网现列每天 08:30–18:30；节假日及现场停用另核"
+    },
+    {
+      "id": "review/parco-ildefonso-schuster",
+      "name": "Parco Ildefonso Schuster",
+      "name_zh": "市政 WC · San Paolo公园",
+      "address": "Parco Ildefonso Schuster，城外圣保禄大殿旁",
+      "fee": "yes",
+      "charge": "€1.50",
+      "access": "yes",
+      "status": "open",
+      "access_note": "公园内公厕。图钉为附近地标，实际厕所可能相距数百米，请按园内 WC 指示寻找。",
+      "reports": [],
+      "sources": [
+        {
+          "label": "Roma Capitale 060608官方点位",
+          "url": "https://060608.comune.roma.it/utilita/bagni-pubblici/bagno-pubblico-fisso-basilica-di-san-paolo-4503"
+        }
+      ],
+      "password": null,
+      "code_confirmed_at": null,
+      "description": null,
+      "reviewed_at": "2026-11-25",
+      "coordinates": [
+        12.475029,
+        41.858736
+      ],
+      "opening_hours": "官网现列每天 08:30–18:30；节假日及现场停用另核"
+    },
+    {
+      "id": "node/9999255119",
+      "name": "Roma Termini · Via Giolitti · −1",
+      "name_zh": "Termini WC · Via Giolitti地下层",
+      "address": "Via Giovanni Giolitti 2，车站−1层",
+      "fee": "yes",
+      "charge": "€1.00",
+      "access": "yes",
+      "status": "open",
+      "access_note": "从Giolitti 2入口附近楼梯或电梯下至−1层。 请按楼层和 WC 标志寻找。",
+      "reports": [],
+      "sources": [
+        {
+          "label": "RFI：三组厕所位置、时间和价格",
+          "url": "https://www.rfi.it/it/stazioni/pagine-stazioni/Roma-Termini-totem-informativi/servizi-igienici.html"
+        },
+        {
+          "label": "OpenStreetMap · 设施位置",
+          "url": "https://www.openstreetmap.org/node/9999255119"
+        }
+      ],
+      "password": null,
+      "code_confirmed_at": null,
+      "description": null,
+      "reviewed_at": "2026-11-26",
+      "opening_hours": "06:00–24:00"
+    },
+    {
+      "id": "node/1362797656",
+      "name": "Roma Termini · Via Marsala · −1",
+      "name_zh": "Termini WC · Via Marsala地下层",
+      "address": "Via Marsala 27，车站−1层",
+      "fee": "yes",
+      "charge": "€1.00",
+      "access": "yes",
+      "status": "open",
+      "access_note": "从Marsala 27入口附近楼梯或电梯下至−1层；早于另外两组关闭。 请按楼层和 WC 标志寻找。",
+      "reports": [],
+      "sources": [
+        {
+          "label": "RFI：三组厕所位置、时间和价格",
+          "url": "https://www.rfi.it/it/stazioni/pagine-stazioni/Roma-Termini-totem-informativi/servizi-igienici.html"
+        },
+        {
+          "label": "OpenStreetMap · 设施位置",
+          "url": "https://www.openstreetmap.org/node/1362797656"
+        }
+      ],
+      "password": null,
+      "code_confirmed_at": null,
+      "description": null,
+      "reviewed_at": "2026-11-26",
+      "opening_hours": "07:00–21:00"
+    },
+    {
+      "id": "review/terrazza-termini-piano-1",
+      "name": "Terrazza Termini · Piano 1",
+      "name_zh": "Termini WC · Terrazza一层",
+      "address": "Terrazza Termini，车站1层餐饮区Giolitti侧",
+      "fee": "yes",
+      "charge": "€1.00",
+      "access": "yes",
+      "status": "open",
+      "access_note": "在1层餐饮区Giolitti侧；不是地下厕所。 请按楼层和 WC 标志寻找。",
+      "reports": [],
+      "sources": [
+        {
+          "label": "RFI：三组厕所位置、时间和价格",
+          "url": "https://www.rfi.it/it/stazioni/pagine-stazioni/Roma-Termini-totem-informativi/servizi-igienici.html"
+        }
+      ],
+      "password": null,
+      "code_confirmed_at": null,
+      "description": null,
+      "reviewed_at": "2026-11-26",
+      "coordinates": [
+        12.501746,
+        41.901182
+      ],
+      "opening_hours": "06:00–24:00"
+    },
+    {
+      "id": "review/roma-tiburtina-stazione-ferroviaria",
+      "name": "Roma Tiburtina · Stazione ferroviaria",
+      "name_zh": "Tiburtina火车站 · WC索引",
+      "address": "Piazzale della Stazione Tiburtina，火车站内",
+      "fee": null,
+      "charge": null,
+      "access": "yes",
+      "status": "uncertain",
+      "access_note": "官方确认站内有厕所；费用、楼层和时段本轮未核。",
+      "reports": [],
+      "sources": [
+        {
+          "label": "RFI Roma Tiburtina服务",
+          "url": "https://www.rfi.it/it/stazioni/roma-tiburtina.html"
+        }
+      ],
+      "password": null,
+      "code_confirmed_at": null,
+      "description": null,
+      "reviewed_at": "2026-11-25",
+      "coordinates": [
+        12.530866,
+        41.910819
+      ],
+      "opening_hours": "具体WC时段未核；不把车站运营时间当WC时间"
+    },
+    {
+      "id": "node/1302333019",
+      "name": "Autostazione TIBUS",
+      "name_zh": "TIBUS长途汽车站 · WC",
+      "address": "Largo Guido Mazzoni snc，TIBUS汽车站内",
+      "fee": "yes",
+      "charge": "€1.00",
+      "access": "yes",
+      "status": "open",
+      "access_note": "汽车站内付费服务。",
+      "reports": [],
+      "sources": [
+        {
+          "label": "TIBUS 2026官方服务章程",
+          "url": "https://www.tibusroma.it/doc/Allegato%201%20-%20Carta%20Servizi%20Tiburtina%20Bus.pdf"
+        },
+        {
+          "label": "OpenStreetMap · 设施位置",
+          "url": "https://www.openstreetmap.org/node/1302333019"
+        }
+      ],
+      "password": null,
+      "code_confirmed_at": null,
+      "description": null,
+      "reviewed_at": "2026-11-25",
+      "opening_hours": "每天 06:00–24:00"
+    },
+    {
+      "id": "review/colosseo-primo-livello",
+      "name": "Colosseo · Primo livello",
+      "name_zh": "斗兽场内部 · 第一层WC",
+      "address": "Colosseo，入场闸机后第一层",
+      "fee": null,
+      "charge": null,
+      "access": "permit",
+      "status": "open",
+      "access_note": "须已合法进入收费景区；不要为临时如厕误买或重入景点票。 馆方确认闸机附近第一层有厕所、无障碍厕间及换尿布台。",
+      "reports": [],
+      "sources": [
+        {
+          "label": "Parco archeologico del Colosseo：厕所及无障碍",
+          "url": "https://colosseo.it/il-parco-per-tutti/"
+        }
+      ],
+      "password": null,
+      "code_confirmed_at": null,
+      "description": null,
+      "reviewed_at": "2026-11-25",
+      "coordinates": [
+        12.492231,
+        41.89021
+      ],
+      "opening_hours": "随园区当日开放与流线；冬季早关园"
+    },
+    {
+      "id": "node/307953832",
+      "name": "Palatino · Ingresso San Gregorio",
+      "name_zh": "帕拉蒂尼 · San Gregorio入口内WC",
+      "address": "Via di San Gregorio 30，考古公园内",
+      "fee": null,
+      "charge": null,
+      "access": "permit",
+      "status": "open",
+      "access_note": "须已合法进入收费景区；不要为临时如厕误买或重入景点票。 馆方列入口附近厕所及换尿布台。",
+      "reports": [],
+      "sources": [
+        {
+          "label": "Parco archeologico del Colosseo：厕所及无障碍",
+          "url": "https://colosseo.it/il-parco-per-tutti/"
+        },
+        {
+          "label": "OpenStreetMap · 设施位置",
+          "url": "https://www.openstreetmap.org/node/307953832"
+        }
+      ],
+      "password": null,
+      "code_confirmed_at": null,
+      "description": null,
+      "reviewed_at": "2026-11-25",
+      "opening_hours": "随园区当日开放与流线；冬季早关园"
+    },
+    {
+      "id": "node/307964760",
+      "name": "Foro Romano · Basilica Giulia",
+      "name_zh": "古罗马广场 · Basilica Giulia附近WC",
+      "address": "Basilica Giulia东南角附近，Via Foro Romano出口旁",
+      "fee": null,
+      "charge": null,
+      "access": "permit",
+      "status": "open",
+      "access_note": "须已合法进入收费景区；不要为临时如厕误买或重入景点票。 馆方列此处厕所及换尿布台；地图标记为巴西利卡附近地标。",
+      "reports": [],
+      "sources": [
+        {
+          "label": "Parco archeologico del Colosseo：厕所及无障碍",
+          "url": "https://colosseo.it/il-parco-per-tutti/"
+        },
+        {
+          "label": "OpenStreetMap · 设施位置",
+          "url": "https://www.openstreetmap.org/node/307964760"
+        }
+      ],
+      "password": null,
+      "code_confirmed_at": null,
+      "description": null,
+      "reviewed_at": "2026-11-25",
+      "opening_hours": "随园区当日开放与流线；冬季早关园"
+    },
+    {
+      "id": "node/9979759317",
+      "name": "Palatino · Museo Palatino",
+      "name_zh": "帕拉蒂尼 · Museo Palatino附近WC",
+      "address": "Museo Palatino附近，考古公园内",
+      "fee": null,
+      "charge": null,
+      "access": "permit",
+      "status": "open",
+      "access_note": "须已合法进入收费景区；不要为临时如厕误买或重入景点票。 馆方无障碍页面以Museo Palatino厕所为服务定位点。",
+      "reports": [],
+      "sources": [
+        {
+          "label": "Parco archeologico del Colosseo：厕所及无障碍",
+          "url": "https://colosseo.it/il-parco-per-tutti/"
+        },
+        {
+          "label": "OpenStreetMap · 设施位置",
+          "url": "https://www.openstreetmap.org/node/9979759317"
+        }
+      ],
+      "password": null,
+      "code_confirmed_at": null,
+      "description": null,
+      "reviewed_at": "2026-11-25",
+      "opening_hours": "随园区当日开放与流线；冬季早关园"
+    },
+    {
+      "id": "node/12692089588",
+      "name": "Galleria Borghese",
+      "name_zh": "博尔盖塞美术馆 · 服务层WC",
+      "address": "Piazzale Scipione Borghese 5，地下服务层",
+      "fee": null,
+      "charge": null,
+      "access": "permit",
+      "status": "open",
+      "access_note": "必须持美术馆参观票；只进入咖啡厅或书店不能使用WC。 官方FAQ明确无票者不得使用厕所；无障碍页面说明服务区位于下层，可向工作人员确认升降设备。",
+      "reports": [],
+      "sources": [
+        {
+          "label": "Borghese官方FAQ：无票不可用WC",
+          "url": "https://galleriaborghese.cultura.gov.it/info/"
+        },
+        {
+          "label": "官方服务层位置",
+          "url": "https://galleriaborghese.cultura.gov.it/visita/accessibilita/"
+        },
+        {
+          "label": "Turismo Roma官方建筑坐标",
+          "url": "https://turismoroma.it/it/luoghi/galleria-borghese"
+        },
+        {
+          "label": "OpenStreetMap · 设施位置",
+          "url": "https://www.openstreetmap.org/node/12692089588"
+        }
+      ],
+      "password": null,
+      "code_confirmed_at": null,
+      "description": null,
+      "reviewed_at": "2026-11-25",
+      "opening_hours": "随博物馆开放及票面入场安排；通常周一闭馆"
+    },
+    {
+      "id": "review/musei-capitolini",
+      "name": "Musei Capitolini",
+      "name_zh": "卡比托利欧博物馆 · 馆内WC",
+      "address": "Piazza del Campidoglio 1，馆内",
+      "fee": null,
+      "charge": null,
+      "access": "permit",
+      "status": "open",
+      "access_note": "参观者设施；不保证无票者可单独进入。 官方旅游局确认设无障碍厕所；馆内分楼层，进馆后问工作人员。",
+      "reports": [],
+      "sources": [
+        {
+          "label": "Turismo Roma官方设施与位置",
+          "url": "https://www.turismoroma.it/it/luoghi/musei-capitolini"
+        },
+        {
+          "label": "2026市立博物馆服务章程",
+          "url": "https://www.museicapitolini.org/sites/default/files/f_servizio-scientifico/Carta%20dei%20Servizi%20MUSEI%202026_ENG.pdf"
+        }
+      ],
+      "password": null,
+      "code_confirmed_at": null,
+      "description": null,
+      "reviewed_at": "2026-11-25",
+      "coordinates": [
+        12.483342,
+        41.892692
+      ],
+      "opening_hours": "随场馆开放"
+    },
+    {
+      "id": "review/musei-vaticani",
+      "name": "Musei Vaticani",
+      "name_zh": "梵蒂冈博物馆 · 馆内WC网络",
+      "address": "Viale Vaticano，Musei Vaticani参观动线内",
+      "fee": null,
+      "charge": null,
+      "access": "permit",
+      "status": "open",
+      "access_note": "持票入馆后的参观者设施；不是街道公厕。 馆方确认沿动线分布多处厕所，官方地图标明无障碍、换尿布台和哺乳室。",
+      "reports": [],
+      "sources": [
+        {
+          "label": "Musei Vaticani官方厕所说明",
+          "url": "https://www.museivaticani.va/content/museivaticani/en/organizza-visita/servizi-per-i-visitatori/servizi-igienici.html"
+        },
+        {
+          "label": "官方室内服务地图PDF",
+          "url": "https://www.museivaticani.va/content/dam/museivaticani/pdf/visita_musei/servizi_visitatori/mappa_musei_vaticani.pdf"
+        },
+        {
+          "label": "梵博2026—2027日历",
+          "url": "https://www.museivaticani.va/content/dam/museivaticani/pdf/utilities/calendario_musei.pdf"
+        }
+      ],
+      "password": null,
+      "code_confirmed_at": null,
+      "description": null,
+      "reviewed_at": "2026-11-26",
+      "coordinates": [
+        12.453641,
+        41.906488
+      ],
+      "opening_hours": "随博物馆当日开放时间"
+    },
+    {
+      "id": "review/san-pietro-ufficio-scavi",
+      "name": "San Pietro · Ufficio Scavi",
+      "name_zh": "圣彼得 · Ufficio Scavi附近WC",
+      "address": "Ufficio Scavi附近，Piazza San Pietro",
+      "fee": null,
+      "charge": null,
+      "access": "permit",
+      "status": "uncertain",
+      "access_note": "预约参观者在开始前向工作人员询问；不得假定从广场自由进入。 圣彼得官网FAQ提到参观前在考古办公室附近如厕；具体通道、收费和当天可达性未列，标点为办公室。",
+      "reports": [],
+      "sources": [
+        {
+          "label": "圣彼得官方FAQ：参观前后WC",
+          "url": "https://www.basilicasanpietro.va/en/faq/are-there-restrooms-available-during-the-visit"
+        }
+      ],
+      "password": null,
+      "code_confirmed_at": null,
+      "description": null,
+      "reviewed_at": "2026-11-25",
+      "coordinates": [
+        12.454054,
+        41.901661
+      ],
+      "opening_hours": "跟随参观与安检安排；独立WC时段未核"
+    },
+    {
+      "id": "review/san-pietro-terrazza-della-cupola",
+      "name": "San Pietro · Terrazza della Cupola",
+      "name_zh": "圣彼得穹顶 · 屋顶露台WC",
+      "address": "Basilica San Pietro，穹顶下方屋顶露台",
+      "fee": null,
+      "charge": null,
+      "access": "permit",
+      "status": "open",
+      "access_note": "位于穹顶参观区域，须按穹顶准入、安检与动线进入。 官网明确露台有厕所；不能从街道直接到达，也不是广场公厕。",
+      "reports": [],
+      "sources": [
+        {
+          "label": "圣彼得官方：露台服务",
+          "url": "https://www.basilicasanpietro.va/en/faq/can-i-buy-souvenirs-and-find-other-services-at-st-peters-dome"
+        },
+        {
+          "label": "圣彼得官方：穹顶厕所",
+          "url": "https://www.basilicasanpietro.va/en/faq/are-there-toilets-available-during-the-visit-to-the-dome"
+        }
+      ],
+      "password": null,
+      "code_confirmed_at": null,
+      "description": null,
+      "reviewed_at": "2026-11-25",
+      "coordinates": [
+        12.453937,
+        41.902167
+      ],
+      "opening_hours": "随穹顶参观时段；极端天气或活动可能限制"
+    },
+    {
+      "id": "xhs/mcdonald-s-trevi-fountain",
+      "name": "McDonald’s · Roma Fontana di Trevi",
+      "name_zh": "麦当劳 · Fontana di Trevi",
+      "address": "Via delle Muratte 31, Roma",
+      "fee": null,
+      "charge": null,
+      "access": "customers",
+      "status": "uncertain",
+      "access_note": "1626 已有人报告失效。请看当天小票或问店员；附近另有 Tritone 分店。",
+      "reports": [
+        {
+          "date": "2026-09-06",
+          "kind": "failure",
+          "code": "1626",
+          "note": "评论报告此码错误。请查当天小票或询问店员。",
+          "url": "https://www.xiaohongshu.com/explore/6a95356500000000210263a3"
+        }
+      ],
+      "sources": [
+        {
+          "label": "麦当劳意大利 · 2026 年 11 月门店名录",
+          "url": "https://www.mcdonalds.it/sites/default/files/legal/lista-ristoranti--mccafe--novembre-2026.pdf"
+        },
+        {
+          "label": "OSM 坐标",
+          "url": "https://www.openstreetmap.org/node/2139923602"
+        },
+        {
+          "label": "小红书笔记／评论 1",
+          "url": "https://www.xiaohongshu.com/explore/6a95356500000000210263a3"
+        },
+        {
+          "label": "小红书笔记／评论 2",
+          "url": "https://www.xiaohongshu.com/explore/6a7ab6a50000000006004c7e"
+        }
+      ],
+      "password": null,
+      "code_confirmed_at": null,
+      "description": null,
+      "reviewed_at": "2026-11-26",
+      "coordinates": [
+        12.4819521,
+        41.9003001
+      ]
+    },
+    {
+      "id": "review/il-bistrot-via-di-san-vincenzo",
+      "name": "Il Bistrot · Via di San Vincenzo",
+      "name_zh": "Il Bistrot · 特雷维旁",
+      "address": "Via di San Vincenzo 4, Roma",
+      "fee": null,
+      "charge": null,
+      "access": "customers",
+      "status": "uncertain",
+      "access_note": "店内顾客设施，记录来自 2025 年，请向店员确认。门牌为 Via di San Vincenzo 4。",
+      "reports": [
+        {
+          "date": "2025-10-30",
+          "kind": "success",
+          "code": "3265#",
+          "note": "历史评论称当时仍可用，店址为 Via di San Vincenzo 4。",
+          "url": "https://www.xiaohongshu.com/explore/68a24789000000001d00c944"
+        }
+      ],
+      "sources": [
+        {
+          "label": "门店或地址来源",
+          "url": "https://www.tabloapp.com/it/ristoranti/302009/il-bistrot-roma-trevi"
+        },
+        {
+          "label": "小红书笔记／评论 1",
+          "url": "https://www.xiaohongshu.com/explore/68a24789000000001d00c944"
+        }
+      ],
+      "password": null,
+      "code_confirmed_at": null,
+      "description": null,
+      "reviewed_at": "2026-11-25",
+      "coordinates": [
+        12.48369,
+        41.90056
+      ]
+    },
+    {
+      "id": "xhs/mcdonald-s-spanish-steps-2f",
+      "name": "McDonald’s · Roma Piazza di Spagna",
+      "name_zh": "麦当劳 · Piazza di Spagna",
+      "address": "Piazza di Spagna 46/47, Roma",
+      "fee": null,
+      "charge": null,
+      "access": null,
+      "status": "uncertain",
+      "access_note": "据单店游客报告，向工作人员领取一次性二维码。是否须消费或另付费，以店内说明为准。",
+      "reports": [
+        {
+          "date": "2026-08-17",
+          "kind": "condition",
+          "code": "",
+          "note": "单店帖子记录店员打印二维码。",
+          "url": "https://www.xiaohongshu.com/explore/6a82c036000000002402746a"
+        },
+        {
+          "date": "2026-10-01",
+          "kind": "condition",
+          "code": "",
+          "note": "评论称二维码只可用一次。",
+          "url": "https://www.xiaohongshu.com/explore/6a82c036000000002402746a"
+        }
+      ],
+      "sources": [
+        {
+          "label": "麦当劳意大利 · 2026 年 11 月门店名录",
+          "url": "https://www.mcdonalds.it/sites/default/files/legal/lista-ristoranti--mccafe--novembre-2026.pdf"
+        },
+        {
+          "label": "OSM 坐标",
+          "url": "https://www.openstreetmap.org/node/2139921756"
+        },
+        {
+          "label": "小红书笔记／评论 1",
+          "url": "https://www.xiaohongshu.com/explore/6a82c036000000002402746a"
+        },
+        {
+          "label": "小红书笔记／评论 2",
+          "url": "https://www.xiaohongshu.com/explore/6a95356500000000210263a3"
+        }
+      ],
+      "password": null,
+      "code_confirmed_at": null,
+      "description": null,
+      "reviewed_at": "2026-11-26",
+      "coordinates": [
+        12.4834669,
+        41.904764
+      ]
+    },
+    {
+      "id": "review/kfc-roma-tritone",
+      "name": "KFC · Roma Tritone",
+      "name_zh": "KFC Roma Tritone · 特雷维周边",
+      "address": "Via della Stamperia 64, Roma",
+      "fee": "yes",
+      "charge": "€1.00",
+      "access": null,
+      "status": "uncertain",
+      "access_note": "据两条 2026 年 11 月评论，楼上厕所收费 €1。请以到店标价为准。",
+      "reports": [
+        {
+          "date": "2026-11-08",
+          "kind": "reported",
+          "code": "",
+          "note": "评论称收费 €1。",
+          "url": "https://www.xiaohongshu.com/explore/69aeebd1000000000d00a51a"
+        },
+        {
+          "date": "2026-11-13",
+          "kind": "reported",
+          "code": "",
+          "note": "另一条评论也称收费 €1。",
+          "url": "https://www.xiaohongshu.com/explore/69aeebd1000000000d00a51a"
+        }
+      ],
+      "sources": [
+        {
+          "label": "门店或地址来源",
+          "url": "https://kfc.it/scopri-kfc/ristoranti-kfcfocaccia"
+        },
+        {
+          "label": "OSM 坐标",
+          "url": "https://www.openstreetmap.org/node/13634011416"
+        },
+        {
+          "label": "小红书笔记／评论 1",
+          "url": "https://www.xiaohongshu.com/explore/69aeebd1000000000d00a51a"
+        }
+      ],
+      "password": null,
+      "code_confirmed_at": null,
+      "description": null,
+      "reviewed_at": "2026-11-25",
+      "coordinates": [
+        12.4840711,
+        41.9022343
+      ]
+    },
+    {
+      "id": "review/mcdonalds-piazza-delle-cinque-lune",
+      "name": "McDonald’s · Piazza delle Cinque Lune",
+      "name_zh": "麦当劳 · Piazza delle Cinque Lune",
+      "address": "Piazza delle Cinque Lune 74, Roma",
+      "fee": null,
+      "charge": null,
+      "access": null,
+      "status": "uncertain",
+      "access_note": "据游客报告，厕所位于楼上。现场是否限顾客使用，请问店员。",
+      "reports": [
+        {
+          "date": "2025-10",
+          "kind": "condition",
+          "code": "",
+          "note": "游客报告当次上楼无须输码。",
+          "url": "https://www.xiaohongshu.com/explore/68f94a4600000000030208a8"
+        }
+      ],
+      "sources": [
+        {
+          "label": "麦当劳意大利 · 2026 年 11 月门店名录",
+          "url": "https://www.mcdonalds.it/sites/default/files/legal/lista-ristoranti--mccafe--novembre-2026.pdf"
+        },
+        {
+          "label": "OSM 坐标",
+          "url": "https://www.openstreetmap.org/node/4437405203"
+        },
+        {
+          "label": "小红书笔记／评论 1",
+          "url": "https://www.xiaohongshu.com/explore/68f94a4600000000030208a8"
+        }
+      ],
+      "password": null,
+      "code_confirmed_at": null,
+      "description": null,
+      "reviewed_at": "2026-11-25",
+      "coordinates": [
+        12.4739605,
+        41.9003737
+      ]
+    },
+    {
+      "id": "review/rinascente-roma-via-del-tritone",
+      "name": "Rinascente · Roma Via del Tritone",
+      "name_zh": "Rinascente Roma · Tritone",
+      "address": "Via del Tritone 61, Roma",
+      "fee": null,
+      "charge": null,
+      "access": null,
+      "status": "uncertain",
+      "access_note": "游客指 Via del Tritone 分店六楼。开放楼层及顾客条件请问服务台。",
+      "reports": [],
+      "sources": [
+        {
+          "label": "门店或地址来源",
+          "url": "https://www.rinascente.it/en/our-stores?openMdcBlockSidebar=Roma_Via_del_Tritone_Opening_Hours_IT"
+        },
+        {
+          "label": "OSM 坐标",
+          "url": "https://www.openstreetmap.org/node/5288226122"
+        },
+        {
+          "label": "小红书笔记／评论 1",
+          "url": "https://www.xiaohongshu.com/explore/6a95356500000000210263a3"
+        }
+      ],
+      "password": null,
+      "code_confirmed_at": null,
+      "description": null,
+      "reviewed_at": "2026-11-25",
+      "coordinates": [
+        12.4847351,
+        41.9027186
+      ]
+    },
+    {
+      "id": "xhs/mcdonald-s-st-peter-s",
+      "name": "McDonald’s · Roma Borgo Pio",
+      "name_zh": "麦当劳 · Borgo Pio（罗马侧）",
+      "address": "Borgo Pio 93–96, Roma",
+      "fee": null,
+      "charge": null,
+      "access": "customers",
+      "status": "uncertain",
+      "access_note": "梵蒂冈周边的罗马分店。在 Borgo Pio 93–96 号，旧码有失效反馈，请看当天小票。",
+      "reports": [
+        {
+          "date": "2026-04-24",
+          "kind": "reported",
+          "code": "1085",
+          "note": "单店旧帖，作者后来称该码过期。",
+          "url": "https://www.xiaohongshu.com/explore/69ebb3f600000000360018ba"
+        },
+        {
+          "date": "",
+          "kind": "failure",
+          "code": "1085",
+          "note": "作者更新称旧码已失效。",
+          "url": "https://www.xiaohongshu.com/explore/69ebb3f600000000360018ba"
+        },
+        {
+          "date": "2026-09-26",
+          "kind": "reported",
+          "code": "6807A",
+          "note": "梵蒂冈周边合集所报历史值，分店对应与现行有效性均待核。",
+          "url": "https://www.xiaohongshu.com/explore/6ab7173f000000000b004dc4"
+        }
+      ],
+      "sources": [
+        {
+          "label": "门店或地址来源",
+          "url": "https://www.turismoroma.it/it/accoglienza/mcdonalds-roma-borgo-pio"
+        },
+        {
+          "label": "OSM 坐标",
+          "url": "https://www.openstreetmap.org/node/5135399370"
+        },
+        {
+          "label": "小红书笔记／评论 1",
+          "url": "https://www.xiaohongshu.com/explore/69ebb3f600000000360018ba"
+        },
+        {
+          "label": "小红书笔记／评论 2",
+          "url": "https://www.xiaohongshu.com/explore/6ab7173f000000000b004dc4"
+        }
+      ],
+      "password": null,
+      "code_confirmed_at": null,
+      "description": null,
+      "reviewed_at": "2026-11-26",
+      "coordinates": [
+        12.4584935,
+        41.9037878
+      ]
+    },
+    {
+      "id": "review/mcdonalds-roma-giulio-cesare",
+      "name": "McDonald’s · Roma Giulio Cesare",
+      "name_zh": "麦当劳 · Giulio Cesare（罗马侧）",
+      "address": "Viale Giulio Cesare 199–205, Roma",
+      "fee": null,
+      "charge": null,
+      "access": "customers",
+      "status": "uncertain",
+      "access_note": "梵蒂冈周边的罗马分店。单店旧帖在不同日期报告不同数字，请看当天小票。",
+      "reports": [
+        {
+          "date": "2026-04-17",
+          "kind": "reported",
+          "code": "9006",
+          "note": "单店旧帖。",
+          "url": "https://www.xiaohongshu.com/explore/69e1fb63000000001a0273b8"
+        },
+        {
+          "date": "2026-05-04",
+          "kind": "reported",
+          "code": "1534",
+          "note": "同店后续评论，数字已变化。",
+          "url": "https://www.xiaohongshu.com/explore/69e1fb63000000001a0273b8"
+        }
+      ],
+      "sources": [
+        {
+          "label": "麦当劳意大利 · 2026 年 11 月门店名录",
+          "url": "https://www.mcdonalds.it/sites/default/files/legal/lista-ristoranti--mccafe--novembre-2026.pdf"
+        },
+        {
+          "label": "OSM 坐标",
+          "url": "https://www.openstreetmap.org/node/1561742833"
+        },
+        {
+          "label": "小红书笔记／评论 1",
+          "url": "https://www.xiaohongshu.com/explore/69e1fb63000000001a0273b8"
+        },
+        {
+          "label": "小红书笔记／评论 2",
+          "url": "https://www.xiaohongshu.com/explore/6a59ff8c0000000013026cbb"
+        }
+      ],
+      "password": null,
+      "code_confirmed_at": null,
+      "description": null,
+      "reviewed_at": "2026-11-25",
+      "coordinates": [
+        12.4565667,
+        41.9088384
+      ]
+    },
+    {
+      "id": "review/burger-king-risorgimento",
+      "name": "Burger King · Risorgimento",
+      "name_zh": "汉堡王 · Risorgimento（罗马侧）",
+      "address": "Viale dei Bastioni di Michelangelo 7, Roma",
+      "fee": null,
+      "charge": null,
+      "access": null,
+      "status": "uncertain",
+      "access_note": "游客反馈有免输码或需店员开门两种情况。店址按品牌信息为 7 号。",
+      "reports": [],
+      "sources": [
+        {
+          "label": "门店或地址来源",
+          "url": "https://www.burgerking.it/trova-un-ristorante?storeId=30713"
+        },
+        {
+          "label": "OSM 坐标",
+          "url": "https://www.openstreetmap.org/node/442561794"
+        },
+        {
+          "label": "小红书笔记／评论 1",
+          "url": "https://www.xiaohongshu.com/explore/6ab7173f000000000b004dc4"
+        },
+        {
+          "label": "小红书笔记／评论 2",
+          "url": "https://www.xiaohongshu.com/explore/6ac118870000000018039627"
+        }
+      ],
+      "password": null,
+      "code_confirmed_at": null,
+      "description": null,
+      "reviewed_at": "2026-11-25",
+      "coordinates": [
+        12.456082,
+        41.906415
+      ]
+    },
+    {
+      "id": "node/9949750618",
+      "name": "Vittoriano",
+      "name_zh": "Vittoriano · 威尼斯广场纪念碑",
+      "address": "Piazza Venezia，Vittoriano, Roma",
+      "fee": "no",
+      "charge": null,
+      "access": "yes",
+      "status": "open",
+      "access_note": "VIVE 公布该纪念碑内厕所凭票或无票均可使用。按官方入口和参观动线寻找免费设施。",
+      "reports": [],
+      "sources": [
+        {
+          "label": "门店或地址来源",
+          "url": "https://vive.cultura.gov.it/_cms/sites/default/files/file-download/ALLEGATO%20A_Norme%20di%20comportamento%20VIVE-signed.pdf"
+        },
+        {
+          "label": "小红书笔记／评论 1",
+          "url": "https://www.xiaohongshu.com/explore/678b3f6c00000000030226b0"
+        },
+        {
+          "label": "OpenStreetMap · 设施位置",
+          "url": "https://www.openstreetmap.org/node/9949750618"
+        }
+      ],
+      "password": null,
+      "code_confirmed_at": null,
+      "description": null,
+      "reviewed_at": "2026-11-25",
+      "coordinates": [
+        12.48361,
+        41.89462
+      ]
+    },
+    {
+      "id": "review/piazza-san-pietro-colonnato-sud",
+      "name": "Piazza San Pietro · Colonnato Sud",
+      "name_zh": "圣彼得广场 · 南柱廊WC",
+      "address": "Piazza San Pietro · Colonnato sud, Città del Vaticano",
+      "fee": null,
+      "charge": null,
+      "access": null,
+      "status": "uncertain",
+      "access_note": "游客和 OSM 曾报地下厕所免费。官方未核实收费、开放时段或与安检线的位置，现场请问广场工作人员。",
+      "reports": [],
+      "sources": [
+        {
+          "label": "门店或地址来源",
+          "url": "https://vaticancity.net/directory/attraction/st-peters-square/"
+        },
+        {
+          "label": "OSM 坐标",
+          "url": "https://www.openstreetmap.org/node/769378683"
+        },
+        {
+          "label": "小红书笔记／评论 1",
+          "url": "https://www.xiaohongshu.com/explore/6ab7173f000000000b004dc4"
+        }
+      ],
+      "password": null,
+      "code_confirmed_at": null,
+      "description": null,
+      "reviewed_at": "2026-11-25",
+      "coordinates": [
+        12.4560749,
+        41.9017421
+      ]
+    },
+    {
+      "id": "review/basilica-di-san-pietro-uscita",
+      "name": "Basilica di San Pietro · Uscita",
+      "name_zh": "圣彼得大教堂 · 退出动线WC",
+      "address": "Piazza San Pietro · Basilica San Pietro, Città del Vaticano",
+      "fee": null,
+      "charge": null,
+      "access": "permit",
+      "status": "open",
+      "access_note": "大教堂参观出口动线附近设有厕所，按 WC 指示走。安检及出入方向依当日安排。",
+      "reports": [],
+      "sources": [
+        {
+          "label": "门店或地址来源",
+          "url": "https://www.basilicasanpietro.va/en/faq/are-there-restrooms-available-during-the-visit"
+        },
+        {
+          "label": "OSM 坐标",
+          "url": "https://www.openstreetmap.org/node/6897263476"
+        },
+        {
+          "label": "小红书笔记／评论 1",
+          "url": "https://www.xiaohongshu.com/explore/6ab7173f000000000b004dc4"
+        }
+      ],
+      "password": null,
+      "code_confirmed_at": null,
+      "description": null,
+      "reviewed_at": "2026-11-25",
+      "coordinates": [
+        12.4548506,
+        41.902634
+      ]
+    },
+    {
+      "id": "xhs/piazza-del-popolo-toilets",
+      "fee": null,
+      "charge": null,
+      "access": null,
+      "password": null,
+      "code_confirmed_at": null,
+      "description": null,
+      "status": "uncertain",
+      "reviewed_at": "2026-11-26",
+      "reports": [
+        {
+          "date": "2026-07-21",
+          "kind": "reported",
+          "code": "5700",
+          "note": "旧社区记录，缺门牌和对应入口。",
+          "url": "https://github.com/aCm1T/findtoilet/blob/1052719bdd8a2655f3e1bf3313cc2efe86e663df/data/community/xhs-venues.json"
+        },
+        {
+          "date": "2026-11-07",
+          "kind": "reported",
+          "code": "8163",
+          "note": "游客评论。门牌未核，可能再次换码。",
+          "url": "https://www.xiaohongshu.com/explore/6ab95bac000000001b02e153"
+        }
+      ],
+      "sources": [
+        {
+          "label": "游客笔记及评论",
+          "url": "https://www.xiaohongshu.com/explore/6ab95bac000000001b02e153"
+        },
+        {
+          "label": "罗马旅游局 · 广场定位",
+          "url": "https://www.turismoroma.it/it/node/1517"
+        }
+      ],
+      "name_zh": "人民广场 · 游客报告（入口待定位）",
+      "location_unverified": true,
+      "access_note": "图钉定位为广场，具体厕所入口未核。10 月多次有人报换码，11 月也有不同记录。"
+    },
+    {
+      "id": "xhs/mcdonald-s-roman-forum",
+      "fee": null,
+      "charge": null,
+      "access": null,
+      "password": null,
+      "code_confirmed_at": null,
+      "description": null,
+      "status": "uncertain",
+      "reviewed_at": "2026-11-26",
+      "reports": [],
+      "sources": [
+        {
+          "label": "历史社区记录",
+          "url": "https://www.xiaohongshu.com/explore/6a7ab6a50000000006004c7e"
+        }
+      ],
+      "name_zh": "古罗马广场附近麦当劳（分店待定位）",
+      "access_note": "原记录未给门牌，未确定该广场附近所指门店。",
+      "location_unverified": true
+    },
+    {
+      "id": "node/11500543665",
+      "name": "Piazza del Colosseo · Donne",
+      "name_zh": "斗兽场广场公厕 · 女厕",
+      "address": "Piazza del Colosseo",
+      "fee": "yes",
+      "charge": "€1.50",
+      "access": "yes",
+      "status": "open",
+      "access_note": "市政公共设施；不以景点门票为条件。",
+      "reports": [],
+      "sources": [
+        {
+          "label": "Roma Capitale 060608官方点位",
+          "url": "https://060608.comune.roma.it/utilita/bagni-pubblici/bagno-pubblico-fisso-piazza-del-colosseo-4500"
+        },
+        {
+          "label": "OpenStreetMap · 女厕位置",
+          "url": "https://www.openstreetmap.org/node/11500543665"
+        }
+      ],
+      "password": null,
+      "code_confirmed_at": null,
+      "description": null,
+      "reviewed_at": "2026-11-25",
+      "opening_hours": "官网现列每天 08:30–18:30；节假日及现场停用另核"
+    }
+  ],
+  "italy/venice": [
+    {
+      "id": "xhs/dfs-t-fondaco-ground-floor",
+      "fee": null,
+      "charge": null,
+      "access": "no",
+      "password": null,
+      "code_confirmed_at": null,
+      "description": null,
+      "status": "closed",
+      "reviewed_at": "2026-11-26",
+      "reports": [],
+      "sources": [
+        {
+          "label": "威尼托大区 · 停业公告",
+          "url": "https://www.regione.veneto.it/article-detail?articleId=14226814"
+        },
+        {
+          "label": "威尼斯市府 · 露台限时开放",
+          "url": "https://live.comune.venezia.it/it/2026/10/apertura-straordinaria-al-pubblico-del-fondaco-dei-tedeschi"
+        }
+      ],
+      "name_zh": "DFS T Fondaco 商场（已停业）",
+      "access_note": "原商店于 2025 年 4 月底停止对外营业。市府 2026 年公告限时开放露台，未公告原地面层厕所常规开放。"
+    },
+    {
+      "id": "xhs/mcdonald-s-ca-d-oro-strada-nova",
+      "fee": null,
+      "charge": null,
+      "access": null,
+      "password": null,
+      "code_confirmed_at": null,
+      "description": null,
+      "status": "uncertain",
+      "reviewed_at": "2026-11-26",
+      "reports": [
+        {
+          "date": "",
+          "kind": "reported",
+          "code": "6789#",
+          "note": "源自 fork 的历史记录，原帖链接缺失。",
+          "url": "https://github.com/aCm1T/findtoilet/blob/1052719bdd8a2655f3e1bf3313cc2efe86e663df/data/community/xhs-venues.json"
+        }
+      ],
+      "sources": [
+        {
+          "label": "原项目 · 历史社区记录",
+          "url": "https://github.com/aCm1T/findtoilet/blob/1052719bdd8a2655f3e1bf3313cc2efe86e663df/data/community/xhs-venues.json"
+        }
+      ],
+      "access_note": "门店旧记录，缺近期同店用码证据。到店后请看小票或询问工作人员。"
+    },
+    {
+      "id": "xhs/burger-king-santa-lucia-station",
+      "fee": null,
+      "charge": null,
+      "access": null,
+      "password": null,
+      "code_confirmed_at": null,
+      "description": null,
+      "status": "uncertain",
+      "reviewed_at": "2026-11-26",
+      "reports": [
+        {
+          "date": "",
+          "kind": "reported",
+          "code": "8787#",
+          "note": "源自 fork 的历史记录，原帖链接缺失。",
+          "url": "https://github.com/aCm1T/findtoilet/blob/1052719bdd8a2655f3e1bf3313cc2efe86e663df/data/community/xhs-venues.json"
+        }
+      ],
+      "sources": [
+        {
+          "label": "原项目 · 历史社区记录",
+          "url": "https://github.com/aCm1T/findtoilet/blob/1052719bdd8a2655f3e1bf3313cc2efe86e663df/data/community/xhs-venues.json"
+        }
+      ],
+      "access_note": "门店旧记录，缺近期同店用码证据。到店后请看小票或询问工作人员。"
+    },
+    {
+      "id": "xhs/mcdonald-s-mestre-station",
+      "fee": null,
+      "charge": null,
+      "access": null,
+      "password": null,
+      "code_confirmed_at": null,
+      "description": null,
+      "status": "uncertain",
+      "reviewed_at": "2026-11-26",
+      "reports": [
+        {
+          "date": "",
+          "kind": "reported",
+          "code": "3474#",
+          "note": "源自 fork 的历史记录，原帖链接缺失。",
+          "url": "https://github.com/aCm1T/findtoilet/blob/1052719bdd8a2655f3e1bf3313cc2efe86e663df/data/community/xhs-venues.json"
+        }
+      ],
+      "sources": [
+        {
+          "label": "原项目 · 历史社区记录",
+          "url": "https://github.com/aCm1T/findtoilet/blob/1052719bdd8a2655f3e1bf3313cc2efe86e663df/data/community/xhs-venues.json"
+        }
+      ],
+      "access_note": "门店旧记录，缺近期同店用码证据。到店后请看小票或询问工作人员。"
+    }
+  ],
+  "italy/milan": [
+    {
+      "id": "xhs/mcdonald-s-duomo",
+      "fee": null,
+      "charge": null,
+      "access": null,
+      "password": null,
+      "code_confirmed_at": null,
+      "description": null,
+      "status": "uncertain",
+      "reviewed_at": "2026-11-26",
+      "reports": [
+        {
+          "date": "",
+          "kind": "reported",
+          "code": "6977A",
+          "note": "源自 fork 的历史记录，原帖链接缺失。",
+          "url": "https://github.com/aCm1T/findtoilet/blob/1052719bdd8a2655f3e1bf3313cc2efe86e663df/data/community/xhs-venues.json"
+        }
+      ],
+      "sources": [
+        {
+          "label": "原项目 · 历史社区记录",
+          "url": "https://github.com/aCm1T/findtoilet/blob/1052719bdd8a2655f3e1bf3313cc2efe86e663df/data/community/xhs-venues.json"
+        }
+      ],
+      "access_note": "门店旧记录，缺近期同店用码证据。到店后请看小票或询问工作人员。"
+    },
+    {
+      "id": "xhs/mcdonald-s-stazione-centrale",
+      "fee": null,
+      "charge": null,
+      "access": null,
+      "password": null,
+      "code_confirmed_at": null,
+      "description": null,
+      "status": "uncertain",
+      "reviewed_at": "2026-11-26",
+      "reports": [
+        {
+          "date": "2026-01-15",
+          "kind": "reported",
+          "code": "6423",
+          "note": "源自 fork 的历史记录，原帖链接缺失。",
+          "url": "https://github.com/aCm1T/findtoilet/blob/1052719bdd8a2655f3e1bf3313cc2efe86e663df/data/community/xhs-venues.json"
+        }
+      ],
+      "sources": [
+        {
+          "label": "原项目 · 历史社区记录",
+          "url": "https://github.com/aCm1T/findtoilet/blob/1052719bdd8a2655f3e1bf3313cc2efe86e663df/data/community/xhs-venues.json"
+        }
+      ],
+      "access_note": "门店旧记录，缺近期同店用码证据。到店后请看小票或询问工作人员。"
+    },
+    {
+      "id": "xhs/mcdonald-s-loreto",
+      "fee": null,
+      "charge": null,
+      "access": null,
+      "password": null,
+      "code_confirmed_at": null,
+      "description": null,
+      "status": "uncertain",
+      "reviewed_at": "2026-11-26",
+      "reports": [
+        {
+          "date": "",
+          "kind": "reported",
+          "code": "2324",
+          "note": "源自 fork 的历史记录，原帖链接缺失。",
+          "url": "https://github.com/aCm1T/findtoilet/blob/1052719bdd8a2655f3e1bf3313cc2efe86e663df/data/community/xhs-venues.json"
+        }
+      ],
+      "sources": [
+        {
+          "label": "原项目 · 历史社区记录",
+          "url": "https://github.com/aCm1T/findtoilet/blob/1052719bdd8a2655f3e1bf3313cc2efe86e663df/data/community/xhs-venues.json"
+        }
+      ],
+      "access_note": "门店旧记录，缺近期同店用码证据。到店后请看小票或询问工作人员。"
+    }
+  ],
+  "italy/la-spezia": [
+    {
+      "id": "xhs/mcdonald-s-la-spezia-station",
+      "fee": null,
+      "charge": null,
+      "access": null,
+      "password": null,
+      "code_confirmed_at": null,
+      "description": null,
+      "status": "uncertain",
+      "reviewed_at": "2026-11-26",
+      "reports": [
+        {
+          "date": "",
+          "kind": "reported",
+          "code": "2020A",
+          "note": "源自 fork 的历史记录，原帖链接缺失。",
+          "url": "https://github.com/aCm1T/findtoilet/blob/1052719bdd8a2655f3e1bf3313cc2efe86e663df/data/community/xhs-venues.json"
+        }
+      ],
+      "sources": [
+        {
+          "label": "原项目 · 历史社区记录",
+          "url": "https://github.com/aCm1T/findtoilet/blob/1052719bdd8a2655f3e1bf3313cc2efe86e663df/data/community/xhs-venues.json"
+        }
+      ],
+      "access_note": "门店旧记录，缺近期同店用码证据。到店后请看小票或询问工作人员。"
+    }
+  ]
+}

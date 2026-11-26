@@ -16,9 +16,9 @@
             2.3522
           ],
           "zoom": 13,
-          "data": "data/toilets/france/paris.geojson",
+          "data": "data/catalog/france/paris.geojson",
           "osm_relation": 71525,
-          "count": 949,
+          "count": 1064,
           "names": {
             "zh": "巴黎",
             "es": "París",
@@ -35,9 +35,9 @@
             5.3777888
           ],
           "zoom": 13,
-          "data": "data/toilets/france/marseille.geojson",
+          "data": "data/catalog/france/marseille.geojson",
           "osm_relation": 76469,
-          "count": 127,
+          "count": 128,
           "names": {
             "zh": "马赛",
             "es": "Marsella",
@@ -54,7 +54,7 @@
             4.8320114
           ],
           "zoom": 13,
-          "data": "data/toilets/france/lyon.geojson",
+          "data": "data/catalog/france/lyon.geojson",
           "osm_relation": 120965,
           "count": 272,
           "names": {
@@ -73,15 +73,33 @@
             2.1266886
           ],
           "zoom": 13,
-          "data": "data/toilets/france/versailles.geojson",
+          "data": "data/catalog/france/versailles.geojson",
           "osm_relation": 30295,
-          "count": 37,
+          "count": 38,
           "names": {
             "zh": "凡尔赛",
             "es": "Versalles",
             "ja": "ヴェルサイユ",
             "ko": "베르사유",
             "fr": "Versailles"
+          }
+        },
+        {
+          "code": "nice",
+          "name": "Nice",
+          "center": [
+            43.7009,
+            7.2684
+          ],
+          "zoom": 13,
+          "data": "data/catalog/france/nice.geojson",
+          "count": 36,
+          "names": {
+            "zh": "尼斯",
+            "es": "Niza",
+            "ja": "ニース",
+            "ko": "니스",
+            "fr": "Nice"
           }
         }
       ],
@@ -105,9 +123,9 @@
             12.4829321
           ],
           "zoom": 13,
-          "data": "data/toilets/italy/rome.geojson",
+          "data": "data/catalog/italy/rome.geojson",
           "osm_relation": 41485,
-          "count": 289,
+          "count": 307,
           "names": {
             "zh": "罗马",
             "es": "Roma",
@@ -124,7 +142,7 @@
             9.1896346
           ],
           "zoom": 13,
-          "data": "data/toilets/italy/milan.geojson",
+          "data": "data/catalog/italy/milan.geojson",
           "osm_relation": 44915,
           "count": 344,
           "names": {
@@ -162,7 +180,7 @@
             12.3345898
           ],
           "zoom": 13,
-          "data": "data/toilets/italy/venice.geojson",
+          "data": "data/catalog/italy/venice.geojson",
           "osm_relation": 44741,
           "count": 169,
           "names": {
@@ -181,9 +199,9 @@
             11.2556404
           ],
           "zoom": 13,
-          "data": "data/toilets/italy/florence.geojson",
+          "data": "data/catalog/italy/florence.geojson",
           "osm_relation": 42602,
-          "count": 85,
+          "count": 115,
           "names": {
             "zh": "佛罗伦萨",
             "es": "Florencia",
@@ -200,7 +218,7 @@
             9.6912326
           ],
           "zoom": 13,
-          "data": "data/toilets/italy/la-spezia.geojson",
+          "data": "data/catalog/italy/la-spezia.geojson",
           "osm_relation": 49131,
           "count": 75,
           "names": {
@@ -232,7 +250,7 @@
             2.177073
           ],
           "zoom": 13,
-          "data": "data/toilets/spain/barcelona.geojson",
+          "data": "data/catalog/spain/barcelona.geojson",
           "osm_relation": 347950,
           "count": 301,
           "names": {
@@ -251,7 +269,7 @@
             -3.703507
           ],
           "zoom": 13,
-          "data": "data/toilets/spain/madrid.geojson",
+          "data": "data/catalog/spain/madrid.geojson",
           "osm_relation": 5326784,
           "count": 321,
           "names": {
@@ -270,7 +288,7 @@
             -0.3763353
           ],
           "zoom": 13,
-          "data": "data/toilets/spain/valencia.geojson",
+          "data": "data/catalog/spain/valencia.geojson",
           "osm_relation": 344953,
           "count": 87,
           "names": {
@@ -289,7 +307,7 @@
             -5.9953403
           ],
           "zoom": 13,
-          "data": "data/toilets/spain/seville.geojson",
+          "data": "data/catalog/spain/seville.geojson",
           "osm_relation": 342563,
           "count": 66,
           "names": {
@@ -308,7 +326,7 @@
             -4.024265
           ],
           "zoom": 13,
-          "data": "data/toilets/spain/toledo.geojson",
+          "data": "data/catalog/spain/toledo.geojson",
           "osm_relation": 342999,
           "count": 25,
           "names": {
@@ -340,7 +358,7 @@
             4.8924534
           ],
           "zoom": 13,
-          "data": "data/toilets/netherlands/amsterdam.geojson",
+          "data": "data/catalog/netherlands/amsterdam.geojson",
           "osm_relation": 271110,
           "count": 165,
           "names": {
@@ -391,7 +409,7 @@
             13.3951309
           ],
           "zoom": 13,
-          "data": "data/toilets/germany/berlin.geojson",
+          "data": "data/catalog/germany/berlin.geojson",
           "osm_relation": 62422,
           "count": 1113,
           "names": {
@@ -474,7 +492,7 @@
             16.3725042
           ],
           "zoom": 13,
-          "data": "data/toilets/austria/vienna.geojson",
+          "data": "data/catalog/austria/vienna.geojson",
           "osm_relation": 109166,
           "count": 752,
           "names": {
@@ -506,7 +524,7 @@
             4.352493
           ],
           "zoom": 13,
-          "data": "data/toilets/belgium/brussels.geojson",
+          "data": "data/catalog/belgium/brussels.geojson",
           "osm_relation": 58274,
           "count": 101,
           "names": {
@@ -602,7 +620,7 @@
             -0.1278
           ],
           "zoom": 12,
-          "data": "data/toilets/uk/london.geojson",
+          "data": "data/catalog/uk/london.geojson",
           "osm_relation": null,
           "count": 2237,
           "names": {

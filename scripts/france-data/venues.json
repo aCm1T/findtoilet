@@ -1,0 +1,1778 @@
+{
+  "france/paris": [
+    {
+      "id": "xhs/pr-t-manger-op-ra",
+      "password": null,
+      "code_confirmed_at": null,
+      "fee": null,
+      "charge": null,
+      "access": "customers",
+      "description": null,
+      "access_note": "请先向店员确认顾客使用条件并保留小票。未核到独立如厕收费金额。",
+      "sources": [
+        {
+          "label": "原项目历史记录",
+          "url": "https://github.com/aCm1T/findtoilet/blob/1052719bdd8a2655f3e1bf3313cc2efe86e663df/data/community/xhs-venues.json"
+        },
+        {
+          "label": "场地方或公共机构",
+          "url": "https://www.pretamanger.fr/fr-FR/fr-liste-restaurants-participants"
+        },
+        {
+          "label": "小红书原帖及可见评论",
+          "url": "https://www.xiaohongshu.com/explore/6a941192000000002501b3d3"
+        }
+      ],
+      "reports": [
+        {
+          "date": "2026-08-30",
+          "kind": "reported",
+          "code": "CB2024",
+          "note": "合集所记的历史值，当天门店规则另核。",
+          "url": "https://www.xiaohongshu.com/explore/6a941192000000002501b3d3"
+        }
+      ],
+      "name_zh": "Pret · 歌剧院大街",
+      "address": "31 avenue de l’Opéra, 75002 Paris",
+      "reviewed_at": "2026-11-26"
+    },
+    {
+      "id": "xhs/pr-t-manger-louvre",
+      "password": null,
+      "code_confirmed_at": null,
+      "fee": null,
+      "charge": null,
+      "access": null,
+      "description": null,
+      "access_note": "请先向店员确认顾客使用条件并保留小票。未核到独立如厕收费金额。",
+      "sources": [
+        {
+          "label": "原项目历史记录",
+          "url": "https://github.com/aCm1T/findtoilet/blob/1052719bdd8a2655f3e1bf3313cc2efe86e663df/data/community/xhs-venues.json"
+        },
+        {
+          "label": "场地方或公共机构",
+          "url": "https://www.pretamanger.fr/fr-FR/fr-liste-restaurants-participants"
+        },
+        {
+          "label": "小红书原帖及可见评论",
+          "url": "https://www.xiaohongshu.com/explore/6a941192000000002501b3d3"
+        }
+      ],
+      "reports": [
+        {
+          "date": "2026-08-30",
+          "kind": "reported",
+          "code": "C1705",
+          "note": "合集所记的历史值，当天门店规则另核。",
+          "url": "https://www.xiaohongshu.com/explore/6a941192000000002501b3d3"
+        }
+      ],
+      "name_zh": "Pret · 卢浮宫街",
+      "address": "34–36 rue du Louvre, 75001 Paris",
+      "reviewed_at": "2026-11-26"
+    },
+    {
+      "id": "xhs/mcdonald-s-panth-on",
+      "password": null,
+      "code_confirmed_at": null,
+      "fee": null,
+      "charge": null,
+      "access": "customers",
+      "description": null,
+      "access_note": "9 月有人遇到店员验当天小票，同日另有人称已不再验。建议保留小票并按柜台当日规则进入。",
+      "sources": [
+        {
+          "label": "原项目历史记录",
+          "url": "https://github.com/aCm1T/findtoilet/blob/1052719bdd8a2655f3e1bf3313cc2efe86e663df/data/community/xhs-venues.json"
+        },
+        {
+          "label": "法国 IGN 门牌定位",
+          "url": "https://data.geopf.fr/geocodage/search?q=65%20Boulevard%20Saint%20Michel%2075005%20Paris&limit=1"
+        },
+        {
+          "label": "场地方或公共机构",
+          "url": "https://www.mcdonalds.fr/restaurants/mcdonalds-luxembourg-pantheon/43"
+        },
+        {
+          "label": "小红书原帖及可见评论",
+          "url": "https://www.xiaohongshu.com/explore/6a560bf100000000060209b0"
+        }
+      ],
+      "reports": [
+        {
+          "date": "2026-10-03",
+          "kind": "success",
+          "code": "45A69",
+          "note": "两条留言称当时用上，之后没有门店确认。",
+          "url": "https://www.xiaohongshu.com/explore/6a560bf100000000060209b0"
+        },
+        {
+          "date": "2026-09-26",
+          "kind": "condition",
+          "code": "",
+          "note": "是否验当日小票有相反反馈。",
+          "url": "https://www.xiaohongshu.com/explore/6a560bf100000000060209b0"
+        },
+        {
+          "date": "2026-07-14",
+          "kind": "reported",
+          "code": "45A69",
+          "note": "笔记正文记录。",
+          "url": "https://www.xiaohongshu.com/explore/6a560bf100000000060209b0"
+        }
+      ],
+      "name_zh": "麦当劳 · 卢森堡公园／先贤祠",
+      "address": "65 boulevard Saint-Michel, 75005 Paris",
+      "coordinates": [
+        2.340931,
+        48.847082
+      ],
+      "reviewed_at": "2026-11-26"
+    },
+    {
+      "id": "xhs/mcdonald-s-louvre",
+      "password": null,
+      "code_confirmed_at": null,
+      "fee": null,
+      "charge": null,
+      "access": null,
+      "description": null,
+      "access_note": "这里是街上的 184 号店。有关 99 号商场店和凡尔赛的帖子存在地点冲突。顾客请向本店询问。",
+      "sources": [
+        {
+          "label": "原项目历史记录",
+          "url": "https://github.com/aCm1T/findtoilet/blob/1052719bdd8a2655f3e1bf3313cc2efe86e663df/data/community/xhs-venues.json"
+        },
+        {
+          "label": "场地方或公共机构",
+          "url": "https://www.mcdonalds.fr/restaurants/mcdonalds-paris-louvre-rivoli/549"
+        },
+        {
+          "label": "小红书原帖及可见评论",
+          "url": "https://www.xiaohongshu.com/explore/6ae1c18f0000000022036700"
+        }
+      ],
+      "reports": [
+        {
+          "date": "2026-10-28",
+          "kind": "conflict",
+          "code": "C2358",
+          "note": "原项目使用此码。帖子标题指 99 号、正文提凡尔赛，没有明确归到此处的报告。",
+          "url": "https://www.xiaohongshu.com/explore/6ae1c18f0000000022036700"
+        }
+      ],
+      "name_zh": "麦当劳 · Louvre Rivoli（184 号）",
+      "address": "184 rue de Rivoli, 75001 Paris",
+      "name": "McDonald’s Paris Louvre Rivoli · 184",
+      "coordinates": [
+        2.333597,
+        48.863416
+      ],
+      "reviewed_at": "2026-11-26"
+    },
+    {
+      "id": "xhs/mcdonald-s-rue-de-rennes",
+      "password": null,
+      "code_confirmed_at": null,
+      "fee": null,
+      "charge": null,
+      "access": null,
+      "description": null,
+      "access_note": "原条目无门牌及试用日期，位置仅作参考。请按店员指引。",
+      "sources": [
+        {
+          "label": "原项目历史记录",
+          "url": "https://github.com/aCm1T/findtoilet/blob/1052719bdd8a2655f3e1bf3313cc2efe86e663df/data/community/xhs-venues.json"
+        }
+      ],
+      "reports": [
+        {
+          "date": "",
+          "kind": "reported",
+          "code": "07213",
+          "note": "原项目所录，缺具体报告日期和可追溯的门店实测。",
+          "url": "https://github.com/aCm1T/findtoilet/blob/1052719bdd8a2655f3e1bf3313cc2efe86e663df/data/community/xhs-venues.json"
+        }
+      ],
+      "name_zh": "麦当劳 · Rue de Rennes",
+      "reviewed_at": "2026-11-26",
+      "location_unverified": true
+    },
+    {
+      "id": "xhs/starbucks-near-eiffel-tower",
+      "password": null,
+      "code_confirmed_at": null,
+      "fee": null,
+      "charge": null,
+      "access": null,
+      "description": null,
+      "access_note": "帖子只说铁塔附近。图钉是区域线索，缺分店门牌，不适合按此坐标导航到店。",
+      "sources": [
+        {
+          "label": "原项目历史记录",
+          "url": "https://github.com/aCm1T/findtoilet/blob/1052719bdd8a2655f3e1bf3313cc2efe86e663df/data/community/xhs-venues.json"
+        },
+        {
+          "label": "小红书原帖及可见评论",
+          "url": "https://www.xiaohongshu.com/explore/6a941192000000002501b3d3"
+        }
+      ],
+      "reports": [
+        {
+          "date": "2026-08-30",
+          "kind": "conflict",
+          "code": "272437",
+          "note": "缺门牌。候选 Saint-Dominique 门店距原图钉约 930 米，不能确认归属。",
+          "url": "https://www.xiaohongshu.com/explore/6a941192000000002501b3d3"
+        }
+      ],
+      "name_zh": "铁塔附近星巴克 · 分店待核",
+      "status": "uncertain",
+      "reviewed_at": "2026-11-26",
+      "location_unverified": true
+    },
+    {
+      "id": "xhs/starbucks-saint-lazare",
+      "password": null,
+      "code_confirmed_at": null,
+      "fee": null,
+      "charge": null,
+      "access": null,
+      "description": null,
+      "access_note": "站内夹层与街面均可能。两串码缺门牌和先后记录，先询问店员。",
+      "sources": [
+        {
+          "label": "原项目历史记录",
+          "url": "https://github.com/aCm1T/findtoilet/blob/1052719bdd8a2655f3e1bf3313cc2efe86e663df/data/community/xhs-venues.json"
+        },
+        {
+          "label": "小红书原帖及可见评论",
+          "url": "https://www.xiaohongshu.com/explore/6a941192000000002501b3d3"
+        }
+      ],
+      "reports": [
+        {
+          "date": "2026-08-30",
+          "kind": "conflict",
+          "code": "C6789 / 1267",
+          "note": "合集有多值，门店未定位。",
+          "url": "https://www.xiaohongshu.com/explore/6a941192000000002501b3d3"
+        }
+      ],
+      "name_zh": "圣拉萨星巴克 · 分店待核",
+      "status": "uncertain",
+      "reviewed_at": "2026-11-26",
+      "location_unverified": true
+    },
+    {
+      "id": "xhs/starbucks-saint-paul",
+      "password": null,
+      "code_confirmed_at": null,
+      "fee": null,
+      "charge": null,
+      "access": null,
+      "description": null,
+      "access_note": "原项目称位于 1 号线 Saint-Paul 站附近。玛黑区其他帖子未写门牌。",
+      "sources": [
+        {
+          "label": "原项目历史记录",
+          "url": "https://github.com/aCm1T/findtoilet/blob/1052719bdd8a2655f3e1bf3313cc2efe86e663df/data/community/xhs-venues.json"
+        },
+        {
+          "label": "小红书原帖及可见评论",
+          "url": "https://www.xiaohongshu.com/explore/69874b1600000000150326a3"
+        }
+      ],
+      "reports": [
+        {
+          "date": "2026-07-24",
+          "kind": "reported",
+          "code": "1627",
+          "note": "原项目描述引述评论，原评论链接待补。",
+          "url": "https://github.com/aCm1T/findtoilet/blob/1052719bdd8a2655f3e1bf3313cc2efe86e663df/data/community/xhs-venues.json"
+        },
+        {
+          "date": "2026-10-09",
+          "kind": "conflict",
+          "code": "",
+          "note": "玛黑区笔记缺门牌，不能归给这家。",
+          "url": "https://www.xiaohongshu.com/explore/69874b1600000000150326a3"
+        }
+      ],
+      "name_zh": "星巴克 · Saint-Paul",
+      "reviewed_at": "2026-11-26"
+    },
+    {
+      "id": "xhs/burger-king-champs-lys-es",
+      "password": null,
+      "code_confirmed_at": null,
+      "fee": null,
+      "charge": null,
+      "access": null,
+      "description": null,
+      "access_note": "合集只称 Tiffany 后方。La Boétie 是候选，无法确定各旧码的先后。",
+      "sources": [
+        {
+          "label": "原项目历史记录",
+          "url": "https://github.com/aCm1T/findtoilet/blob/1052719bdd8a2655f3e1bf3313cc2efe86e663df/data/community/xhs-venues.json"
+        },
+        {
+          "label": "场地方或公共机构",
+          "url": "https://www.burgerking.fr/restaurants/paris-la-boetie"
+        },
+        {
+          "label": "小红书原帖及可见评论",
+          "url": "https://www.xiaohongshu.com/explore/6a941192000000002501b3d3"
+        }
+      ],
+      "reports": [
+        {
+          "date": "2026-08-30",
+          "kind": "conflict",
+          "code": "AA25 / A3791B",
+          "note": "缺门牌，多组历史值并存。",
+          "url": "https://www.xiaohongshu.com/explore/6a941192000000002501b3d3"
+        },
+        {
+          "date": "",
+          "kind": "reported",
+          "code": "BA9731AB",
+          "note": "另见原项目备注，日期不明。",
+          "url": "https://github.com/aCm1T/findtoilet/blob/1052719bdd8a2655f3e1bf3313cc2efe86e663df/data/community/xhs-venues.json"
+        }
+      ],
+      "name_zh": "汉堡王 · 香榭丽舍（候选）",
+      "status": "uncertain",
+      "reviewed_at": "2026-11-26",
+      "location_unverified": true
+    },
+    {
+      "id": "xhs/burger-king-saint-lazare",
+      "password": null,
+      "code_confirmed_at": null,
+      "fee": null,
+      "charge": null,
+      "access": null,
+      "description": null,
+      "access_note": "请先向店员确认顾客使用条件并保留小票。未核到独立如厕收费金额。",
+      "sources": [
+        {
+          "label": "原项目历史记录",
+          "url": "https://github.com/aCm1T/findtoilet/blob/1052719bdd8a2655f3e1bf3313cc2efe86e663df/data/community/xhs-venues.json"
+        }
+      ],
+      "reports": [
+        {
+          "date": "",
+          "kind": "reported",
+          "code": "0122",
+          "note": "原项目所录，缺具体报告日期和可追溯的门店实测。",
+          "url": "https://github.com/aCm1T/findtoilet/blob/1052719bdd8a2655f3e1bf3313cc2efe86e663df/data/community/xhs-venues.json"
+        }
+      ],
+      "name_zh": "汉堡王 · Saint-Lazare",
+      "reviewed_at": "2026-11-26",
+      "location_unverified": true
+    },
+    {
+      "id": "xhs/exki-near-centre-pompidou",
+      "password": null,
+      "code_confirmed_at": null,
+      "fee": null,
+      "charge": null,
+      "access": null,
+      "description": null,
+      "access_note": "38 rue Rambuteau 是候选店地址。原帖只给出蓬皮杜地标。",
+      "sources": [
+        {
+          "label": "原项目历史记录",
+          "url": "https://github.com/aCm1T/findtoilet/blob/1052719bdd8a2655f3e1bf3313cc2efe86e663df/data/community/xhs-venues.json"
+        },
+        {
+          "label": "场地方或公共机构",
+          "url": "https://www.exki.com/restaurants"
+        },
+        {
+          "label": "小红书原帖及可见评论",
+          "url": "https://www.xiaohongshu.com/explore/6a941192000000002501b3d3"
+        }
+      ],
+      "reports": [
+        {
+          "date": "2026-08-30",
+          "kind": "reported",
+          "code": "C25780",
+          "note": "合集给出地标，分店关联待核。",
+          "url": "https://www.xiaohongshu.com/explore/6a941192000000002501b3d3"
+        }
+      ],
+      "name_zh": "EXKi · 蓬皮杜附近（候选）",
+      "status": "uncertain",
+      "reviewed_at": "2026-11-26",
+      "location_unverified": true
+    },
+    {
+      "id": "xhs/pierre-herm-champs-lys-es",
+      "password": null,
+      "code_confirmed_at": null,
+      "fee": null,
+      "charge": null,
+      "access": null,
+      "description": null,
+      "access_note": "游客按性别分别记录。门牌和进门方式尚未核实，请向店员确认。",
+      "sources": [
+        {
+          "label": "原项目历史记录",
+          "url": "https://github.com/aCm1T/findtoilet/blob/1052719bdd8a2655f3e1bf3313cc2efe86e663df/data/community/xhs-venues.json"
+        },
+        {
+          "label": "小红书原帖及可见评论",
+          "url": "https://www.xiaohongshu.com/explore/6aa247fa000000002603ba5e"
+        }
+      ],
+      "reports": [
+        {
+          "date": "2026-09",
+          "kind": "reported",
+          "code": "男 C3586 / 女 C2386",
+          "note": "仅有历史合集。",
+          "url": "https://www.xiaohongshu.com/explore/6aa247fa000000002603ba5e"
+        }
+      ],
+      "name_zh": "Pierre Hermé · 香榭丽舍",
+      "status": "uncertain",
+      "reviewed_at": "2026-11-26",
+      "location_unverified": true
+    },
+    {
+      "id": "review/carrousel-louvre-mcd",
+      "name": "McDonald’s Carrousel du Louvre · 99",
+      "coordinates": [
+        2.33488,
+        48.86197
+      ],
+      "fee": null,
+      "access": null,
+      "password": null,
+      "name_zh": "麦当劳 · 卢浮宫商场（99 号）",
+      "address": "99 rue de Rivoli, 75001 Paris",
+      "sources": [
+        {
+          "label": "场地方或公共机构",
+          "url": "https://www.mcdonalds.fr/restaurants/mcdonalds-paris-carrousel-du-louvre/1247"
+        },
+        {
+          "label": "小红书原帖及可见评论",
+          "url": "https://www.xiaohongshu.com/explore/6ae1c18f0000000022036700"
+        }
+      ],
+      "access_note": "位于地下餐饮区。游客报告地点有冲突，向店员询问当天使用办法。",
+      "reports": [
+        {
+          "date": "2026-10-28",
+          "kind": "conflict",
+          "code": "C2358",
+          "note": "标题指本店，正文指凡尔赛，归属未决。",
+          "url": "https://www.xiaohongshu.com/explore/6ae1c18f0000000022036700"
+        }
+      ],
+      "reviewed_at": "2026-11-26"
+    },
+    {
+      "id": "review/soufflot-bk",
+      "name": "Burger King Soufflot",
+      "fee": null,
+      "access": null,
+      "password": null,
+      "name_zh": "汉堡王 · 卢森堡公园 Soufflot",
+      "address": "63 boulevard Saint-Michel, 75005 Paris",
+      "coordinates": [
+        2.341177,
+        48.847504
+      ],
+      "sources": [
+        {
+          "label": "法国 IGN 门牌定位",
+          "url": "https://data.geopf.fr/geocodage/search?q=63%20Boulevard%20Saint%20Michel%2075005%20Paris&limit=1"
+        },
+        {
+          "label": "场地方或公共机构",
+          "url": "https://www.burgerking.fr/restaurants/paris-soufflot"
+        },
+        {
+          "label": "小红书原帖及可见评论",
+          "url": "https://www.xiaohongshu.com/explore/6ac3cd2a0000000014002570"
+        },
+        {
+          "label": "小红书原帖及可见评论",
+          "url": "https://www.xiaohongshu.com/explore/6a75b05e00000000060073f4"
+        },
+        {
+          "label": "小红书原帖及可见评论",
+          "url": "https://www.xiaohongshu.com/explore/6a3d7998000000001503e6ae"
+        }
+      ],
+      "access_note": "隔壁 65 号是麦当劳。请按当日顾客规则，前导零属于原始报告。",
+      "reports": [
+        {
+          "date": "2026-10-06",
+          "kind": "reported",
+          "code": "09487",
+          "note": "更新帖单列卢森堡公园分店。",
+          "url": "https://www.xiaohongshu.com/explore/6ac3cd2a0000000014002570"
+        },
+        {
+          "date": "2026-08-12",
+          "kind": "reported",
+          "code": "09487",
+          "note": "8 月多条留言报此值。",
+          "url": "https://www.xiaohongshu.com/explore/6a75b05e00000000060073f4"
+        },
+        {
+          "date": "2026-07-30",
+          "kind": "reported",
+          "code": "09487",
+          "note": "给出 63 号门牌的笔记下有留言补充。",
+          "url": "https://www.xiaohongshu.com/explore/6a3d7998000000001503e6ae"
+        }
+      ],
+      "reviewed_at": "2026-11-26"
+    },
+    {
+      "id": "review/wagram-bk",
+      "name": "Burger King Wagram",
+      "fee": null,
+      "access": null,
+      "password": null,
+      "name_zh": "汉堡王 · Wagram（凯旋门候选）",
+      "address": "7 avenue de Wagram, 75017 Paris",
+      "coordinates": [
+        2.295826,
+        48.875259
+      ],
+      "sources": [
+        {
+          "label": "法国 IGN 门牌定位",
+          "url": "https://data.geopf.fr/geocodage/search?q=7%20Avenue%20de%20Wagram%2075017%20Paris&limit=1"
+        },
+        {
+          "label": "场地方或公共机构",
+          "url": "https://www.burgerking.fr/restaurants/paris-wagram"
+        },
+        {
+          "label": "小红书原帖及可见评论",
+          "url": "https://www.xiaohongshu.com/explore/6ac3cd2a0000000014002570"
+        }
+      ],
+      "access_note": "地标对应的候选门店，帖子未写门牌。不要将老佛爷附近同数字的笔记归到这里。",
+      "reports": [
+        {
+          "date": "2026-10-05",
+          "kind": "conflict",
+          "code": "2903",
+          "note": "作者报新码，旧码已换；Wagram 门店归属为推定。",
+          "url": "https://www.xiaohongshu.com/explore/6ac3cd2a0000000014002570"
+        },
+        {
+          "date": "2026-10-05",
+          "kind": "failure",
+          "code": "6767",
+          "note": "旧码已有失效反馈，分店按凯旋门地标推定。",
+          "url": "https://www.xiaohongshu.com/explore/6ac3cd2a0000000014002570"
+        }
+      ],
+      "status": "uncertain",
+      "reviewed_at": "2026-11-26",
+      "location_unverified": true
+    },
+    {
+      "id": "review/opera-italiens-bk",
+      "name": "Burger King Opéra Italiens",
+      "fee": null,
+      "access": null,
+      "password": null,
+      "name_zh": "汉堡王 · 歌剧院附近（候选）",
+      "address": "36 boulevard des Italiens, 75009 Paris",
+      "coordinates": [
+        2.334966,
+        48.871281
+      ],
+      "sources": [
+        {
+          "label": "法国 IGN 门牌定位",
+          "url": "https://data.geopf.fr/geocodage/search?q=36%20Boulevard%20des%20Italiens%2075009%20Paris&limit=1"
+        },
+        {
+          "label": "场地方或公共机构",
+          "url": "https://www.burgerking.fr/restaurants/paris-opera-italiens"
+        },
+        {
+          "label": "小红书原帖及可见评论",
+          "url": "https://www.xiaohongshu.com/explore/6aa247fa000000002603ba5e"
+        }
+      ],
+      "access_note": "该店是按歌剧院地标推定，原帖未指定门牌。",
+      "reports": [
+        {
+          "date": "2026-09",
+          "kind": "reported",
+          "code": "A4310",
+          "note": "历史合集，归属待核。",
+          "url": "https://www.xiaohongshu.com/explore/6aa247fa000000002603ba5e"
+        }
+      ],
+      "status": "uncertain",
+      "reviewed_at": "2026-11-26",
+      "location_unverified": true
+    },
+    {
+      "id": "review/lafayette-gourmet",
+      "name": "Galeries Lafayette Le Gourmet",
+      "fee": null,
+      "access": null,
+      "password": null,
+      "name_zh": "老佛爷美食馆 · 地下一层",
+      "address": "35 boulevard Haussmann, 75009 Paris",
+      "coordinates": [
+        2.330253,
+        48.873198
+      ],
+      "sources": [
+        {
+          "label": "法国 IGN 门牌定位",
+          "url": "https://data.geopf.fr/geocodage/search?q=35%20Boulevard%20Haussmann%2075009%20Paris&limit=1"
+        },
+        {
+          "label": "场地方或公共机构",
+          "url": "https://haussmann.galerieslafayette.com/en/plan-my-visit/"
+        },
+        {
+          "label": "小红书原帖及可见评论",
+          "url": "https://www.xiaohongshu.com/explore/6ae70d5d000000002503a5dd"
+        }
+      ],
+      "access_note": "美食馆与 40 号主馆分开。游客称海鲜餐厅旁有黑色立板，楼层、进入条件和数字待现场确认。",
+      "reports": [
+        {
+          "date": "2026-11-01",
+          "kind": "reported",
+          "code": "2417#",
+          "note": "单篇笔记报门禁值，评论只有致谢。",
+          "url": "https://www.xiaohongshu.com/explore/6ae70d5d000000002503a5dd"
+        }
+      ],
+      "reviewed_at": "2026-11-26"
+    },
+    {
+      "id": "node/10687258035",
+      "name_zh": "玛德莱娜历史公厕",
+      "fee": "yes",
+      "charge": "€2",
+      "opening_hours": "11:00–17:00",
+      "access_note": "巴黎市公布 11:00–17:00，运营商较早文章为 10:00–18:00。入口有楼梯。",
+      "wheelchair": "no",
+      "sources": [
+        {
+          "label": "巴黎市服务说明",
+          "url": "https://www.paris.fr/pages/lavatory-madeleine-un-bijou-de-l-art-nouveau-rouvre-ses-portes-23171"
+        },
+        {
+          "label": "运营商较早时段",
+          "url": "https://2theloo.com/fr/blog/toilettes-de-madeleine"
+        }
+      ],
+      "reviewed_at": "2026-11-26"
+    },
+    {
+      "id": "review/five-guys-champs",
+      "name": "Five Guys 香榭丽舍店",
+      "name_zh": "Five Guys 香榭丽舍店",
+      "address": "49–51 Avenue des Champs-Élysées, 75008 Paris",
+      "coordinates": [
+        2.305733,
+        48.87039
+      ],
+      "fee": null,
+      "charge": null,
+      "access": "customers",
+      "access_note": "网友称无需店员给码 · 门店规则现场确认。2026-10-04 正文称上楼，10-06评论称上楼左转可用。正式楼层以现场为准。政府无障碍目录证实有厕所，未证实免费或对非顾客开放。",
+      "sources": [
+        {
+          "label": "场所／交通机构",
+          "url": "https://acceslibre.beta.gouv.fr/app/75-paris/a/restaurant/erp/five-guys-champs-elysees/"
+        },
+        {
+          "label": "游客笔记",
+          "url": "https://www.xiaohongshu.com/explore/6ac23f41000000001b031a45"
+        }
+      ],
+      "password": null,
+      "description": null,
+      "reviewed_at": "2026-11-26"
+    },
+    {
+      "id": "xhs/galeries-lafayette-6f",
+      "name": "老佛爷 Haussmann 主楼",
+      "name_zh": "老佛爷 Haussmann 主楼",
+      "address": "40 Boulevard Haussmann, 75009 Paris",
+      "coordinates": [
+        2.332553,
+        48.873036
+      ],
+      "fee": null,
+      "charge": null,
+      "access": null,
+      "access_note": "网友称免密码 · 随商场营业。笔记有5层和6层两种说法。认准Coupole主楼与现场WC牌，勿把女装、男装及食品楼的同层混用。",
+      "sources": [
+        {
+          "label": "场所／交通机构",
+          "url": "https://haussmann.galerieslafayette.com/wp-content/uploads/2023/04/Plan_GL6_ANG-21x297cm-Mars2023_GL_V9C-2.pdf"
+        },
+        {
+          "label": "游客笔记",
+          "url": "https://www.xiaohongshu.com/explore/6a7c13870000000025011218"
+        },
+        {
+          "label": "游客笔记",
+          "url": "https://www.xiaohongshu.com/explore/6a941192000000002501b3d3"
+        },
+        {
+          "label": "各馆门牌",
+          "url": "https://haussmann.galerieslafayette.com/en/plan-my-visit/"
+        }
+      ],
+      "password": null,
+      "description": null,
+      "reviewed_at": "2026-11-26"
+    },
+    {
+      "id": "xhs/printemps-1f",
+      "name": "春天百货 Printemps Haussmann",
+      "name_zh": "春天百货 Printemps Haussmann",
+      "address": "64 Boulevard Haussmann, 75009 Paris",
+      "coordinates": [
+        2.328354,
+        48.873589
+      ],
+      "fee": null,
+      "charge": null,
+      "access": null,
+      "access_note": "店内可询 · 费用与楼层报道不一。笔记分别写−1、1或靠顶层。不同馆楼不能混用，暂无官方资料确认这些点均免费，问服务台。",
+      "sources": [
+        {
+          "label": "场所／交通机构",
+          "url": "https://www.printemps.com/fr/fr/printemps-paris-haussmann"
+        },
+        {
+          "label": "游客笔记",
+          "url": "https://www.xiaohongshu.com/explore/6a7c13870000000025011218"
+        },
+        {
+          "label": "游客笔记",
+          "url": "https://www.xiaohongshu.com/explore/6a941192000000002501b3d3"
+        }
+      ],
+      "password": null,
+      "description": null,
+      "reviewed_at": "2026-11-26"
+    },
+    {
+      "id": "xhs/la-samaritaine",
+      "name": "莎玛丽丹 Samaritaine",
+      "name_zh": "莎玛丽丹 Samaritaine",
+      "address": "9 Rue de la Monnaie, 75001 Paris",
+      "coordinates": [
+        2.342752,
+        48.858956
+      ],
+      "fee": null,
+      "charge": null,
+      "access": null,
+      "access_note": "网友称免密码 · 随商场营业。笔记指−1层，现场跟Toilettes路牌。店铺入口点位，非地下厕所实际坐标。",
+      "sources": [
+        {
+          "label": "场所／交通机构",
+          "url": "https://www.dfs.com/en/samaritaine"
+        },
+        {
+          "label": "游客笔记",
+          "url": "https://www.xiaohongshu.com/explore/6a941192000000002501b3d3"
+        },
+        {
+          "label": "游客笔记",
+          "url": "https://www.xiaohongshu.com/explore/697f107c000000000b00bf17"
+        }
+      ],
+      "password": null,
+      "description": null,
+      "reviewed_at": "2026-11-26"
+    },
+    {
+      "id": "xhs/bhv-marais-5f",
+      "name": "BHV Marais 市政厅百货",
+      "name_zh": "BHV Marais 市政厅百货",
+      "address": "52 Rue de Rivoli, 75004 Paris",
+      "coordinates": [
+        2.353825,
+        48.856948
+      ],
+      "fee": null,
+      "charge": null,
+      "access": null,
+      "access_note": "网友称免密码 · 随商场营业。有笔记写5层，也有写1楼和地下。按百货当天楼层标示。",
+      "sources": [
+        {
+          "label": "场所／交通机构",
+          "url": "https://www.bhv.fr/"
+        },
+        {
+          "label": "游客笔记",
+          "url": "https://www.xiaohongshu.com/explore/6a7c13870000000025011218"
+        },
+        {
+          "label": "游客笔记",
+          "url": "https://www.xiaohongshu.com/explore/6a941192000000002501b3d3"
+        }
+      ],
+      "password": null,
+      "description": null,
+      "reviewed_at": "2026-11-26"
+    },
+    {
+      "id": "xhs/le-bon-march",
+      "name": "乐蓬马歇 Le Bon Marché",
+      "name_zh": "乐蓬马歇 Le Bon Marché",
+      "address": "24 Rue de Sèvres, 75007 Paris",
+      "coordinates": [
+        2.32442,
+        48.850479
+      ],
+      "fee": null,
+      "charge": null,
+      "access": null,
+      "access_note": "网友称免密码 · 随商场营业。多个笔记提到百货内有洗手间。未独立核对楼层，进门查看指示。",
+      "sources": [
+        {
+          "label": "百货官网",
+          "url": "https://www.lebonmarche.com/fr/magasin/venir-au-bon-marche"
+        },
+        {
+          "label": "游客笔记",
+          "url": "https://www.xiaohongshu.com/explore/6a7c13870000000025011218"
+        },
+        {
+          "label": "游客笔记",
+          "url": "https://www.xiaohongshu.com/explore/6a941192000000002501b3d3"
+        },
+        {
+          "label": "IGN 门牌定位",
+          "url": "https://data.geopf.fr/geocodage/search?q=24%20Rue%20de%20Sevres%2075007%20Paris&limit=1"
+        }
+      ],
+      "password": null,
+      "description": null,
+      "reviewed_at": "2026-11-26"
+    },
+    {
+      "id": "review/louvre-museum",
+      "name": "卢浮宫馆内厕所",
+      "name_zh": "卢浮宫馆内厕所",
+      "address": "Pyramide du Louvre, 75001 Paris",
+      "coordinates": [
+        2.3358,
+        48.86086
+      ],
+      "fee": null,
+      "charge": null,
+      "access": "customers",
+      "access_note": "入馆后可用 · 通过场馆入口。官方列金字塔下接待区及展馆内。与Carrousel商场付费厕所及麦当劳是三回事，别按旧帖来回出馆。",
+      "sources": [
+        {
+          "label": "卢浮宫访客设施",
+          "url": "https://www.louvre.fr/en/visit/visitor-amenities"
+        },
+        {
+          "label": "游客笔记",
+          "url": "https://www.xiaohongshu.com/explore/697f107c000000000b00bf17"
+        }
+      ],
+      "password": null,
+      "description": null,
+      "reviewed_at": "2026-11-26"
+    },
+    {
+      "id": "review/orsay-museum",
+      "name": "奥赛博物馆馆内厕所",
+      "name_zh": "奥赛博物馆馆内厕所",
+      "address": "Musée d’Orsay, 75007 Paris",
+      "coordinates": [
+        2.3266,
+        48.85997
+      ],
+      "fee": null,
+      "charge": null,
+      "access": "customers",
+      "access_note": "入馆后可用 · 通过场馆入口。官方列无障碍厕所位于0层塞纳河侧出口前、−1层团体接待处和1层（从2层乘电梯）。",
+      "sources": [
+        {
+          "label": "场所／交通机构",
+          "url": "https://www.musee-orsay.fr/fr/articles/services-et-accessibilite-296252"
+        },
+        {
+          "label": "游客笔记",
+          "url": "https://www.xiaohongshu.com/explore/6a941192000000002501b3d3"
+        }
+      ],
+      "password": null,
+      "description": null,
+      "reviewed_at": "2026-11-26"
+    },
+    {
+      "id": "review/tuileries-concorde",
+      "name": "杜乐丽花园 · 协和广场入口",
+      "name_zh": "杜乐丽花园 · 协和广场入口",
+      "address": "Jardin des Tuileries, entrée Concorde, 75001 Paris",
+      "coordinates": [
+        2.3237,
+        48.86561
+      ],
+      "fee": "no",
+      "charge": null,
+      "access": "yes",
+      "access_note": "官方免费 · 无密码 · 随花园开放。卢浮宫官方确认全园两个免费厕所区，此为靠协和广场一侧。地图标入口附近，沿WC牌。",
+      "sources": [
+        {
+          "label": "场所／交通机构",
+          "url": "https://www.louvre.fr/en/explore/the-gardens"
+        },
+        {
+          "label": "游客笔记",
+          "url": "https://www.xiaohongshu.com/explore/6aa247fa000000002603ba5e"
+        }
+      ],
+      "password": null,
+      "description": null,
+      "reviewed_at": "2026-11-26"
+    },
+    {
+      "id": "review/tuileries-juillet",
+      "name": "杜乐丽花园 · Rue du 29 Juillet 对面",
+      "name_zh": "杜乐丽花园 · Rue du 29 Juillet 对面",
+      "address": "Jardin des Tuileries, Rue de Rivoli, 75001 Paris",
+      "coordinates": [
+        2.33059,
+        48.86476
+      ],
+      "fee": "no",
+      "charge": null,
+      "access": "yes",
+      "access_note": "官方免费 · 无密码 · 随花园开放。卢浮宫官方确认的另一个厕所区，位于Rue de Rivoli入口，面向Rue du 29 Juillet。地图为入口附近。",
+      "sources": [
+        {
+          "label": "场所／交通机构",
+          "url": "https://www.louvre.fr/en/explore/the-gardens"
+        }
+      ],
+      "password": null,
+      "description": null,
+      "reviewed_at": "2026-11-26"
+    },
+    {
+      "id": "review/luxembourg-park",
+      "name": "卢森堡公园 · 免费厕所木屋",
+      "name_zh": "卢森堡公园 · 免费厕所木屋",
+      "address": "Jardin du Luxembourg, 75006 Paris",
+      "coordinates": [
+        2.33722,
+        48.84686
+      ],
+      "fee": "no",
+      "charge": null,
+      "access": "yes",
+      "access_note": "官方免费 · 无密码 · 随公园开放。法国参议院有厕所位置图。地图为园区索引点，沿现场指示找最近的小屋。12月16–31日公园08:15–16:30，1月1–15日08:15–16:45，以当天为准。",
+      "sources": [
+        {
+          "label": "场所／交通机构",
+          "url": "https://jardin.senat.fr/infos-pratiques.html"
+        },
+        {
+          "label": "游客笔记",
+          "url": "https://www.xiaohongshu.com/explore/6a941192000000002501b3d3"
+        }
+      ],
+      "password": null,
+      "description": null,
+      "reviewed_at": "2026-11-26"
+    },
+    {
+      "id": "review/auber-rer",
+      "name": "Auber · RER A",
+      "name_zh": "Auber · RER A",
+      "address": "Station Auber, 75009 Paris",
+      "coordinates": [
+        2.329803,
+        48.872915
+      ],
+      "fee": "no",
+      "charge": null,
+      "access": null,
+      "access_note": "RATP 标记免费 · 可能需有效交通票。候车／换乘大厅，官方站内坐标。是否在闸机内以实际路线和站务为准。",
+      "sources": [
+        {
+          "label": "场所／交通机构",
+          "url": "https://data.ratp.fr/explore/assets/sanitaires-reseau-ratp/explore/"
+        }
+      ],
+      "password": null,
+      "description": null,
+      "reviewed_at": "2026-11-26"
+    },
+    {
+      "id": "review/chatelet-lescot",
+      "name": "Châtelet · Lescot 方向",
+      "name_zh": "Châtelet · Lescot 方向",
+      "address": "Forum / Porte Lescot, Châtelet, 75001 Paris",
+      "coordinates": [
+        2.34777,
+        48.858857
+      ],
+      "fee": "no",
+      "charge": null,
+      "access": null,
+      "access_note": "RATP 标记免费 · 可能需有效交通票。靠出口3、Forum–Porte Lescot，信息台对面。不同Châtelet／Les Halles厕所不要混用。",
+      "sources": [
+        {
+          "label": "场所／交通机构",
+          "url": "https://data.ratp.fr/explore/assets/sanitaires-reseau-ratp/explore/"
+        }
+      ],
+      "password": null,
+      "description": null,
+      "reviewed_at": "2026-11-26"
+    },
+    {
+      "id": "review/etoile-rer",
+      "name": "Charles de Gaulle–Étoile · RER A",
+      "name_zh": "Charles de Gaulle–Étoile · RER A",
+      "address": "Sortie avenue Carnot, 75017 Paris",
+      "coordinates": [
+        2.295149,
+        48.874066
+      ],
+      "fee": "no",
+      "charge": null,
+      "access": "customers",
+      "access_note": "RATP 标记免费 · 在闸机后。从街面经Avenue Carnot入口进站，厕所位于检票闸机之后。",
+      "sources": [
+        {
+          "label": "场所／交通机构",
+          "url": "https://data.ratp.fr/explore/assets/sanitaires-reseau-ratp/explore/"
+        }
+      ],
+      "password": null,
+      "description": null,
+      "reviewed_at": "2026-11-26"
+    },
+    {
+      "id": "review/madeleine-metro",
+      "name": "Madeleine · 地铁14号线",
+      "name_zh": "Madeleine · 地铁14号线",
+      "address": "Sortie 1, Madeleine, 75008 Paris",
+      "coordinates": [
+        2.32578,
+        48.87037
+      ],
+      "fee": "no",
+      "charge": null,
+      "access": null,
+      "access_note": "RATP 标记免费 · 站内条件依现场。官方数据说明位于出口1的换乘大厅，地图标站点附近。",
+      "sources": [
+        {
+          "label": "场所／交通机构",
+          "url": "https://data.ratp.fr/explore/assets/sanitaires-reseau-ratp/explore/"
+        }
+      ],
+      "password": null,
+      "description": null,
+      "reviewed_at": "2026-11-26"
+    },
+    {
+      "id": "review/gare-lyon-hall2",
+      "name": "巴黎里昂站 · Hall 2",
+      "name_zh": "巴黎里昂站 · Hall 2",
+      "address": "Gare de Lyon Hall 2, Paris 75012",
+      "coordinates": [
+        2.37573,
+        48.84433
+      ],
+      "fee": "yes",
+      "charge": "€1",
+      "access": null,
+      "access_note": "官方 €1 · 现场付费。Hall 2，Niveau 0，沿23站台。官网列有无障碍和育婴设施。 坐标为站区定位，请按站内楼层与站台指示前往。",
+      "sources": [
+        {
+          "label": "场所／交通机构",
+          "url": "https://www.garesetconnexions.sncf/fr/gares-services/paris-gare-lyon/services-commerces/espace-toilettes-hall-2"
+        }
+      ],
+      "password": null,
+      "description": null,
+      "reviewed_at": "2026-11-26"
+    },
+    {
+      "id": "review/gare-nord-lower",
+      "name": "巴黎北站 · −1层",
+      "name_zh": "巴黎北站 · −1层",
+      "address": "Gare du Nord, 18 Rue de Dunkerque, 75010",
+      "coordinates": [
+        2.35528,
+        48.88072
+      ],
+      "fee": "yes",
+      "charge": "€1",
+      "access": null,
+      "access_note": "官方 €1 · 现场付费。−1层，地铁4号线一侧靠近RATP售票处。官网列有无障碍和育婴设施。 坐标为站区定位，请按站内楼层与站台指示前往。",
+      "sources": [
+        {
+          "label": "场所／交通机构",
+          "url": "https://www.garesetconnexions.sncf/fr/gares-services/paris-gare-du-nord/services-commerces/toilettes-niveau-1"
+        }
+      ],
+      "password": null,
+      "description": null,
+      "reviewed_at": "2026-11-26"
+    },
+    {
+      "id": "review/gare-est-lower",
+      "name": "巴黎东站 · −1层",
+      "name_zh": "巴黎东站 · −1层",
+      "address": "Gare de l’Est, Place du 11 Novembre 1918, 75010",
+      "coordinates": [
+        2.35905,
+        48.87665
+      ],
+      "fee": "yes",
+      "charge": "€1",
+      "access": null,
+      "access_note": "官方 €1 · 现场付费。−1层。官网提醒施工期间公共电梯暂不可用，必要时向站务问替代路线。 坐标为站区定位，请按站内楼层与站台指示前往。",
+      "sources": [
+        {
+          "label": "场所／交通机构",
+          "url": "https://www.garesetconnexions.sncf/fr/gares-services/paris-est/services-commerces/toilettes"
+        }
+      ],
+      "password": null,
+      "description": null,
+      "reviewed_at": "2026-11-26"
+    },
+    {
+      "id": "review/montparnasse-hall1",
+      "name": "蒙帕纳斯站 · Hall 1",
+      "name_zh": "蒙帕纳斯站 · Hall 1",
+      "address": "Gare Montparnasse, Paris 75015",
+      "coordinates": [
+        2.31965,
+        48.8401
+      ],
+      "fee": "yes",
+      "charge": "€1",
+      "access": null,
+      "access_note": "官方 €1 · 现场付费。Hall 1，Niveau 2，24站台自动步道前。Hall 3是另一处，官网标价€0.50。 坐标为站区定位，请按站内楼层与站台指示前往。",
+      "sources": [
+        {
+          "label": "场所／交通机构",
+          "url": "https://www.garesetconnexions.sncf/en/stations-services/paris-montparnasse/services-shops/toilets-concourse-1-level-2"
+        }
+      ],
+      "password": null,
+      "description": null,
+      "reviewed_at": "2026-11-26"
+    },
+    {
+      "id": "xhs/petit-palais-b1",
+      "name": "Petit Palais",
+      "name_zh": "巴黎小皇宫美术馆",
+      "fee": null,
+      "access_note": "场馆内设施，使用受入馆开放时间及安检影响。具体厕区和楼层请看现场指引。",
+      "description": null,
+      "sources": [
+        {
+          "label": "场馆参观信息",
+          "url": "https://www.petitpalais.paris.fr/preparer-sa-visite"
+        }
+      ],
+      "reviewed_at": "2026-11-26"
+    }
+  ],
+  "france/versailles": [
+    {
+      "id": "xhs/mcdonald-s-near-palace-of-versailles",
+      "password": null,
+      "code_confirmed_at": null,
+      "fee": null,
+      "charge": null,
+      "access": null,
+      "description": null,
+      "access_note": "根据地标推定 Rive Gauche 分店，多组旧码且归属冲突。附近凡尔赛宫南部长官翼在验票前有免费厕所。",
+      "sources": [
+        {
+          "label": "原项目历史记录",
+          "url": "https://github.com/aCm1T/findtoilet/blob/1052719bdd8a2655f3e1bf3313cc2efe86e663df/data/community/xhs-venues.json"
+        },
+        {
+          "label": "场地方或公共机构",
+          "url": "https://www.mcdonalds.fr/restaurants/mcdonalds-versailles-rive-gauche/188"
+        },
+        {
+          "label": "小红书原帖及可见评论",
+          "url": "https://www.xiaohongshu.com/explore/6ae1c18f0000000022036700"
+        },
+        {
+          "label": "小红书原帖及可见评论",
+          "url": "https://www.xiaohongshu.com/explore/6a941192000000002501b3d3"
+        }
+      ],
+      "reports": [
+        {
+          "date": "2026-10-28",
+          "kind": "conflict",
+          "code": "C2358",
+          "note": "同一帖标题提巴黎 99 号，正文指凡尔赛。",
+          "url": "https://www.xiaohongshu.com/explore/6ae1c18f0000000022036700"
+        },
+        {
+          "date": "2026-08-30",
+          "kind": "reported",
+          "code": "A32283 / A1418B / A0625B",
+          "note": "合集称凡尔赛宫附近，没有分别给出试用日期。",
+          "url": "https://www.xiaohongshu.com/explore/6a941192000000002501b3d3"
+        }
+      ],
+      "name_zh": "麦当劳 · 凡尔赛宫附近（候选）",
+      "reviewed_at": "2026-11-26",
+      "location_unverified": true
+    },
+    {
+      "id": "review/versailles-south",
+      "name": "凡尔赛宫 · Aile des Ministres Sud",
+      "name_zh": "凡尔赛宫 · Aile des Ministres Sud",
+      "address": "Cour d’Honneur, Château de Versailles, 78000",
+      "coordinates": [
+        2.12408,
+        48.80379
+      ],
+      "fee": "no",
+      "charge": null,
+      "access": "yes",
+      "access_note": "官方免费 · 无密码 · 验票前。南部长官翼，进荣誉庭院后左侧服务区。馆方另列Dufour A入口验票之后地下层；请遵守现场安检和开放。",
+      "sources": [
+        {
+          "label": "场所／交通机构",
+          "url": "https://www.chateauversailles.fr/preparer-ma-visite/sur-place/toilettes-tables-langer"
+        },
+        {
+          "label": "游客笔记",
+          "url": "https://www.xiaohongshu.com/explore/6a941192000000002501b3d3"
+        }
+      ],
+      "password": null,
+      "description": null,
+      "reviewed_at": "2026-11-26"
+    }
+  ],
+  "france/lyon": [
+    {
+      "id": "xhs/mcdonald-s-part-dieu",
+      "password": null,
+      "code_confirmed_at": null,
+      "fee": null,
+      "charge": null,
+      "access": null,
+      "description": null,
+      "access_note": "请先向店员确认顾客使用条件并保留小票。未核到独立如厕收费金额。",
+      "sources": [
+        {
+          "label": "原项目历史记录",
+          "url": "https://github.com/aCm1T/findtoilet/blob/1052719bdd8a2655f3e1bf3313cc2efe86e663df/data/community/xhs-venues.json"
+        },
+        {
+          "label": "场地方或公共机构",
+          "url": "https://www.westfield.com/fr/france/lapartdieu/restaurants"
+        },
+        {
+          "label": "小红书原帖及可见评论",
+          "url": "https://www.xiaohongshu.com/explore/67696f07000000000800ea67"
+        }
+      ],
+      "reports": [
+        {
+          "date": "2024-12-23",
+          "kind": "reported",
+          "code": "2401",
+          "note": "单篇旧报告，没有独立成功留言。",
+          "url": "https://www.xiaohongshu.com/explore/67696f07000000000800ea67"
+        },
+        {
+          "date": "",
+          "kind": "reported",
+          "code": "2109 / 2166 / 4972",
+          "note": "原项目所录，缺具体报告日期和可追溯的门店实测。",
+          "url": "https://github.com/aCm1T/findtoilet/blob/1052719bdd8a2655f3e1bf3313cc2efe86e663df/data/community/xhs-venues.json"
+        }
+      ],
+      "name_zh": "麦当劳 · Part-Dieu",
+      "reviewed_at": "2026-11-26"
+    },
+    {
+      "id": "xhs/burger-king-part-dieu",
+      "password": null,
+      "code_confirmed_at": null,
+      "fee": null,
+      "charge": null,
+      "access": null,
+      "description": null,
+      "access_note": "商场列此店在 −1 层。请保留当日小票，并向柜台确认。",
+      "sources": [
+        {
+          "label": "原项目历史记录",
+          "url": "https://github.com/aCm1T/findtoilet/blob/1052719bdd8a2655f3e1bf3313cc2efe86e663df/data/community/xhs-venues.json"
+        },
+        {
+          "label": "场地方或公共机构",
+          "url": "https://www.westfield.com/fr/france/lapartdieu/restaurants"
+        }
+      ],
+      "reports": [
+        {
+          "date": "",
+          "kind": "reported",
+          "code": "C0458A",
+          "note": "原项目所录，缺具体报告日期和可追溯的门店实测。",
+          "url": "https://github.com/aCm1T/findtoilet/blob/1052719bdd8a2655f3e1bf3313cc2efe86e663df/data/community/xhs-venues.json"
+        }
+      ],
+      "name_zh": "汉堡王 · Part-Dieu",
+      "reviewed_at": "2026-11-26"
+    },
+    {
+      "id": "xhs/popeyes-part-dieu",
+      "password": null,
+      "code_confirmed_at": null,
+      "fee": null,
+      "charge": null,
+      "access": null,
+      "description": null,
+      "access_note": "请先向店员确认顾客使用条件并保留小票。未核到独立如厕收费金额。",
+      "sources": [
+        {
+          "label": "原项目历史记录",
+          "url": "https://github.com/aCm1T/findtoilet/blob/1052719bdd8a2655f3e1bf3313cc2efe86e663df/data/community/xhs-venues.json"
+        },
+        {
+          "label": "场地方或公共机构",
+          "url": "https://www.westfield.com/fr/france/lapartdieu/restaurants"
+        },
+        {
+          "label": "小红书原帖及可见评论",
+          "url": "https://www.xiaohongshu.com/explore/683f3ee7000000002100522b"
+        },
+        {
+          "label": "小红书原帖及可见评论",
+          "url": "https://www.xiaohongshu.com/explore/655644e9000000001701e18a"
+        }
+      ],
+      "reports": [
+        {
+          "date": "2025-06-04",
+          "kind": "reported",
+          "code": "C0589",
+          "note": "门店帖描述商场三楼。",
+          "url": "https://www.xiaohongshu.com/explore/683f3ee7000000002100522b"
+        },
+        {
+          "date": "2023-12-09",
+          "kind": "reported",
+          "code": "C3859",
+          "note": "与 WOKO 分别记录。",
+          "url": "https://www.xiaohongshu.com/explore/655644e9000000001701e18a"
+        },
+        {
+          "date": "",
+          "kind": "reported",
+          "code": "CB7280",
+          "note": "仅见原项目，日期未知。",
+          "url": "https://github.com/aCm1T/findtoilet/blob/1052719bdd8a2655f3e1bf3313cc2efe86e663df/data/community/xhs-venues.json"
+        }
+      ],
+      "name_zh": "Popeyes · Part-Dieu",
+      "reviewed_at": "2026-11-26"
+    },
+    {
+      "id": "xhs/woko-part-dieu",
+      "password": null,
+      "code_confirmed_at": null,
+      "fee": null,
+      "charge": null,
+      "access": null,
+      "description": null,
+      "access_note": "请先向店员确认顾客使用条件并保留小票。未核到独立如厕收费金额。",
+      "sources": [
+        {
+          "label": "原项目历史记录",
+          "url": "https://github.com/aCm1T/findtoilet/blob/1052719bdd8a2655f3e1bf3313cc2efe86e663df/data/community/xhs-venues.json"
+        },
+        {
+          "label": "场地方或公共机构",
+          "url": "https://www.westfield.com/fr/france/lapartdieu/boutiques/woko/64026"
+        },
+        {
+          "label": "小红书原帖及可见评论",
+          "url": "https://www.xiaohongshu.com/explore/655644e9000000001701e18a"
+        }
+      ],
+      "reports": [
+        {
+          "date": "2023-12-09",
+          "kind": "reported",
+          "code": "C1234",
+          "note": "原帖将此店和 Popeyes 分列。",
+          "url": "https://www.xiaohongshu.com/explore/655644e9000000001701e18a"
+        }
+      ],
+      "name_zh": "WOKO · Part-Dieu",
+      "reviewed_at": "2026-11-26"
+    },
+    {
+      "id": "xhs/mcdonald-s-bellecour",
+      "password": null,
+      "code_confirmed_at": null,
+      "fee": null,
+      "charge": null,
+      "access": null,
+      "description": null,
+      "access_note": "请先向店员确认顾客使用条件并保留小票。未核到独立如厕收费金额。",
+      "sources": [
+        {
+          "label": "原项目历史记录",
+          "url": "https://github.com/aCm1T/findtoilet/blob/1052719bdd8a2655f3e1bf3313cc2efe86e663df/data/community/xhs-venues.json"
+        },
+        {
+          "label": "法国 IGN 门牌定位",
+          "url": "https://data.geopf.fr/geocodage/search?q=68%20Rue%20de%20la%20R%C3%A9publique%2069002%20Lyon&limit=1"
+        },
+        {
+          "label": "场地方或公共机构",
+          "url": "https://www.mcdonalds.fr/restaurants/mcdonalds-lyon-bellecour/23"
+        },
+        {
+          "label": "小红书原帖及可见评论",
+          "url": "https://www.xiaohongshu.com/explore/6a7383ea00000000220307f7"
+        }
+      ],
+      "reports": [
+        {
+          "date": "2026-08-06",
+          "kind": "conflict",
+          "code": "7462",
+          "note": "帖子写靠雕像方向的店，未给门牌。与原项目数值有出入。",
+          "url": "https://www.xiaohongshu.com/explore/6a7383ea00000000220307f7"
+        },
+        {
+          "date": "",
+          "kind": "reported",
+          "code": "4972",
+          "note": "原项目未提供日期。",
+          "url": "https://github.com/aCm1T/findtoilet/blob/1052719bdd8a2655f3e1bf3313cc2efe86e663df/data/community/xhs-venues.json"
+        }
+      ],
+      "name_zh": "麦当劳 · Bellecour",
+      "address": "68 rue de la République, 69002 Lyon",
+      "coordinates": [
+        4.834293,
+        45.758254
+      ],
+      "reviewed_at": "2026-11-26"
+    },
+    {
+      "id": "xhs/pr-t-manger-lyon",
+      "password": null,
+      "code_confirmed_at": null,
+      "fee": null,
+      "charge": null,
+      "access": null,
+      "description": null,
+      "access_note": "分店与门牌未核实，坐标仅供识别商圈。",
+      "sources": [
+        {
+          "label": "原项目历史记录",
+          "url": "https://github.com/aCm1T/findtoilet/blob/1052719bdd8a2655f3e1bf3313cc2efe86e663df/data/community/xhs-venues.json"
+        }
+      ],
+      "reports": [
+        {
+          "date": "",
+          "kind": "reported",
+          "code": "CB123",
+          "note": "原项目所录，缺具体报告日期和可追溯的门店实测。",
+          "url": "https://github.com/aCm1T/findtoilet/blob/1052719bdd8a2655f3e1bf3313cc2efe86e663df/data/community/xhs-venues.json"
+        }
+      ],
+      "name_zh": "Pret · 里昂（分店待核）",
+      "status": "uncertain",
+      "reviewed_at": "2026-11-26",
+      "location_unverified": true
+    },
+    {
+      "id": "xhs/monoprix-lyon",
+      "password": null,
+      "code_confirmed_at": null,
+      "fee": null,
+      "charge": null,
+      "access": null,
+      "description": null,
+      "access_note": "分店与门牌未核实，坐标仅供识别商圈。",
+      "sources": [
+        {
+          "label": "原项目历史记录",
+          "url": "https://github.com/aCm1T/findtoilet/blob/1052719bdd8a2655f3e1bf3313cc2efe86e663df/data/community/xhs-venues.json"
+        }
+      ],
+      "reports": [
+        {
+          "date": "",
+          "kind": "reported",
+          "code": "1610",
+          "note": "原项目所录，缺具体报告日期和可追溯的门店实测。",
+          "url": "https://github.com/aCm1T/findtoilet/blob/1052719bdd8a2655f3e1bf3313cc2efe86e663df/data/community/xhs-venues.json"
+        }
+      ],
+      "name_zh": "Monoprix · 里昂（分店待核）",
+      "status": "uncertain",
+      "reviewed_at": "2026-11-26",
+      "location_unverified": true
+    },
+    {
+      "id": "xhs/mcdonald-s-charpennes",
+      "password": null,
+      "code_confirmed_at": null,
+      "fee": null,
+      "charge": null,
+      "access": null,
+      "description": null,
+      "access_note": "请先向店员确认顾客使用条件并保留小票。未核到独立如厕收费金额。",
+      "sources": [
+        {
+          "label": "原项目历史记录",
+          "url": "https://github.com/aCm1T/findtoilet/blob/1052719bdd8a2655f3e1bf3313cc2efe86e663df/data/community/xhs-venues.json"
+        }
+      ],
+      "reports": [
+        {
+          "date": "",
+          "kind": "reported",
+          "code": "4909",
+          "note": "原项目所录，缺具体报告日期和可追溯的门店实测。",
+          "url": "https://github.com/aCm1T/findtoilet/blob/1052719bdd8a2655f3e1bf3313cc2efe86e663df/data/community/xhs-venues.json"
+        }
+      ],
+      "name_zh": "麦当劳 · Charpennes",
+      "reviewed_at": "2026-11-26"
+    },
+    {
+      "id": "node/2600872734",
+      "name_zh": "让·马塞广场西侧自动公厕",
+      "address": "Place Jean Macé, côté ouest face à rue du Pr Grignard, Lyon",
+      "fee": "no",
+      "access": "yes",
+      "opening_hours": "24/7",
+      "wheelchair": "yes",
+      "sources": [
+        {
+          "label": "里昂市公厕详情",
+          "url": "https://www.lyon.fr/lieu/sanitaires/sanitaire-public-place-jean-mace"
+        }
+      ],
+      "reviewed_at": "2026-11-26"
+    },
+    {
+      "id": "xhs/printemps-lyon-top-floor-parking",
+      "fee": null,
+      "access_note": "原项目指向百货顶层停车区。免费条件和厕区楼层暂缺运营方确认。",
+      "description": null,
+      "sources": [
+        {
+          "label": "原项目历史记录",
+          "url": "https://github.com/aCm1T/findtoilet/blob/1052719bdd8a2655f3e1bf3313cc2efe86e663df/data/community/xhs-venues.json"
+        }
+      ],
+      "reviewed_at": "2026-11-26"
+    }
+  ],
+  "france/nice": [
+    {
+      "id": "review/nice-mcd-promenade",
+      "name": "McDonald’s Nice Promenade",
+      "fee": null,
+      "access": null,
+      "password": null,
+      "name_zh": "麦当劳 · 尼斯英国人漫步大道",
+      "address": "1 promenade des Anglais, Nice",
+      "coordinates": [
+        7.26579,
+        43.695081
+      ],
+      "sources": [
+        {
+          "label": "法国 IGN 门牌定位",
+          "url": "https://data.geopf.fr/geocodage/search?q=1%20Promenade%20des%20Anglais%2006000%20Nice&limit=1"
+        },
+        {
+          "label": "场地方或公共机构",
+          "url": "https://www.mcdonalds.fr/restaurants/mcdonalds-nice-promenade/154"
+        },
+        {
+          "label": "小红书原帖及可见评论",
+          "url": "https://www.xiaohongshu.com/explore/6ad208de000000000202a606"
+        }
+      ],
+      "access_note": "游客称在二楼。保留当日小票，依店方要求进入。",
+      "reports": [
+        {
+          "date": "2026-10-31",
+          "kind": "success",
+          "code": "6941",
+          "note": "网友称当天可用。",
+          "url": "https://www.xiaohongshu.com/explore/6ad208de000000000202a606"
+        },
+        {
+          "date": "2026-10-28",
+          "kind": "success",
+          "code": "6941",
+          "note": "另一条留言称当时可用。",
+          "url": "https://www.xiaohongshu.com/explore/6ad208de000000000202a606"
+        },
+        {
+          "date": "2026-10-16",
+          "kind": "reported",
+          "code": "6941",
+          "note": "原帖给出 1 号门牌。",
+          "url": "https://www.xiaohongshu.com/explore/6ad208de000000000202a606"
+        }
+      ],
+      "reviewed_at": "2026-11-26"
+    },
+    {
+      "id": "review/nice-medecin-bk",
+      "name": "Burger King Nice Médecin",
+      "fee": null,
+      "access": null,
+      "password": null,
+      "name_zh": "汉堡王 · Jean Médecin",
+      "address": "41 avenue Jean Médecin, 06000 Nice",
+      "coordinates": [
+        7.265733,
+        43.703926
+      ],
+      "sources": [
+        {
+          "label": "法国 IGN 门牌定位",
+          "url": "https://data.geopf.fr/geocodage/search?q=41%20Avenue%20Jean%20M%C3%A9decin%2006000%20Nice&limit=1"
+        },
+        {
+          "label": "场地方或公共机构",
+          "url": "https://www.burgerking.fr/restaurants/nice-medecin"
+        },
+        {
+          "label": "小红书原帖及可见评论",
+          "url": "https://www.xiaohongshu.com/explore/6a4b6c67000000001603c93a"
+        }
+      ],
+      "access_note": "作者给出门牌及日期，没有更新的现场试用记录。保留小票。",
+      "reports": [
+        {
+          "date": "2026-07-06",
+          "kind": "reported",
+          "code": "6167A",
+          "note": "原帖给出分店门牌。",
+          "url": "https://www.xiaohongshu.com/explore/6a4b6c67000000001603c93a"
+        }
+      ],
+      "reviewed_at": "2026-11-26"
+    }
+  ],
+  "france/marseille": [
+    {
+      "id": "review/vieux-port-kfc",
+      "name": "KFC Marseille Vieux-Port",
+      "fee": null,
+      "access": null,
+      "password": null,
+      "name_zh": "肯德基 · 马赛老港",
+      "address": "4 quai de Rive Neuve, 13001 Marseille",
+      "coordinates": [
+        5.373095,
+        43.293728
+      ],
+      "sources": [
+        {
+          "label": "法国 IGN 街道定位（近似）",
+          "url": "https://data.geopf.fr/geocodage/search?q=4%20Quai%20de%20Rive%20Neuve%2013001%20Marseille&limit=1"
+        },
+        {
+          "label": "场地方或公共机构",
+          "url": "https://deliberations.ampmetropole.fr/documents/metropole/arretes/2019/10/15/ARRETE/D0AFT.pdf"
+        },
+        {
+          "label": "小红书原帖及可见评论",
+          "url": "https://www.xiaohongshu.com/explore/6ae9a8700000000002036562"
+        },
+        {
+          "label": "小红书原帖及可见评论",
+          "url": "https://www.xiaohongshu.com/explore/661c1975000000001a016185"
+        }
+      ],
+      "access_note": "定位为老港岸边门店附近，保留当日小票，按柜台要求进入。",
+      "reports": [
+        {
+          "date": "2026-11-13",
+          "kind": "success",
+          "code": "5003",
+          "note": "留言称当天使用。",
+          "url": "https://www.xiaohongshu.com/explore/6ae9a8700000000002036562"
+        },
+        {
+          "date": "2026-11-03",
+          "kind": "reported",
+          "code": "5003",
+          "note": "原帖指老港 KFC。",
+          "url": "https://www.xiaohongshu.com/explore/6ae9a8700000000002036562"
+        },
+        {
+          "date": "2024-04-18",
+          "kind": "failure",
+          "code": "4892",
+          "note": "旧帖三天后已有更换反馈。",
+          "url": "https://www.xiaohongshu.com/explore/661c1975000000001a016185"
+        }
+      ],
+      "reviewed_at": "2026-11-26"
+    },
+    {
+      "id": "way/417092739",
+      "name": "Gare Saint-Charles · Quai A",
+      "name_zh": "圣夏尔车站 · A 站台厕所",
+      "fee": "yes",
+      "charge": "€1",
+      "opening_hours": "06:00–23:00",
+      "access_note": "SNCF 公布 11 月 26 日当周的时段。1 层 A 站台向 3、5 道方向，与 M 站台旁自动厕所不同。",
+      "sources": [
+        {
+          "label": "SNCF 设施详情",
+          "url": "https://www.garesetconnexions.sncf/fr/gares-services/marseille-saint-charles/services-commerces/toilettes"
+        }
+      ],
+      "reviewed_at": "2026-11-26"
+    }
+  ]
+}

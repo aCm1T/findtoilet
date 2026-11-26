@@ -1,0 +1,30 @@
+self.TRIP_SHELL = {
+  "revision": "f00117e0fc8e6e92",
+  "files": [
+    "app.html",
+    "assets/app.css",
+    "assets/app.js",
+    "assets/dialogs.css",
+    "assets/icons/apple-touch-icon.png",
+    "assets/icons/icon-192.png",
+    "assets/icons/icon-512.png",
+    "assets/icons/icon-maskable-192.png",
+    "assets/icons/icon-maskable-512.png",
+    "assets/offline-map.js",
+    "assets/tripapp.js",
+    "assets/tripnotes.js",
+    "assets/vendor/cluster/MarkerCluster.Default.css",
+    "assets/vendor/cluster/MarkerCluster.css",
+    "assets/vendor/cluster/leaflet.markercluster.js",
+    "assets/vendor/leaflet/images/layers-2x.png",
+    "assets/vendor/leaflet/images/layers.png",
+    "assets/vendor/leaflet/images/marker-icon-2x.png",
+    "assets/vendor/leaflet/images/marker-icon.png",
+    "assets/vendor/leaflet/images/marker-shadow.png",
+    "assets/vendor/leaflet/leaflet.css",
+    "assets/vendor/leaflet/leaflet.js",
+    "index.html",
+    "manifest.webmanifest",
+    "map.html"
+  ]
+};

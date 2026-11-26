@@ -1,0 +1,149 @@
+.trip-dialog {
+  box-sizing: border-box;
+  width: min(460px, calc(100vw - 28px));
+  max-height: min(85dvh, 830px);
+  overflow: auto;
+  margin: auto;
+  padding: 0;
+  border: 1px solid #d5e2df;
+  border-radius: 20px;
+  color: #183a38;
+  background: #fff;
+  box-shadow: 0 18px 60px #163f3833;
+  font:
+    15px/1.55 system-ui,
+    sans-serif;
+}
+.trip-dialog::backdrop {
+  background: #102f335e;
+}
+.trip-dialog .trip-inner {
+  padding: 22px;
+}
+.trip-dialog .trip-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+}
+.trip-dialog h2 {
+  font-size: 21px;
+  margin: 0;
+}
+.trip-dialog h3 {
+  font-size: 16px;
+  margin: 14px 0 4px;
+}
+.trip-dialog p {
+  color: #48615c;
+  margin: 6px 0 12px;
+}
+.trip-dialog button,
+.trip-dialog .trip-link {
+  font: inherit;
+  border: 1px solid #c6d8d4;
+  border-radius: 10px;
+  background: #f5faf8;
+  color: #1c5950;
+  padding: 8px 12px;
+  min-height: 42px;
+  cursor: pointer;
+}
+.trip-dialog button:hover,
+.trip-dialog .trip-link:hover {
+  background: #e6f2ee;
+}
+.trip-dialog button:disabled {
+  opacity: 0.54;
+  cursor: default;
+}
+.trip-dialog .trip-primary {
+  background: #09666b;
+  color: white;
+  border-color: #09666b;
+}
+.trip-dialog .trip-primary:hover {
+  background: #075558;
+}
+.trip-dialog .trip-close {
+  flex: none;
+  font-size: 22px;
+  line-height: 1;
+  padding: 4px 10px;
+  min-height: 36px;
+  background: transparent;
+}
+.trip-dialog .trip-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 13px 0 2px;
+}
+.trip-dialog .trip-note-fields {
+  display: grid;
+  gap: 10px;
+}
+.trip-dialog label {
+  display: grid;
+  gap: 4px;
+  font-size: 14px;
+  font-weight: 600;
+}
+.trip-dialog :is(input:not([type='file']), textarea) {
+  box-sizing: border-box;
+  min-height: 42px;
+  width: 100%;
+  border: 1px solid #b6cac5;
+  border-radius: 8px;
+  background: white;
+  color: #193a36;
+  font: inherit;
+  font-size: 16px;
+  padding: 8px 10px;
+}
+.trip-dialog textarea {
+  resize: vertical;
+}
+.trip-dialog details {
+  margin-top: 12px;
+}
+.trip-dialog details summary {
+  cursor: pointer;
+  font-weight: 600;
+}
+.trip-dialog a {
+  color: #065e66;
+}
+.trip-dialog .trip-link {
+  display: inline-block;
+  text-decoration: none;
+  box-sizing: border-box;
+}
+.trip-dialog .trip-status:not(:empty) {
+  font-size: 14px;
+  background: #edf5f0;
+  padding: 9px 12px;
+  border-radius: 8px;
+  margin-top: 12px;
+}
+.trip-dialog .trip-note-entry {
+  border-top: 1px solid #dce6e3;
+  margin-top: 12px;
+  padding-top: 12px;
+}
+.trip-dialog .trip-note-entry p {
+  overflow-wrap: anywhere;
+  white-space: pre-wrap;
+}
+.trip-dialog :focus-visible {
+  outline: 3px solid #168b91;
+  outline-offset: 2px;
+}
+@media (max-width: 550px) {
+  .trip-dialog {
+    max-height: 89dvh;
+  }
+  .trip-dialog .trip-inner {
+    padding: 17px;
+  }
+}

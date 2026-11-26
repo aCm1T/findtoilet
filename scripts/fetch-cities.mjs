@@ -101,5 +101,8 @@ for (const city of CITIES) {
   }
 }
 
+const { stdout: catalogSummary } = await execFileP('python3', ['scripts/build-catalog.py']);
+process.stdout.write(catalogSummary);
+
 console.log('\n--- Summary ---');
 summary.forEach(s => console.log(s));
