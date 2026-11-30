@@ -1,0 +1,78 @@
+{
+  "type": "FeatureCollection",
+  "attribution": "© OpenStreetMap contributors (ODbL 1.0) · https://www.openstreetmap.org/copyright",
+  "license": "https://opendatacommons.org/licenses/odbl/1-0/",
+  "retrieved_at": "2026-11-30",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.8820545,
+          46.2937225
+        ]
+      },
+      "properties": {
+        "id": "node/8946214567",
+        "source": "osm",
+        "name": null,
+        "fee": null,
+        "charge": null,
+        "access": null,
+        "wheelchair": "yes",
+        "opening_hours": "06:00-21:00",
+        "operator": null,
+        "description": null,
+        "password": null,
+        "level": "-1"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.8799458,
+          46.2925828
+        ]
+      },
+      "properties": {
+        "id": "node/8956922041",
+        "source": "osm",
+        "name": null,
+        "fee": "no",
+        "charge": null,
+        "access": "customers",
+        "wheelchair": null,
+        "opening_hours": null,
+        "operator": null,
+        "description": null,
+        "password": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.8814484,
+          46.2785749
+        ]
+      },
+      "properties": {
+        "id": "node/12087561790",
+        "source": "osm",
+        "name": null,
+        "fee": null,
+        "charge": null,
+        "access": "yes",
+        "wheelchair": null,
+        "opening_hours": null,
+        "operator": null,
+        "description": null,
+        "password": null
+      }
+    }
+  ]
+}

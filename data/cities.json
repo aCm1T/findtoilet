@@ -766,6 +766,79 @@
         "ko": "아일랜드",
         "fr": "Irlande"
       }
+    },
+    {
+      "code": "switzerland",
+      "name": "Switzerland",
+      "names": {
+        "zh": "瑞士",
+        "fr": "Suisse",
+        "de": "Schweiz",
+        "it": "Svizzera"
+      },
+      "cities": [
+        {
+          "code": "montreux",
+          "name": "Montreux",
+          "center": [
+            46.4310831,
+            6.9129921
+          ],
+          "zoom": 15,
+          "data": "data/catalog/switzerland/montreux.geojson",
+          "osm_relation": 1685062,
+          "count": 13,
+          "names": {
+            "zh": "蒙特勒"
+          }
+        },
+        {
+          "code": "lausanne",
+          "name": "Lausanne",
+          "center": [
+            46.5218269,
+            6.6327025
+          ],
+          "zoom": 14,
+          "data": "data/catalog/switzerland/lausanne.geojson",
+          "osm_relation": 1685018,
+          "count": 18,
+          "names": {
+            "zh": "洛桑"
+          }
+        },
+        {
+          "code": "visp",
+          "name": "Visp",
+          "center": [
+            46.2913113,
+            7.8811918
+          ],
+          "zoom": 15,
+          "data": "data/catalog/switzerland/visp.geojson",
+          "osm_relation": 1685398,
+          "count": 4,
+          "names": {
+            "zh": "菲斯普",
+            "fr": "Viège"
+          }
+        },
+        {
+          "code": "zermatt",
+          "name": "Zermatt",
+          "center": [
+            46.0212076,
+            7.749254
+          ],
+          "zoom": 15,
+          "data": "data/catalog/switzerland/zermatt.geojson",
+          "osm_relation": 1685406,
+          "count": 10,
+          "names": {
+            "zh": "采尔马特"
+          }
+        }
+      ]
     }
   ]
 }

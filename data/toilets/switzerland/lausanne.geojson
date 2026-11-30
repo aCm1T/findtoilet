@@ -1,0 +1,432 @@
+{
+  "type": "FeatureCollection",
+  "attribution": "© OpenStreetMap contributors (ODbL 1.0) · https://www.openstreetmap.org/copyright",
+  "license": "https://opendatacommons.org/licenses/odbl/1-0/",
+  "retrieved_at": "2026-11-30",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.6284878,
+          46.5171119
+        ]
+      },
+      "properties": {
+        "id": "node/3526784903",
+        "source": "osm",
+        "name": null,
+        "fee": "yes",
+        "charge": "1,5 CHF",
+        "access": null,
+        "wheelchair": "yes",
+        "opening_hours": "06:00-22:00",
+        "operator": "McClean",
+        "description": null,
+        "password": null,
+        "level": "-1",
+        "check_date": "2025-12-27"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.6302185,
+          46.51707
+        ]
+      },
+      "properties": {
+        "id": "node/1669471485",
+        "source": "osm",
+        "name": null,
+        "fee": "no",
+        "charge": null,
+        "access": null,
+        "wheelchair": "yes",
+        "opening_hours": null,
+        "operator": null,
+        "description": null,
+        "password": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.6259834,
+          46.5234903
+        ]
+      },
+      "properties": {
+        "id": "node/3224918531",
+        "source": "osm",
+        "name": null,
+        "fee": "no",
+        "charge": null,
+        "access": "yes",
+        "wheelchair": "yes",
+        "opening_hours": null,
+        "operator": null,
+        "description": null,
+        "password": null,
+        "level": "-1"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.6306612,
+          46.5209377
+        ]
+      },
+      "properties": {
+        "id": "node/10774307505",
+        "source": "osm",
+        "name": null,
+        "fee": "yes",
+        "charge": null,
+        "access": "yes",
+        "wheelchair": "yes",
+        "opening_hours": null,
+        "operator": null,
+        "description": null,
+        "password": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.6350989,
+          46.522212
+        ]
+      },
+      "properties": {
+        "id": "node/271298542",
+        "source": "osm",
+        "name": null,
+        "fee": "no",
+        "charge": null,
+        "access": null,
+        "wheelchair": "no",
+        "opening_hours": null,
+        "operator": null,
+        "description": null,
+        "password": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.6350791,
+          46.5232005
+        ]
+      },
+      "properties": {
+        "id": "node/271321974",
+        "source": "osm",
+        "name": null,
+        "fee": "yes",
+        "charge": null,
+        "access": null,
+        "wheelchair": "limited",
+        "opening_hours": null,
+        "operator": null,
+        "description": "WC turcs",
+        "password": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.6337912,
+          46.519502
+        ]
+      },
+      "properties": {
+        "id": "node/10893649060",
+        "source": "osm",
+        "name": null,
+        "fee": "yes",
+        "charge": null,
+        "access": null,
+        "wheelchair": "yes",
+        "opening_hours": null,
+        "operator": null,
+        "description": null,
+        "password": null,
+        "level": "-1"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.6325711,
+          46.5233146
+        ]
+      },
+      "properties": {
+        "id": "way/128621150",
+        "source": "osm",
+        "name": null,
+        "fee": "no",
+        "charge": null,
+        "access": null,
+        "wheelchair": "yes",
+        "opening_hours": null,
+        "operator": null,
+        "description": null,
+        "password": null,
+        "survey:date": "2021-07-15"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.6340602,
+          46.5073088
+        ]
+      },
+      "properties": {
+        "id": "node/268655021",
+        "source": "osm",
+        "name": null,
+        "fee": "no",
+        "charge": null,
+        "access": "yes",
+        "wheelchair": "yes",
+        "opening_hours": null,
+        "operator": null,
+        "description": null,
+        "password": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.6374274,
+          46.5063317
+        ]
+      },
+      "properties": {
+        "id": "node/268655022",
+        "source": "osm",
+        "name": null,
+        "fee": "no",
+        "charge": null,
+        "access": null,
+        "wheelchair": "yes",
+        "opening_hours": null,
+        "operator": null,
+        "description": null,
+        "password": null,
+        "check_date": "2021-07-20"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.6278568,
+          46.5053066
+        ]
+      },
+      "properties": {
+        "id": "way/44772672",
+        "source": "osm",
+        "name": null,
+        "fee": "no",
+        "charge": null,
+        "access": null,
+        "wheelchair": "yes",
+        "opening_hours": null,
+        "operator": null,
+        "description": null,
+        "password": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.623197,
+          46.5150134
+        ]
+      },
+      "properties": {
+        "id": "way/303505054",
+        "source": "osm",
+        "name": null,
+        "fee": "no",
+        "charge": null,
+        "access": "yes",
+        "wheelchair": "yes",
+        "opening_hours": null,
+        "operator": null,
+        "description": null,
+        "password": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.636768,
+          46.5208965
+        ]
+      },
+      "properties": {
+        "id": "node/5544597522",
+        "source": "osm",
+        "name": null,
+        "fee": null,
+        "charge": null,
+        "access": null,
+        "wheelchair": null,
+        "opening_hours": null,
+        "operator": null,
+        "description": null,
+        "password": null,
+        "check_date": "2023-09-27"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.6272456,
+          46.519753
+        ]
+      },
+      "properties": {
+        "id": "node/4198366778",
+        "source": "osm",
+        "name": null,
+        "fee": "no",
+        "charge": null,
+        "access": "yes",
+        "wheelchair": "yes",
+        "opening_hours": null,
+        "operator": null,
+        "description": null,
+        "password": null,
+        "check_date": "2023-06-15"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.6368065,
+          46.5189325
+        ]
+      },
+      "properties": {
+        "id": "node/4178935692",
+        "source": "osm",
+        "name": null,
+        "fee": "no",
+        "charge": null,
+        "access": null,
+        "wheelchair": "yes",
+        "opening_hours": null,
+        "operator": null,
+        "description": null,
+        "password": null,
+        "check_date": "2024-07-04"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.6469887,
+          46.532614
+        ]
+      },
+      "properties": {
+        "id": "node/12997664497",
+        "source": "osm",
+        "name": null,
+        "fee": "no",
+        "charge": null,
+        "access": "yes",
+        "wheelchair": "yes",
+        "opening_hours": null,
+        "operator": null,
+        "description": null,
+        "password": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.5994486,
+          46.5144477
+        ]
+      },
+      "properties": {
+        "id": "node/8952093857",
+        "source": "osm",
+        "name": null,
+        "fee": "no",
+        "charge": null,
+        "access": null,
+        "wheelchair": "yes",
+        "opening_hours": null,
+        "operator": null,
+        "description": null,
+        "password": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.6252461,
+          46.5177924
+        ]
+      },
+      "properties": {
+        "id": "node/13413076829",
+        "source": "osm",
+        "name": null,
+        "fee": "no",
+        "charge": null,
+        "access": null,
+        "wheelchair": "yes",
+        "opening_hours": null,
+        "operator": null,
+        "description": null,
+        "password": null,
+        "level": "0"
+      }
+    }
+  ]
+}
