@@ -2,7 +2,7 @@
   "type": "FeatureCollection",
   "attribution": "© OpenStreetMap contributors (ODbL 1.0) · https://www.openstreetmap.org/copyright",
   "license": "https://opendatacommons.org/licenses/odbl/1-0/",
-  "retrieved_at": "2026-11-30",
+  "retrieved_at": "2026-12-01",
   "features": [
     {
       "type": "Feature",
@@ -235,6 +235,52 @@
         "description": "Fee of 2 CHF / 2 EUR is converted to a restaurant discount of the same value",
         "password": null,
         "check_date": "2022-08-04"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.7522733,
+          46.0268513
+        ]
+      },
+      "properties": {
+        "id": "node/6689695385",
+        "source": "osm",
+        "name": null,
+        "fee": null,
+        "charge": null,
+        "access": null,
+        "wheelchair": null,
+        "opening_hours": null,
+        "operator": "Matterhorn Welcome",
+        "description": null,
+        "password": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.7094365,
+          45.9917245
+        ]
+      },
+      "properties": {
+        "id": "node/11060110903",
+        "source": "osm",
+        "name": null,
+        "fee": null,
+        "charge": null,
+        "access": null,
+        "wheelchair": null,
+        "opening_hours": null,
+        "operator": null,
+        "description": null,
+        "password": null
       }
     }
   ]

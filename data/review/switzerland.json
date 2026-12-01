@@ -4,7 +4,7 @@
       "id": "node/5166999316",
       "name": "Gare de Montreux",
       "name_zh": "蒙特勒火车站厕所",
-      "reviewed_at": "2026-11-30",
+      "reviewed_at": "2026-12-01",
       "sources": [
         {
           "label": "OpenStreetMap · node/5166999316",
@@ -72,16 +72,25 @@
           ],
           "license": "网页事实摘要；原文未声明开放许可",
           "checked_at": "2026-11-30"
+        },
+        {
+          "label": "蒙特勒市议会 · Alexander Kundert 议员发言（2026-09-09，第 36 页）",
+          "url": "https://www.conseilmontreux.ch/conseilcommunal/download.asp?d=8637#page=36",
+          "fields": [
+            "议员列出站内厕所并提到夜间关闭，未列各层具体时段"
+          ],
+          "license": "网页事实摘要；原文未声明开放许可",
+          "checked_at": "2026-12-01"
         }
       ],
       "description": null,
-      "access_note": "此标记是 OSM 的站内厕所，地图标为收费，备注为 Voie 1+3。瑞铁分别列出市街层（0）和夹层（1）两个入口；search.ch 转载的瑞铁资料提到 1 CHF，但未指明对应哪一层。两个入口的单独价目及开放时段待核。"
+      "access_note": "OSM 将站内这个点标为收费，位置备注为 Voie 1+3。瑞铁另有市街层（0 层）和夹层（1 层）的厕所指引。2026 年 9 月的市议会发言提到站内厕所夜间有关闭时段，各层的具体时间待核。search.ch 转载的瑞铁资料提到 1 CHF，未注明对应楼层。"
     },
     {
       "id": "node/2033294913",
       "name": "Quai de la Rouvenaz · Marché couvert",
       "name_zh": "湖滨市场附近厕所",
-      "reviewed_at": "2026-11-30",
+      "reviewed_at": "2026-12-01",
       "sources": [
         {
           "label": "OpenStreetMap · node/2033294913",
@@ -118,6 +127,15 @@
           ],
           "license": "网页事实摘要；原文未声明开放许可",
           "checked_at": "2026-11-30"
+        },
+        {
+          "label": "蒙特勒市议会 · Alexander Kundert 议员发言（2026-09-09，第 36 页）",
+          "url": "https://www.conseilmontreux.ch/conseilcommunal/download.asp?d=8637#page=36",
+          "fields": [
+            "议员列出的市区公厕之一：Marché couvert"
+          ],
+          "license": "网页事实摘要；原文未声明开放许可",
+          "checked_at": "2026-12-01"
         }
       ]
     },
@@ -125,7 +143,7 @@
       "id": "node/4242720602",
       "name": "Débarcadère de Montreux",
       "name_zh": "蒙特勒游船码头厕所",
-      "reviewed_at": "2026-11-30",
+      "reviewed_at": "2026-12-01",
       "sources": [
         {
           "label": "OpenStreetMap · node/4242720602",
@@ -162,6 +180,15 @@
           ],
           "license": "网页事实摘要；原文未声明开放许可",
           "checked_at": "2026-11-30"
+        },
+        {
+          "label": "蒙特勒市议会 · Alexander Kundert 议员发言（2026-09-09，第 36 页）",
+          "url": "https://www.conseilmontreux.ch/conseilcommunal/download.asp?d=8637#page=36",
+          "fields": [
+            "议员列出的市区公厕之一：Débarcadère"
+          ],
+          "license": "网页事实摘要；原文未声明开放许可",
+          "checked_at": "2026-12-01"
         }
       ]
     },
@@ -169,7 +196,7 @@
       "id": "node/367014011",
       "name": "Parc de Vernex",
       "name_zh": "韦尔内公园厕所",
-      "reviewed_at": "2026-11-30",
+      "reviewed_at": "2026-12-01",
       "sources": [
         {
           "label": "OpenStreetMap · node/367014011",
@@ -205,6 +232,15 @@
           ],
           "license": "网页事实摘要；原文未声明开放许可",
           "checked_at": "2026-11-30"
+        },
+        {
+          "label": "蒙特勒市议会 · Alexander Kundert 议员发言（2026-09-09，第 36 页）",
+          "url": "https://www.conseilmontreux.ch/conseilcommunal/download.asp?d=8637#page=36",
+          "fields": [
+            "议员列出的市区公厕之一：Parc Vernex"
+          ],
+          "license": "网页事实摘要；原文未声明开放许可",
+          "checked_at": "2026-12-01"
         }
       ]
     },
@@ -403,7 +439,7 @@
       "id": "node/340438288",
       "name": "Les Planches · Place des Planches",
       "name_zh": "老城莱普朗什广场附近厕所",
-      "reviewed_at": "2026-11-30",
+      "reviewed_at": "2026-12-01",
       "sources": [
         {
           "label": "OpenStreetMap · node/340438288",
@@ -429,8 +465,18 @@
           "license": "ODbL-1.0",
           "checked_at": "2026-11-30",
           "license_url": "https://opendatacommons.org/licenses/odbl/1-0/"
+        },
+        {
+          "label": "蒙特勒市议会 · Alexander Kundert 议员发言（2026-09-09，第 36 页）",
+          "url": "https://www.conseilmontreux.ch/conseilcommunal/download.asp?d=8637#page=36",
+          "fields": [
+            "议员描述 Hôtel Tralala 附近公厕的位置和入口指示"
+          ],
+          "license": "网页事实摘要；原文未声明开放许可",
+          "checked_at": "2026-12-01"
         }
-      ]
+      ],
+      "access_note": "公厕在 Hôtel Tralala 附近。2026 年 9 月有市议员反映，沿途缺少公厕指示牌。"
     },
     {
       "id": "node/12441620648",
@@ -598,7 +644,7 @@
       "id": "node/1669471485",
       "name": "Gare de Lausanne · Passage est",
       "name_zh": "洛桑火车站东通道厕所",
-      "reviewed_at": "2026-11-30",
+      "reviewed_at": "2026-12-01",
       "sources": [
         {
           "label": "OpenStreetMap · node/1669471485",
@@ -628,20 +674,31 @@
           "label": "CFF · 东通道施工通告",
           "url": "https://news.sbb.ch/fr/01a0b482-42d9-7e35-8a49-9e2870278ca2/modifications-des-acces-au-metro-m2-depuis-la-gare-de-lausanne",
           "fields": [
-            "去往 m2 的通道施工，不代表厕所停业"
+            "通往地铁的步行通道施工时段；未公布厕所重开日期"
           ],
           "license": "网页事实摘要；原文未声明开放许可",
           "checked_at": "2026-11-30"
+        },
+        {
+          "label": "洛桑市议会 · 2023-02-28 市政府答复（第 18 页）",
+          "url": "https://www.lausanne.ch/.binaryData/website/path/lausanne/officiel/conseil-communal/bulletins/bulletins-2023/contentAutogenerated/autogeneratedContainer/col1/00/linkList/010/websitedownload/D%C3%A9bats_14_I_28.02.2023_Crausaz%20Mottier.2023-07-17-13-40-04.pdf#page=18",
+          "fields": [
+            "status：车站东侧地下通道内的市政厕所因工程关闭"
+          ],
+          "license": "网页事实摘要；原文未声明开放许可",
+          "checked_at": "2026-12-01"
         }
       ],
-      "status": "uncertain",
-      "access_note": "部分通往 m2 的东侧通道计划封闭至 2026-12-18。跨年通行情况待核，可另查车站西通道。"
+      "status": "closed",
+      "access_note": "市政府于 2023 年确认，东侧地下通道内的免费公厕因工程关闭。瑞铁所列 2026-12-18 是通往 m2 地铁的步行通道预计复通日，厕所重开时间待核。车站西侧地下一层另有厕所。",
+      "fee": null,
+      "wheelchair": null
     },
     {
       "id": "node/3224918531",
       "name": "Lausanne-Chauderon",
       "name_zh": "绍德龙车站地下厕所",
-      "reviewed_at": "2026-11-30",
+      "reviewed_at": "2026-12-01",
       "sources": [
         {
           "label": "OpenStreetMap · node/3224918531",
@@ -680,15 +737,29 @@
           ],
           "license": "网页事实摘要；原文未声明开放许可",
           "checked_at": "2026-11-30"
+        },
+        {
+          "label": "洛桑市政府 · WC Chauderon",
+          "url": "https://map.lausanne.ch/mapserv_proxy?ogcserver=source%20for%20image%2Fpng&SERVICE=WFS&VERSION=1.0.0&REQUEST=GetFeature&TYPENAME=planville_wc_public&FEATUREID=planville_wc_public.80",
+          "fields": [
+            "address",
+            "市政设施与地图位置交叉核对",
+            "wheelchair",
+            "无障碍隔间配有 EuroKey"
+          ],
+          "license": "网页事实摘要；原文未声明开放许可",
+          "checked_at": "2026-12-01",
+          "record_id": "planville_wc_public.80"
         }
       ],
-      "access_note": "OSM 标为地下一层。"
+      "access_note": "OSM 标为地下一层。市政公厕名录标有 EuroKey 无障碍隔间。",
+      "address": "Place Chauderon, passage inférieur de la gare LEB, Lausanne"
     },
     {
       "id": "node/10774307505",
       "name": "Lausanne-Flon · Place de l’Europe",
       "name_zh": "弗隆换乘站旁欧洲广场厕所",
-      "reviewed_at": "2026-11-30",
+      "reviewed_at": "2026-12-01",
       "sources": [
         {
           "label": "OpenStreetMap · node/10774307505",
@@ -717,14 +788,40 @@
           "license": "ODbL-1.0",
           "checked_at": "2026-11-30",
           "license_url": "https://opendatacommons.org/licenses/odbl/1-0/"
+        },
+        {
+          "label": "洛桑市政府 · WC Place de l'Europe",
+          "url": "https://map.lausanne.ch/mapserv_proxy?ogcserver=source%20for%20image%2Fpng&SERVICE=WFS&VERSION=1.0.0&REQUEST=GetFeature&TYPENAME=planville_wc_public&FEATUREID=planville_wc_public.111",
+          "fields": [
+            "address",
+            "市政设施与地图位置交叉核对",
+            "wheelchair",
+            "无障碍隔间配有 EuroKey"
+          ],
+          "license": "网页事实摘要；原文未声明开放许可",
+          "checked_at": "2026-12-01",
+          "record_id": "planville_wc_public.111"
+        },
+        {
+          "label": "ToilettesPubliques.ch · 2026-10-27 整理的洛桑市政公厕地图",
+          "url": "https://toilettespubliques.ch/de/lausanne/",
+          "fields": [
+            "场所收费资料；各隔间的金额未提供"
+          ],
+          "license": "网页事实摘要；原文未声明开放许可",
+          "checked_at": "2026-12-01"
         }
-      ]
+      ],
+      "address": "Place de l’Europe, Lausanne",
+      "access_note": "市政公厕名录标有 EuroKey 无障碍隔间。OSM 标为收费，2026 年 10 月整理的市政公厕地图将这里列为免费，请查看所选隔间的价目。",
+      "fee": null,
+      "charge": null
     },
     {
       "id": "node/271298542",
       "name": "Place de la Cathédrale · Rue Saint-Étienne",
       "name_zh": "洛桑大教堂广场厕所",
-      "reviewed_at": "2026-11-30",
+      "reviewed_at": "2026-12-01",
       "sources": [
         {
           "label": "OpenStreetMap · node/271298542",
@@ -761,14 +858,27 @@
           ],
           "license": "网页事实摘要；原文未声明开放许可",
           "checked_at": "2026-11-30"
+        },
+        {
+          "label": "洛桑市政府 · WC Saint-Etienne",
+          "url": "https://map.lausanne.ch/mapserv_proxy?ogcserver=source%20for%20image%2Fpng&SERVICE=WFS&VERSION=1.0.0&REQUEST=GetFeature&TYPENAME=planville_wc_public&FEATUREID=planville_wc_public.88",
+          "fields": [
+            "address",
+            "市政设施与地图位置交叉核对",
+            "wheelchair"
+          ],
+          "license": "网页事实摘要；原文未声明开放许可",
+          "checked_at": "2026-12-01",
+          "record_id": "planville_wc_public.88"
         }
-      ]
+      ],
+      "address": "Place de la Cathédrale 4, Lausanne"
     },
     {
       "id": "node/271321974",
       "name": "Rue Cité-Devant",
       "name_zh": "老城 Cité-Devant 街厕所",
-      "reviewed_at": "2026-11-30",
+      "reviewed_at": "2026-12-01",
       "sources": [
         {
           "label": "OpenStreetMap · node/271321974",
@@ -806,14 +916,51 @@
           ],
           "license": "网页事实摘要；原文未声明开放许可",
           "checked_at": "2026-11-30"
+        },
+        {
+          "label": "洛桑市政府 · WC Cité-Devant",
+          "url": "https://map.lausanne.ch/mapserv_proxy?ogcserver=source%20for%20image%2Fpng&SERVICE=WFS&VERSION=1.0.0&REQUEST=GetFeature&TYPENAME=planville_wc_public&FEATUREID=planville_wc_public.110",
+          "fields": [
+            "address",
+            "市政设施与地图位置交叉核对",
+            "wheelchair",
+            "无障碍隔间配有 EuroKey"
+          ],
+          "license": "网页事实摘要；原文未声明开放许可",
+          "checked_at": "2026-12-01",
+          "record_id": "planville_wc_public.110"
+        },
+        {
+          "label": "Festival de la Cité · 无障碍设施图",
+          "url": "https://2025.festivalcite.ch/media/filer_public/78/b7/78b7d820-0dbd-4bb1-9f9b-511f5080cf17/fc_plan_pmr_a4_2025_copie.pdf",
+          "fields": [
+            "Cité-Devant 街无障碍隔间入口与 EuroKey"
+          ],
+          "license": "网页事实摘要；原文未声明开放许可",
+          "checked_at": "2026-12-01"
+        },
+        {
+          "label": "ToilettesPubliques.ch · 2026-10-27 整理的洛桑市政公厕地图",
+          "url": "https://toilettespubliques.ch/de/lausanne/",
+          "fields": [
+            "场所收费资料；各隔间的金额未提供"
+          ],
+          "license": "网页事实摘要；原文未声明开放许可",
+          "checked_at": "2026-12-01"
         }
-      ]
+      ],
+      "address": "Rue Cité-Devant 3, 7, Lausanne",
+      "access_note": "中学校园庭院下方的 Cité-Devant 街入口设有 EuroKey 无障碍隔间。名录列有免费和收费选择，依隔间标识。",
+      "wheelchair": "yes",
+      "fee": null,
+      "charge": null,
+      "description": null
     },
     {
       "id": "node/10893649060",
       "name": "Place Saint-François",
       "name_zh": "圣弗朗索瓦广场厕所",
-      "reviewed_at": "2026-11-30",
+      "reviewed_at": "2026-12-01",
       "sources": [
         {
           "label": "OpenStreetMap · node/10893649060",
@@ -842,15 +989,40 @@
           "license": "ODbL-1.0",
           "checked_at": "2026-11-30",
           "license_url": "https://opendatacommons.org/licenses/odbl/1-0/"
+        },
+        {
+          "label": "洛桑市政府 · WC Saint- François",
+          "url": "https://map.lausanne.ch/mapserv_proxy?ogcserver=source%20for%20image%2Fpng&SERVICE=WFS&VERSION=1.0.0&REQUEST=GetFeature&TYPENAME=planville_wc_public&FEATUREID=planville_wc_public.102",
+          "fields": [
+            "address",
+            "市政设施与地图位置交叉核对",
+            "wheelchair",
+            "无障碍隔间配有 EuroKey"
+          ],
+          "license": "网页事实摘要；原文未声明开放许可",
+          "checked_at": "2026-12-01",
+          "record_id": "planville_wc_public.102"
+        },
+        {
+          "label": "ToilettesPubliques.ch · 2026-10-27 整理的洛桑市政公厕地图",
+          "url": "https://toilettespubliques.ch/de/lausanne/",
+          "fields": [
+            "场所收费资料；各隔间的金额未提供"
+          ],
+          "license": "网页事实摘要；原文未声明开放许可",
+          "checked_at": "2026-12-01"
         }
       ],
-      "access_note": "OSM 标为地下一层。"
+      "access_note": "OSM 标为地下一层。市政公厕名录标有 EuroKey 无障碍隔间。这里设有免费和收费隔间，请查看入口价目。",
+      "address": "Place Saint-François, Lausanne",
+      "fee": null,
+      "charge": null
     },
     {
       "id": "way/128621150",
       "name": "Place de la Riponne",
-      "name_zh": "里波讷广场厕所",
-      "reviewed_at": "2026-11-30",
+      "name_zh": "里波讷广场原公厕（已拆除）",
+      "reviewed_at": "2026-12-01",
       "sources": [
         {
           "label": "OpenStreetMap · way/128621150",
@@ -900,17 +1072,41 @@
           ],
           "license": "网页事实摘要；原文未声明开放许可",
           "checked_at": "2026-11-30"
+        },
+        {
+          "label": "洛桑市政府 · 2025/03 号工程文件第 3.2 节",
+          "url": "https://www.lausanne.ch/apps/agir/affaire/doc/75/7501eb9a911c4f88b8913ac997f2188e.pdf#page=3",
+          "fields": [
+            "旧公厕已拆除"
+          ],
+          "license": "网页事实摘要；原文未声明开放许可",
+          "checked_at": "2026-12-01"
+        },
+        {
+          "label": "OpenStreetMap · 旧广场两处公厕对象均已删除",
+          "url": "https://www.openstreetmap.org/changeset/192680211",
+          "fields": [
+            "way/128621150 v9 和 way/915534964 v6 已删除"
+          ],
+          "license": "ODbL-1.0",
+          "license_url": "https://opendatacommons.org/licenses/odbl/1-0/",
+          "checked_at": "2026-12-01",
+          "osm_edited_at": "2026-11-30T20:53:23Z"
         }
       ],
       "fee": null,
       "charge": null,
-      "access_note": "同一广场相距约 3 米的两处 OSM 建筑分别标记免费和收费。合为一个导航点，具体入口与价目请看现场标识。"
+      "access_note": "洛桑市政府确认广场改造时已拆除原公厕。这里保留旧址记录。附近可查大教堂广场和 Cité-Devant 街公厕。",
+      "status": "closed",
+      "wheelchair": null,
+      "access": null,
+      "opening_hours": null
     },
     {
       "id": "node/268655021",
       "name": "Parc Olympique · Espace Jacques Rogge",
       "name_zh": "奥林匹克博物馆湖滨公园厕所",
-      "reviewed_at": "2026-11-30",
+      "reviewed_at": "2026-12-01",
       "sources": [
         {
           "label": "OpenStreetMap · node/268655021",
@@ -939,14 +1135,40 @@
           "license": "ODbL-1.0",
           "checked_at": "2026-11-30",
           "license_url": "https://opendatacommons.org/licenses/odbl/1-0/"
+        },
+        {
+          "label": "洛桑市政府 · WC CIO",
+          "url": "https://map.lausanne.ch/mapserv_proxy?ogcserver=source%20for%20image%2Fpng&SERVICE=WFS&VERSION=1.0.0&REQUEST=GetFeature&TYPENAME=planville_wc_public&FEATUREID=planville_wc_public.96",
+          "fields": [
+            "address",
+            "市政设施与地图位置交叉核对",
+            "wheelchair",
+            "无障碍隔间配有 EuroKey"
+          ],
+          "license": "网页事实摘要；原文未声明开放许可",
+          "checked_at": "2026-12-01",
+          "record_id": "planville_wc_public.96"
+        },
+        {
+          "label": "ToilettesPubliques.ch · 2026-10-27 整理的洛桑市政公厕地图",
+          "url": "https://toilettespubliques.ch/de/lausanne/",
+          "fields": [
+            "场所收费资料；各隔间的金额未提供"
+          ],
+          "license": "网页事实摘要；原文未声明开放许可",
+          "checked_at": "2026-12-01"
         }
-      ]
+      ],
+      "address": "Quai d’Ouchy, fontaine du CIO, Lausanne",
+      "access_note": "市政公厕名录标有 EuroKey 无障碍隔间。湖边国际奥委会喷泉旁有免费和收费隔间，请查看入口价目。",
+      "fee": null,
+      "charge": null
     },
     {
       "id": "node/268655022",
       "name": "Quai d’Ouchy · Denantou",
       "name_zh": "乌希湖岸德南图公园附近厕所",
-      "reviewed_at": "2026-11-30",
+      "reviewed_at": "2026-12-01",
       "sources": [
         {
           "label": "OpenStreetMap · node/268655022",
@@ -984,14 +1206,27 @@
           ],
           "license": "网页事实摘要；原文未声明开放许可",
           "checked_at": "2026-11-30"
+        },
+        {
+          "label": "洛桑市政府 · WC Denantou",
+          "url": "https://map.lausanne.ch/mapserv_proxy?ogcserver=source%20for%20image%2Fpng&SERVICE=WFS&VERSION=1.0.0&REQUEST=GetFeature&TYPENAME=planville_wc_public&FEATUREID=planville_wc_public.106",
+          "fields": [
+            "address",
+            "市政设施与地图位置交叉核对",
+            "wheelchair"
+          ],
+          "license": "网页事实摘要；原文未声明开放许可",
+          "checked_at": "2026-12-01",
+          "record_id": "planville_wc_public.106"
         }
-      ]
+      ],
+      "address": "Quai d’Ouchy, parc du Denantou, Lausanne"
     },
     {
       "id": "way/44772672",
       "name": "Ouchy · Quai Jean-Pascal-Delamuraz",
       "name_zh": "乌希游船码头附近厕所",
-      "reviewed_at": "2026-11-30",
+      "reviewed_at": "2026-12-01",
       "sources": [
         {
           "label": "OpenStreetMap · way/44772672",
@@ -1019,14 +1254,29 @@
           "license": "ODbL-1.0",
           "checked_at": "2026-11-30",
           "license_url": "https://opendatacommons.org/licenses/odbl/1-0/"
+        },
+        {
+          "label": "洛桑市政府 · WC Débarcadère",
+          "url": "https://map.lausanne.ch/mapserv_proxy?ogcserver=source%20for%20image%2Fpng&SERVICE=WFS&VERSION=1.0.0&REQUEST=GetFeature&TYPENAME=planville_wc_public&FEATUREID=planville_wc_public.95",
+          "fields": [
+            "address",
+            "市政设施与地图位置交叉核对",
+            "wheelchair",
+            "无障碍隔间配有 EuroKey"
+          ],
+          "license": "网页事实摘要；原文未声明开放许可",
+          "checked_at": "2026-12-01",
+          "record_id": "planville_wc_public.95"
         }
-      ]
+      ],
+      "address": "Quai Jean-Pascal-Delamuraz, Lausanne",
+      "access_note": "市政公厕名录标有 EuroKey 无障碍隔间。"
     },
     {
       "id": "way/303505054",
       "name": "Parc de Milan",
       "name_zh": "米兰公园厕所",
-      "reviewed_at": "2026-11-30",
+      "reviewed_at": "2026-12-01",
       "sources": [
         {
           "label": "OpenStreetMap · way/303505054",
@@ -1064,14 +1314,49 @@
           ],
           "license": "网页事实摘要；原文未声明开放许可",
           "checked_at": "2026-11-30"
+        },
+        {
+          "label": "洛桑市政府 · WC Milan",
+          "url": "https://map.lausanne.ch/mapserv_proxy?ogcserver=source%20for%20image%2Fpng&SERVICE=WFS&VERSION=1.0.0&REQUEST=GetFeature&TYPENAME=planville_wc_public&FEATUREID=planville_wc_public.94",
+          "fields": [
+            "address",
+            "市政设施与地图位置交叉核对",
+            "wheelchair",
+            "无障碍隔间配有 EuroKey"
+          ],
+          "license": "网页事实摘要；原文未声明开放许可",
+          "checked_at": "2026-12-01",
+          "record_id": "planville_wc_public.94"
+        },
+        {
+          "label": "ToilettesPubliques.ch · 2026-10-27 整理的洛桑市政公厕地图",
+          "url": "https://toilettespubliques.ch/de/lausanne/",
+          "fields": [
+            "场所收费资料；各隔间的金额未提供"
+          ],
+          "license": "网页事实摘要；原文未声明开放许可",
+          "checked_at": "2026-12-01"
+        },
+        {
+          "label": "洛桑市政府 · 2023-08-10 关于米兰公园无障碍厕所的答复",
+          "url": "https://www.lausanne.ch/apps/actualites/Next/serve.php?id=13971",
+          "fields": [
+            "EuroKey 持有人免费进入无障碍隔间"
+          ],
+          "license": "网页事实摘要；原文未声明开放许可",
+          "checked_at": "2026-12-01"
         }
-      ]
+      ],
+      "address": "Place de Milan, Lausanne",
+      "access_note": "市政公厕名录标有 EuroKey 无障碍隔间。园内设有免费和收费隔间。符合资格的访客持 EuroKey 可免费进入无障碍隔间。",
+      "fee": null,
+      "charge": null
     },
     {
       "id": "node/5544597522",
       "name": "Pont Charles-Bessières",
       "name_zh": "贝西耶尔桥旁厕所",
-      "reviewed_at": "2026-11-30",
+      "reviewed_at": "2026-12-01",
       "sources": [
         {
           "label": "OpenStreetMap · node/5544597522",
@@ -1107,14 +1392,30 @@
           ],
           "license": "网页事实摘要；原文未声明开放许可",
           "checked_at": "2026-11-30"
+        },
+        {
+          "label": "洛桑市政府 · WC Bessières",
+          "url": "https://map.lausanne.ch/mapserv_proxy?ogcserver=source%20for%20image%2Fpng&SERVICE=WFS&VERSION=1.0.0&REQUEST=GetFeature&TYPENAME=planville_wc_public&FEATUREID=planville_wc_public.77",
+          "fields": [
+            "address",
+            "市政设施与地图位置交叉核对",
+            "wheelchair",
+            "无障碍隔间配有 EuroKey"
+          ],
+          "license": "网页事实摘要；原文未声明开放许可",
+          "checked_at": "2026-12-01",
+          "record_id": "planville_wc_public.77"
         }
-      ]
+      ],
+      "address": "Rue Saint-Martin, Lausanne",
+      "access_note": "市政公厕名录标有 EuroKey 无障碍隔间。",
+      "wheelchair": "yes"
     },
     {
       "id": "node/4198366778",
       "name": "Chemin de Préville · Montbenon",
       "name_zh": "蒙伯农步道 Préville 附近厕所",
-      "reviewed_at": "2026-11-30",
+      "reviewed_at": "2026-12-01",
       "sources": [
         {
           "label": "OpenStreetMap · node/4198366778",
@@ -1153,14 +1454,29 @@
           ],
           "license": "网页事实摘要；原文未声明开放许可",
           "checked_at": "2026-11-30"
+        },
+        {
+          "label": "洛桑市政府 · WC Préville",
+          "url": "https://map.lausanne.ch/mapserv_proxy?ogcserver=source%20for%20image%2Fpng&SERVICE=WFS&VERSION=1.0.0&REQUEST=GetFeature&TYPENAME=planville_wc_public&FEATUREID=planville_wc_public.89",
+          "fields": [
+            "address",
+            "市政设施与地图位置交叉核对",
+            "wheelchair",
+            "无障碍隔间配有 EuroKey"
+          ],
+          "license": "网页事实摘要；原文未声明开放许可",
+          "checked_at": "2026-12-01",
+          "record_id": "planville_wc_public.89"
         }
-      ]
+      ],
+      "address": "Allée Ernest-Ansermet 1, Lausanne",
+      "access_note": "市政公厕名录标有 EuroKey 无障碍隔间。"
     },
     {
       "id": "node/4178935692",
       "name": "Promenade Derrière-Bourg",
       "name_zh": "Derrière-Bourg 步道附近厕所",
-      "reviewed_at": "2026-11-30",
+      "reviewed_at": "2026-12-01",
       "sources": [
         {
           "label": "OpenStreetMap · node/4178935692",
@@ -1198,14 +1514,27 @@
           ],
           "license": "网页事实摘要；原文未声明开放许可",
           "checked_at": "2026-11-30"
+        },
+        {
+          "label": "洛桑市政府 · WC Derrière-Bourg",
+          "url": "https://map.lausanne.ch/mapserv_proxy?ogcserver=source%20for%20image%2Fpng&SERVICE=WFS&VERSION=1.0.0&REQUEST=GetFeature&TYPENAME=planville_wc_public&FEATUREID=planville_wc_public.78",
+          "fields": [
+            "address",
+            "市政设施与地图位置交叉核对",
+            "wheelchair"
+          ],
+          "license": "网页事实摘要；原文未声明开放许可",
+          "checked_at": "2026-12-01",
+          "record_id": "planville_wc_public.78"
         }
-      ]
+      ],
+      "address": "Promenade Derrière-Bourg, Lausanne"
     },
     {
       "id": "node/12997664497",
       "name": "Place de la Sallaz",
       "name_zh": "拉萨拉广场换乘区厕所",
-      "reviewed_at": "2026-11-30",
+      "reviewed_at": "2026-12-01",
       "sources": [
         {
           "label": "OpenStreetMap · node/12997664497",
@@ -1234,14 +1563,27 @@
           "license": "ODbL-1.0",
           "checked_at": "2026-11-30",
           "license_url": "https://opendatacommons.org/licenses/odbl/1-0/"
+        },
+        {
+          "label": "洛桑市政府 · WC Place de la Sallaz",
+          "url": "https://map.lausanne.ch/mapserv_proxy?ogcserver=source%20for%20image%2Fpng&SERVICE=WFS&VERSION=1.0.0&REQUEST=GetFeature&TYPENAME=planville_wc_public&FEATUREID=planville_wc_public.107",
+          "fields": [
+            "address",
+            "市政设施与地图位置交叉核对",
+            "wheelchair"
+          ],
+          "license": "网页事实摘要；原文未声明开放许可",
+          "checked_at": "2026-12-01",
+          "record_id": "planville_wc_public.107"
         }
-      ]
+      ],
+      "address": "Place de la Sallaz 6, Lausanne"
     },
     {
       "id": "node/8952093857",
       "name": "Bowl de Vidy",
       "name_zh": "维迪湖滨滑板场附近厕所",
-      "reviewed_at": "2026-11-30",
+      "reviewed_at": "2026-12-01",
       "sources": [
         {
           "label": "OpenStreetMap · node/8952093857",
@@ -1278,8 +1620,21 @@
           ],
           "license": "网页事实摘要；原文未声明开放许可",
           "checked_at": "2026-11-30"
+        },
+        {
+          "label": "洛桑市政府 · WC Bowl de Vidy",
+          "url": "https://map.lausanne.ch/mapserv_proxy?ogcserver=source%20for%20image%2Fpng&SERVICE=WFS&VERSION=1.0.0&REQUEST=GetFeature&TYPENAME=planville_wc_public&FEATUREID=planville_wc_public.108",
+          "fields": [
+            "address",
+            "市政设施与地图位置交叉核对",
+            "wheelchair"
+          ],
+          "license": "网页事实摘要；原文未声明开放许可",
+          "checked_at": "2026-12-01",
+          "record_id": "planville_wc_public.108"
         }
-      ]
+      ],
+      "address": "Promenade de Vidy, Lausanne"
     },
     {
       "id": "node/13413076829",
@@ -1659,8 +2014,8 @@
     {
       "id": "node/13028654401",
       "name": "Winkelmatten · Wichjeweg",
-      "name_zh": "温克尔马滕小教堂附近厕所",
-      "reviewed_at": "2026-11-30",
+      "name_zh": "温克尔马滕游乐场旁厕所",
+      "reviewed_at": "2026-12-01",
       "sources": [
         {
           "label": "OpenStreetMap · node/13028654401",
@@ -1687,8 +2042,18 @@
           "license": "ODbL-1.0",
           "checked_at": "2026-11-30",
           "license_url": "https://opendatacommons.org/licenses/odbl/1-0/"
+        },
+        {
+          "label": "采尔马特旅游局 · Winkelmatten 游乐场",
+          "url": "https://zermatt.swiss/en/p/winkelmatten-playground-01tVj000005Dpt3IAC",
+          "fields": [
+            "游乐场配有厕所"
+          ],
+          "license": "网页事实摘要；原文未声明开放许可",
+          "checked_at": "2026-12-01"
         }
-      ]
+      ],
+      "access_note": "在温克尔马滕小教堂附近，沿 Wichjeweg 找游乐场旁的厕所。24 小时开放来自厕所本身的 OSM 标注，收费和轮椅通行情况待核。"
     },
     {
       "id": "node/8954689019",
@@ -2050,6 +2415,213 @@
         }
       ],
       "access_note": "山顶站餐厅旁。2 CHF 来自 OSM 和历史游记；餐饮抵扣仅有历史报告，当日金额与规则待核。"
+    },
+    {
+      "id": "node/6689695385",
+      "name": "Spissstrasse · Matterhorn Welcome",
+      "name_zh": "斯皮斯路 Matterhorn Welcome 厕所",
+      "reviewed_at": "2026-12-01",
+      "access_note": "位于村北 Spissstrasse 旁。地图标注运营方为 Matterhorn Welcome，进入条件请看入口告示。",
+      "sources": [
+        {
+          "label": "OpenStreetMap · node/6689695385",
+          "url": "https://www.openstreetmap.org/node/6689695385",
+          "fields": [
+            "geometry",
+            "amenity",
+            "operator"
+          ],
+          "license": "ODbL-1.0",
+          "checked_at": "2026-12-01",
+          "license_url": "https://opendatacommons.org/licenses/odbl/1-0/",
+          "osm_version": 1,
+          "osm_edited_at": "2019-08-06T20:25:59Z"
+        },
+        {
+          "label": "OpenStreetMap · Spissstrasse",
+          "url": "https://www.openstreetmap.org/way/1193743413",
+          "fields": [
+            "附近街道名称"
+          ],
+          "license": "ODbL-1.0",
+          "checked_at": "2026-12-01",
+          "license_url": "https://opendatacommons.org/licenses/odbl/1-0/",
+          "osm_version": 2,
+          "osm_edited_at": "2025-03-14T10:49:34Z"
+        }
+      ]
+    },
+    {
+      "id": "node/11060110903",
+      "name": "Schwarzsee · Bergstation",
+      "name_zh": "施瓦尔茨湖（黑湖）缆车站附近厕所",
+      "reviewed_at": "2026-12-01",
+      "access_note": "在 Schwarzsee 山站附近，地图标记对应厕所本身。收费、开放时段及无障碍条件待核。",
+      "sources": [
+        {
+          "label": "OpenStreetMap · node/11060110903",
+          "url": "https://www.openstreetmap.org/node/11060110903",
+          "fields": [
+            "geometry",
+            "amenity"
+          ],
+          "license": "ODbL-1.0",
+          "checked_at": "2026-12-01",
+          "license_url": "https://opendatacommons.org/licenses/odbl/1-0/",
+          "osm_version": 1,
+          "osm_edited_at": "2023-07-21T18:27:39Z"
+        },
+        {
+          "label": "OpenStreetMap · Schwarzsee 山站",
+          "url": "https://www.openstreetmap.org/way/296185310",
+          "fields": [
+            "附近山站名称与位置"
+          ],
+          "license": "ODbL-1.0",
+          "checked_at": "2026-12-01",
+          "license_url": "https://opendatacommons.org/licenses/odbl/1-0/",
+          "osm_version": 9,
+          "osm_edited_at": "2023-03-23T12:44:11Z"
+        }
+      ]
+    },
+    {
+      "id": "review/zermatt-obere-matten",
+      "coordinates": [
+        7.749726,
+        46.022245
+      ],
+      "name": "Obere Matten · Sport- und Freizeitarena",
+      "name_zh": "奥伯马滕体育中心厕所",
+      "reviewed_at": "2026-12-01",
+      "location_unverified": true,
+      "access_note": "Obere Matten 和 Obere Matten Ost 两座游乐场共用体育中心内的厕所。标记在体育中心，室内入口待核。厕所开放时段及费用待核。",
+      "sources": [
+        {
+          "label": "采尔马特旅游局 · 体育中心位置",
+          "url": "https://zermatt.swiss/en/p/sport-freizeitarena-zermatt-01tVj000005DfYmIAK",
+          "fields": [
+            "geometry：体育中心",
+            "场馆名"
+          ],
+          "license": "网页事实摘要；原文未声明开放许可",
+          "checked_at": "2026-12-01"
+        },
+        {
+          "label": "采尔马特旅游局 · Obere Matten 游乐场",
+          "url": "https://zermatt.swiss/en/p/obere-matten-playground-01tVj000005DnhaIAC",
+          "fields": [
+            "厕所位于体育中心",
+            "address"
+          ],
+          "license": "网页事实摘要；原文未声明开放许可",
+          "checked_at": "2026-12-01"
+        },
+        {
+          "label": "采尔马特旅游局 · Obere Matten Ost 游乐场",
+          "url": "https://zermatt.swiss/en/p/obere-matten-playground-ost-01tVj000005DqakIAC",
+          "fields": [
+            "同一体育中心提供厕所"
+          ],
+          "license": "网页事实摘要；原文未声明开放许可",
+          "checked_at": "2026-12-01"
+        }
+      ],
+      "address": "Sport- und Freizeitarena, Obere Matten, 3920 Zermatt"
+    },
+    {
+      "id": "review/zermatt-furi",
+      "coordinates": [
+        7.7321234,
+        46.0016688
+      ],
+      "name": "Furi · Matterhorn Express",
+      "name_zh": "富里山站厕所",
+      "reviewed_at": "2026-12-01",
+      "location_unverified": true,
+      "access_note": "乘 Matterhorn Express 到 Furi 站后，按站内 WC 指示寻找。站内有 EuroKey 无障碍隔间。标记在缆车站，室内入口待核。",
+      "sources": [
+        {
+          "label": "OpenStreetMap · node/240240209",
+          "url": "https://www.openstreetmap.org/node/240240209",
+          "fields": [
+            "geometry：Furi 山站",
+            "山站名称"
+          ],
+          "license": "ODbL-1.0",
+          "checked_at": "2026-12-01",
+          "license_url": "https://opendatacommons.org/licenses/odbl/1-0/",
+          "osm_version": 12,
+          "osm_edited_at": "2026-11-16T09:34:36Z"
+        },
+        {
+          "label": "采尔马特旅游局 · 山地铁路卫生设施更新",
+          "url": "https://zermatt.swiss/en/news/modern-station-facilities",
+          "fields": [
+            "山站内设有厕所"
+          ],
+          "license": "网页事实摘要；原文未声明开放许可",
+          "checked_at": "2026-12-01"
+        },
+        {
+          "label": "SchweizMobil · Furi 山站无障碍厕所",
+          "url": "https://switzerlandmobility.ch/de/wanderland/route-256",
+          "fields": [
+            "wheelchair",
+            "EuroKey 无障碍隔间"
+          ],
+          "license": "网页事实摘要；原文未声明开放许可",
+          "checked_at": "2026-12-01"
+        }
+      ],
+      "wheelchair": "yes"
+    },
+    {
+      "id": "review/zermatt-trockener-steg",
+      "coordinates": [
+        7.7218652,
+        45.9713995
+      ],
+      "name": "Trockener Steg · Ostausgang",
+      "name_zh": "特罗肯施泰格山站东出口公厕",
+      "reviewed_at": "2026-12-01",
+      "location_unverified": true,
+      "access_note": "在 Trockener Steg 山站找东侧主出口，公厕在 Restaurant Trockener Steg 入口附近。标记在站房，厕门位置待核。",
+      "sources": [
+        {
+          "label": "OpenStreetMap · way/295875963",
+          "url": "https://www.openstreetmap.org/way/295875963",
+          "fields": [
+            "geometry：山站主楼边界框中心",
+            "山站名称"
+          ],
+          "license": "ODbL-1.0",
+          "checked_at": "2026-12-01",
+          "license_url": "https://opendatacommons.org/licenses/odbl/1-0/",
+          "osm_version": 9,
+          "osm_edited_at": "2026-11-16T11:14:33Z"
+        },
+        {
+          "label": "Matterhorn Testcenter · 2025 年到达指南，第 2 页",
+          "url": "https://spaf-sso.ch/wp-content/uploads/2025/04/Flyer-Skitest_2025.pdf#page=2",
+          "fields": [
+            "东侧主出口旁的公共厕所",
+            "附近餐厅入口"
+          ],
+          "license": "网页事实摘要；原文未声明开放许可",
+          "checked_at": "2026-12-01"
+        },
+        {
+          "label": "采尔马特旅游局 · 山地铁路卫生设施更新",
+          "url": "https://zermatt.swiss/en/news/modern-station-facilities",
+          "fields": [
+            "站内卫生设施及后续翻新计划"
+          ],
+          "license": "网页事实摘要；原文未声明开放许可",
+          "checked_at": "2026-12-01"
+        }
+      ],
+      "access": "yes"
     }
   ]
 }
